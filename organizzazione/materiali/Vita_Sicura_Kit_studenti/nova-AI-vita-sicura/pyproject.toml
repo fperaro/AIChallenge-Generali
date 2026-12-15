@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nova-core-deluxe"
+version = "0.1.0"
+description = "Grafo multi-agente Nova (LangGraph) con dati mock, per esercitazioni universitarie"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-core>=1.0,<2",
+    "langgraph>=1.0,<2",
+    "langchain-google-genai>=4.0,<5",
+    "pydantic>=2.7",
+    "pendulum>=3.0",
+    "rank-bm25>=0.2.2",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+anthropic = ["langchain-anthropic>=1.0"]
+notebook = ["jupyterlab>=4", "ipykernel>=6"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["nova_deluxe*"]
+
+[tool.setuptools.package-data]
+"nova_deluxe" = ["mock/data/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

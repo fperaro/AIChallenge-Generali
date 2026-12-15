@@ -1,0 +1,25 @@
+{
+  "_doc": "Consulenti mock.",
+  "users": [
+    {
+      "user_id": "u-100001", "user_name": "giulia", "user_surname": "bianchi", "cdagente": "100001",
+      "codice_dominio": "AG01", "token": "mock-token", "logging_context": "mock",
+      "default_product": null
+    },
+    {
+      "user_id": "u-100002", "user_name": "marco", "user_surname": "verdi", "cdagente": "100002",
+      "codice_dominio": "AG01", "token": "mock-token", "logging_context": "mock",
+      "default_product": null
+    },
+    {
+      "user_id": "u-100003", "user_name": "sara", "user_surname": "neri", "cdagente": "100003",
+      "codice_dominio": "AG02", "token": "mock-token", "logging_context": "mock",
+      "default_product": null
+    },
+    {
+      "user_id": "u-100004", "user_name": "luca", "user_surname": "gallo", "cdagente": "100004",
+      "codice_dominio": "AG02", "token": "mock-token", "logging_context": "mock",
+      "default_product": "PensioneSerenita"
+    }
+  ]
+}

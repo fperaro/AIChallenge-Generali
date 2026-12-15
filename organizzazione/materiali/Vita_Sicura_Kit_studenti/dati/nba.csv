@@ -1,0 +1,1486 @@
+﻿nba_id,cliente_id,consulente_id,azione,prodotto_id,motivazione,durata_minuti,prerequisito,prima_data,ultima_data,produzione_attesa_90g_eur,modalita
+N00001,C0001,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00002,C0001,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,149.51,PRESENZA
+N00003,C0002,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,122.08,REMOTO
+N00004,C0002,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00005,C0004,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00006,C0004,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,389.41,PRESENZA
+N00007,C0005,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00008,C0005,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00009,C0006,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,183.2,PRESENZA
+N00010,C0006,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00011,C0007,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2799.54,PRESENZA
+N00012,C0008,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5984.84,REMOTO
+N00013,C0009,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,85.43,PRESENZA
+N00014,C0009,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00015,C0010,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,123.99,REMOTO
+N00016,C0012,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00017,C0012,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,135.26,PRESENZA
+N00018,C0012,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00019,C0014,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,289.22,PRESENZA
+N00020,C0014,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00021,C0015,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,109.22,PRESENZA
+N00022,C0017,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2907.85,PRESENZA
+N00023,C0019,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00024,C0019,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,139.23,PRESENZA
+N00025,C0019,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00026,C0020,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00027,C0021,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00028,C0021,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,141.24,PRESENZA
+N00029,C0022,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,57.0,PRESENZA
+N00030,C0023,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,203.91,PRESENZA
+N00031,C0023,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00032,C0024,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,174.25,REMOTO
+N00033,C0025,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00034,C0026,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,141.47,PRESENZA
+N00035,C0026,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00036,C0027,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00037,C0028,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,221.57,PRESENZA
+N00038,C0028,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00039,C0029,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00040,C0029,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,239.13,REMOTO
+N00041,C0029,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00042,C0030,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,116.65,PRESENZA
+N00043,C0031,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,81.58,PRESENZA
+N00044,C0032,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00045,C0032,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,1491.9,PRESENZA
+N00046,C0033,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,78.74,PRESENZA
+N00047,C0034,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,130.34,PRESENZA
+N00048,C0034,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00049,C0035,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,73.53,PRESENZA
+N00050,C0035,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00051,C0036,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,54.57,PRESENZA
+N00052,C0036,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00053,C0037,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,135.19,REMOTO
+N00054,C0037,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00055,C0038,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00056,C0038,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,107.63,PRESENZA
+N00057,C0038,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00058,C0039,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,175.81,PRESENZA
+N00059,C0039,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00060,C0040,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,341.66,PRESENZA
+N00061,C0040,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00062,C0041,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,105.22,PRESENZA
+N00063,C0042,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00064,C0042,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,252.57,PRESENZA
+N00065,C0042,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00066,C0043,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00067,C0043,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,179.62,PRESENZA
+N00068,C0044,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,86.09,PRESENZA
+N00069,C0044,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00070,C0045,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00071,C0045,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,170.2,PRESENZA
+N00072,C0045,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00073,C0048,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4142.44,PRESENZA
+N00074,C0049,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,142.41,REMOTO
+N00075,C0050,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,103.16,PRESENZA
+N00076,C0051,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,140.82,PRESENZA
+N00077,C0051,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00078,C0052,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00079,C0053,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,113.34,PRESENZA
+N00080,C0054,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00081,C0055,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00082,C0055,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,129.21,PRESENZA
+N00083,C0056,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,115.48,REMOTO
+N00084,C0057,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,224.32,REMOTO
+N00085,C0057,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00086,C0058,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00087,C0058,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00088,C0059,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,111.07,REMOTO
+N00089,C0060,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,128.36,PRESENZA
+N00090,C0061,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,297.52,PRESENZA
+N00091,C0061,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00092,C0062,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,191.05,REMOTO
+N00093,C0062,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00094,C0063,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00095,C0063,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00096,C0064,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00097,C0065,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00098,C0065,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00099,C0066,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,212.15,REMOTO
+N00100,C0066,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00101,C0068,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00102,C0068,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,1872.14,PRESENZA
+N00103,C0069,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00104,C0069,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,1970.62,PRESENZA
+N00105,C0069,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00106,C0070,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00107,C0070,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00108,C0071,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,176.51,REMOTO
+N00109,C0071,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00110,C0072,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1298.1,PRESENZA
+N00111,C0073,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,251.71,REMOTO
+N00112,C0074,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,115.15,REMOTO
+N00113,C0075,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,112.37,PRESENZA
+N00114,C0076,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,83.26,PRESENZA
+N00115,C0076,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00116,C0077,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00117,C0077,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,207.04,PRESENZA
+N00118,C0077,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00119,C0078,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,317.05,PRESENZA
+N00120,C0079,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,123.53,PRESENZA
+N00121,C0080,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,207.58,PRESENZA
+N00122,C0080,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00123,C0081,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,254.13,REMOTO
+N00124,C0082,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,374.01,REMOTO
+N00125,C0083,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,158.57,PRESENZA
+N00126,C0084,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,377.11,REMOTO
+N00127,C0084,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00128,C0085,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,145.18,PRESENZA
+N00129,C0085,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00130,C0086,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,93.47,PRESENZA
+N00131,C0086,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00132,C0087,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,92.97,REMOTO
+N00133,C0087,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00134,C0088,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6066.01,PRESENZA
+N00135,C0089,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,365.83,REMOTO
+N00136,C0090,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00137,C0090,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,219.75,PRESENZA
+N00138,C0090,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00139,C0091,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5210.82,PRESENZA
+N00140,C0091,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00141,C0092,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00142,C0092,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,83.69,REMOTO
+N00143,C0092,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00144,C0093,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00145,C0093,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,173.25,REMOTO
+N00146,C0093,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00147,C0094,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2967.79,PRESENZA
+N00148,C0094,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00149,C0095,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00150,C0097,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,217.88,PRESENZA
+N00151,C0097,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00152,C0098,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,96.12,REMOTO
+N00153,C0099,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,156.11,PRESENZA
+N00154,C0099,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00155,C0101,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,365.73,PRESENZA
+N00156,C0101,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00157,C0102,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,169.94,PRESENZA
+N00158,C0104,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00159,C0104,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,252.57,PRESENZA
+N00160,C0104,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00161,C0105,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,360.73,REMOTO
+N00162,C0105,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00163,C0106,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00164,C0106,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,83.94,PRESENZA
+N00165,C0107,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,123.38,REMOTO
+N00166,C0108,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00167,C0109,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,185.78,PRESENZA
+N00168,C0109,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00169,C0110,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,211.89,PRESENZA
+N00170,C0110,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00171,C0111,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00172,C0112,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,232.7,PRESENZA
+N00173,C0113,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00174,C0114,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,221.21,PRESENZA
+N00175,C0114,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00176,C0115,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00177,C0115,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,111.37,PRESENZA
+N00178,C0116,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,58.36,REMOTO
+N00179,C0117,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,216.25,REMOTO
+N00180,C0117,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00181,C0119,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00182,C0119,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,398.48,PRESENZA
+N00183,C0120,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00184,C0120,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,80.99,PRESENZA
+N00185,C0121,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,260.12,PRESENZA
+N00186,C0121,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00187,C0122,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,303.2,REMOTO
+N00188,C0122,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00189,C0123,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6284.84,REMOTO
+N00190,C0124,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,225.39,PRESENZA
+N00191,C0126,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00192,C0126,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,230.84,PRESENZA
+N00193,C0127,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00194,C0128,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,83.07,REMOTO
+N00195,C0129,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5925.24,PRESENZA
+N00196,C0129,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00197,C0130,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,86.79,REMOTO
+N00198,C0130,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00199,C0131,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4758.03,PRESENZA
+N00200,C0132,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,55.38,REMOTO
+N00201,C0133,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00202,C0133,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,121.09,PRESENZA
+N00203,C0134,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00204,C0134,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,92.26,PRESENZA
+N00205,C0136,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,119.81,PRESENZA
+N00206,C0136,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00207,C0137,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,296.88,REMOTO
+N00208,C0137,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00209,C0138,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,171.79,REMOTO
+N00210,C0138,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00211,C0139,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,136.32,REMOTO
+N00212,C0139,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00213,C0140,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00214,C0140,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,149.9,PRESENZA
+N00215,C0141,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00216,C0141,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00217,C0142,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00218,C0142,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,218.79,PRESENZA
+N00219,C0143,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,76.59,PRESENZA
+N00220,C0144,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3085.66,PRESENZA
+N00221,C0145,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00222,C0145,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,4309.25,PRESENZA
+N00223,C0146,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00224,C0147,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,81.22,REMOTO
+N00225,C0148,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00226,C0148,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,184.4,REMOTO
+N00227,C0149,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,101.1,REMOTO
+N00228,C0149,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00229,C0150,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,120.09,PRESENZA
+N00230,C0151,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,120.24,PRESENZA
+N00231,C0151,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00232,C0152,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4812.49,PRESENZA
+N00233,C0153,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00234,C0153,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,106.28,PRESENZA
+N00235,C0153,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00236,C0154,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,267.87,PRESENZA
+N00237,C0154,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00238,C0155,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,84.25,PRESENZA
+N00239,C0156,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,153.28,REMOTO
+N00240,C0156,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00241,C0157,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00242,C0158,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00243,C0159,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,99.78,REMOTO
+N00244,C0159,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00245,C0160,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6271.8,REMOTO
+N00246,C0160,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00247,C0162,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,123.09,REMOTO
+N00248,C0163,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2030.38,PRESENZA
+N00249,C0164,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5261.01,REMOTO
+N00250,C0165,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00251,C0165,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,98.47,PRESENZA
+N00252,C0166,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,148.92,REMOTO
+N00253,C0167,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,104.27,REMOTO
+N00254,C0168,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,136.61,PRESENZA
+N00255,C0169,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3184.97,PRESENZA
+N00256,C0170,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00257,C0170,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,70.52,PRESENZA
+N00258,C0170,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00259,C0171,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00260,C0171,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,310.88,REMOTO
+N00261,C0172,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,254.55,PRESENZA
+N00262,C0172,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00263,C0173,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,138.01,PRESENZA
+N00264,C0173,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00265,C0174,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,353.08,REMOTO
+N00266,C0174,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00267,C0175,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,350.39,PRESENZA
+N00268,C0177,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00269,C0178,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,90.47,PRESENZA
+N00270,C0179,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00271,C0179,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,144.98,PRESENZA
+N00272,C0179,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00273,C0180,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00274,C0180,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,208.15,PRESENZA
+N00275,C0181,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00276,C0181,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,117.53,PRESENZA
+N00277,C0182,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,125.03,PRESENZA
+N00278,C0182,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00279,C0183,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00280,C0183,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,158.61,PRESENZA
+N00281,C0184,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00282,C0185,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,133.18,PRESENZA
+N00283,C0185,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00284,C0186,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00285,C0186,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,143.88,REMOTO
+N00286,C0186,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00287,C0187,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00288,C0187,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,1386.89,REMOTO
+N00289,C0187,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00290,C0188,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,81.54,REMOTO
+N00291,C0189,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,99.33,REMOTO
+N00292,C0189,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00293,C0190,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,200.51,PRESENZA
+N00294,C0191,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00295,C0191,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,129.81,REMOTO
+N00296,C0191,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00297,C0192,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,161.79,PRESENZA
+N00298,C0193,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00299,C0194,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,99.37,REMOTO
+N00300,C0194,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00301,C0195,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4719.82,REMOTO
+N00302,C0195,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00303,C0196,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00304,C0196,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,97.8,REMOTO
+N00305,C0197,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,199.85,PRESENZA
+N00306,C0198,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00307,C0198,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,282.97,PRESENZA
+N00308,C0198,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00309,C0199,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,148.34,PRESENZA
+N00310,C0199,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00311,C0200,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,95.14,REMOTO
+N00312,C0200,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00313,C0201,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,360.32,REMOTO
+N00314,C0203,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00315,C0204,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,210.27,REMOTO
+N00316,C0205,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00317,C0205,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,111.43,REMOTO
+N00318,C0205,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00319,C0207,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00320,C0208,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,110.4,REMOTO
+N00321,C0208,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00322,C0209,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,193.01,PRESENZA
+N00323,C0210,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,91.78,REMOTO
+N00324,C0212,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00325,C0212,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,294.68,PRESENZA
+N00326,C0213,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,277.08,PRESENZA
+N00327,C0214,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,228.94,PRESENZA
+N00328,C0215,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,139.18,PRESENZA
+N00329,C0216,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,139.16,PRESENZA
+N00330,C0217,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,57.25,REMOTO
+N00331,C0217,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00332,C0218,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,125.67,PRESENZA
+N00333,C0219,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00334,C0219,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,153.64,REMOTO
+N00335,C0220,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00336,C0220,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,108.95,PRESENZA
+N00337,C0221,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,73.63,PRESENZA
+N00338,C0222,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,299.12,PRESENZA
+N00339,C0223,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00340,C0223,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,296.83,PRESENZA
+N00341,C0224,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,107.6,PRESENZA
+N00342,C0225,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,247.41,PRESENZA
+N00343,C0226,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00344,C0226,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,1907.54,PRESENZA
+N00345,C0227,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00346,C0227,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00347,C0228,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2102.9,REMOTO
+N00348,C0228,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00349,C0229,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00350,C0230,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00351,C0231,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00352,C0231,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,345.41,PRESENZA
+N00353,C0233,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,211.42,REMOTO
+N00354,C0233,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00355,C0234,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,86.18,PRESENZA
+N00356,C0235,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00357,C0235,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,6411.51,PRESENZA
+N00358,C0235,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00359,C0236,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00360,C0236,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,142.05,REMOTO
+N00361,C0238,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,143.97,REMOTO
+N00362,C0239,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00363,C0239,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,92.52,PRESENZA
+N00364,C0240,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,75.78,PRESENZA
+N00365,C0240,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00366,C0241,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00367,C0241,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,137.82,REMOTO
+N00368,C0241,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00369,C0242,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,121.23,PRESENZA
+N00370,C0243,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,295.01,REMOTO
+N00371,C0243,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00372,C0244,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00373,C0244,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,165.95,REMOTO
+N00374,C0245,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6324.21,REMOTO
+N00375,C0247,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00376,C0247,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,94.94,PRESENZA
+N00377,C0248,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,184.08,PRESENZA
+N00378,C0249,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,232.92,PRESENZA
+N00379,C0251,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,291.64,PRESENZA
+N00380,C0251,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00381,C0252,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00382,C0252,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,383.2,PRESENZA
+N00383,C0253,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,152.65,PRESENZA
+N00384,C0255,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00385,C0255,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,190.36,PRESENZA
+N00386,C0255,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00387,C0256,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00388,C0256,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,113.99,PRESENZA
+N00389,C0257,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,80.18,PRESENZA
+N00390,C0258,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00391,C0258,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,194.32,PRESENZA
+N00392,C0259,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,230.4,PRESENZA
+N00393,C0260,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3291.16,PRESENZA
+N00394,C0260,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00395,C0261,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,369.04,PRESENZA
+N00396,C0262,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6013.14,PRESENZA
+N00397,C0262,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00398,C0263,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,161.33,REMOTO
+N00399,C0265,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3665.22,REMOTO
+N00400,C0266,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3848.23,REMOTO
+N00401,C0267,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00402,C0267,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,112.21,PRESENZA
+N00403,C0267,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00404,C0268,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00405,C0268,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,136.34,REMOTO
+N00406,C0269,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00407,C0269,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,5168.29,PRESENZA
+N00408,C0269,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00409,C0270,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00410,C0270,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,171.46,PRESENZA
+N00411,C0270,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00412,C0271,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00413,C0273,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00414,C0273,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,2902.27,PRESENZA
+N00415,C0273,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00416,C0275,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3148.31,PRESENZA
+N00417,C0276,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,146.16,PRESENZA
+N00418,C0277,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,183.76,PRESENZA
+N00419,C0277,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00420,C0278,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,90.23,PRESENZA
+N00421,C0278,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00422,C0280,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,206.5,PRESENZA
+N00423,C0280,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00424,C0281,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00425,C0281,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,129.18,PRESENZA
+N00426,C0282,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00427,C0282,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,133.74,PRESENZA
+N00428,C0282,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00429,C0283,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00430,C0283,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,103.55,REMOTO
+N00431,C0283,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00432,C0284,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3151.25,REMOTO
+N00433,C0285,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00434,C0286,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,207.27,PRESENZA
+N00435,C0287,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00436,C0287,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,171.84,PRESENZA
+N00437,C0287,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00438,C0288,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00439,C0289,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00440,C0290,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00441,C0291,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,146.42,REMOTO
+N00442,C0292,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,281.09,PRESENZA
+N00443,C0292,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00444,C0293,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,107.95,PRESENZA
+N00445,C0294,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,61.08,REMOTO
+N00446,C0295,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00447,C0296,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00448,C0296,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,1943.89,PRESENZA
+N00449,C0296,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00450,C0297,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6123.36,PRESENZA
+N00451,C0298,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00452,C0299,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,135.74,REMOTO
+N00453,C0300,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2053.9,PRESENZA
+N00454,C0301,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5361.99,PRESENZA
+N00455,C0301,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00456,C0302,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00457,C0302,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,157.79,PRESENZA
+N00458,C0304,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,144.92,PRESENZA
+N00459,C0305,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,150.13,PRESENZA
+N00460,C0305,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00461,C0306,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,80.84,PRESENZA
+N00462,C0307,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00463,C0307,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,86.31,PRESENZA
+N00464,C0308,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,300.94,REMOTO
+N00465,C0309,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,153.37,REMOTO
+N00466,C0311,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,119.26,REMOTO
+N00467,C0311,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00468,C0312,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00469,C0312,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,97.53,PRESENZA
+N00470,C0312,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00471,C0313,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,196.27,PRESENZA
+N00472,C0313,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00473,C0314,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,371.13,PRESENZA
+N00474,C0315,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,258.91,REMOTO
+N00475,C0315,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00476,C0316,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,103.61,PRESENZA
+N00477,C0318,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00478,C0318,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00479,C0319,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,147.75,REMOTO
+N00480,C0320,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00481,C0320,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,3882.51,REMOTO
+N00482,C0320,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00483,C0321,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4894.16,PRESENZA
+N00484,C0321,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00485,C0322,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,96.09,PRESENZA
+N00486,C0323,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00487,C0323,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00488,C0324,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00489,C0325,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3814.61,PRESENZA
+N00490,C0326,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,142.57,PRESENZA
+N00491,C0326,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00492,C0328,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,308.74,PRESENZA
+N00493,C0329,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,121.27,REMOTO
+N00494,C0330,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00495,C0330,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,150.71,PRESENZA
+N00496,C0330,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00497,C0331,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,136.92,PRESENZA
+N00498,C0332,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00499,C0333,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,224.93,PRESENZA
+N00500,C0333,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00501,C0334,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00502,C0336,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,192.63,PRESENZA
+N00503,C0336,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00504,C0337,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00505,C0337,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,2309.23,PRESENZA
+N00506,C0338,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,92.73,PRESENZA
+N00507,C0338,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00508,C0339,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2332.7,PRESENZA
+N00509,C0339,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00510,C0340,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00511,C0341,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,130.5,PRESENZA
+N00512,C0342,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,224.32,PRESENZA
+N00513,C0342,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00514,C0344,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,163.28,PRESENZA
+N00515,C0345,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00516,C0345,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,377.24,PRESENZA
+N00517,C0345,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00518,C0346,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,176.4,REMOTO
+N00519,C0346,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00520,C0347,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00521,C0347,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,2121.98,PRESENZA
+N00522,C0347,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00523,C0348,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00524,C0349,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3573.13,PRESENZA
+N00525,C0350,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,74.93,PRESENZA
+N00526,C0352,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00527,C0352,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,241.87,PRESENZA
+N00528,C0352,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00529,C0353,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,254.61,REMOTO
+N00530,C0353,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00531,C0354,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,142.01,PRESENZA
+N00532,C0354,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00533,C0355,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00534,C0356,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00535,C0356,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,317.64,PRESENZA
+N00536,C0356,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00537,C0357,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2162.85,PRESENZA
+N00538,C0357,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00539,C0358,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00540,C0358,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,187.57,PRESENZA
+N00541,C0359,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00542,C0359,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,2920.51,PRESENZA
+N00543,C0359,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00544,C0360,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,179.42,REMOTO
+N00545,C0361,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00546,C0362,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00547,C0362,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,81.81,REMOTO
+N00548,C0363,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,62.32,PRESENZA
+N00549,C0363,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00550,C0364,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5336.65,PRESENZA
+N00551,C0364,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00552,C0365,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,374.79,REMOTO
+N00553,C0365,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00554,C0366,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,140.81,PRESENZA
+N00555,C0366,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00556,C0367,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,109.47,PRESENZA
+N00557,C0367,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00558,C0368,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00559,C0368,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,118.01,PRESENZA
+N00560,C0369,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00561,C0369,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,307.47,PRESENZA
+N00562,C0369,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00563,C0370,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00564,C0371,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,103.3,PRESENZA
+N00565,C0371,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00566,C0372,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,89.88,PRESENZA
+N00567,C0372,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00568,C0373,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00569,C0373,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,123.4,REMOTO
+N00570,C0374,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,56.11,REMOTO
+N00571,C0374,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00572,C0375,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,190.5,PRESENZA
+N00573,C0376,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00574,C0378,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,102.96,REMOTO
+N00575,C0378,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00576,C0379,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00577,C0379,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,2298.21,REMOTO
+N00578,C0380,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,183.18,PRESENZA
+N00579,C0380,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00580,C0381,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00581,C0381,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00582,C0382,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00583,C0382,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,151.45,REMOTO
+N00584,C0383,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4601.42,PRESENZA
+N00585,C0384,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00586,C0385,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00587,C0385,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,94.2,REMOTO
+N00588,C0385,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00589,C0386,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,375.82,PRESENZA
+N00590,C0387,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,66.03,PRESENZA
+N00591,C0388,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,193.65,REMOTO
+N00592,C0389,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,157.13,PRESENZA
+N00593,C0390,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00594,C0391,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00595,C0391,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,82.04,PRESENZA
+N00596,C0391,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00597,C0392,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00598,C0392,A02,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,378.92,PRESENZA
+N00599,C0393,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,59.99,PRESENZA
+N00600,C0394,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,85.45,PRESENZA
+N00601,C0394,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00602,C0395,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,153.35,REMOTO
+N00603,C0396,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2076.51,PRESENZA
+N00604,C0398,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3521.54,PRESENZA
+N00605,C0399,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5059.68,PRESENZA
+N00606,C0399,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00607,C0400,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,77.95,PRESENZA
+N00608,C0401,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,52.19,REMOTO
+N00609,C0401,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00610,C0402,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,132.2,PRESENZA
+N00611,C0403,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00612,C0404,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00613,C0404,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,199.18,PRESENZA
+N00614,C0405,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2776.91,PRESENZA
+N00615,C0406,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,310.18,PRESENZA
+N00616,C0407,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00617,C0407,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,118.55,PRESENZA
+N00618,C0407,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00619,C0408,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,123.93,REMOTO
+N00620,C0410,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5142.59,REMOTO
+N00621,C0410,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00622,C0411,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00623,C0411,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,4385.86,PRESENZA
+N00624,C0411,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00625,C0412,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00626,C0412,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,145.16,PRESENZA
+N00627,C0412,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00628,C0413,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4083.76,REMOTO
+N00629,C0413,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00630,C0414,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,162.98,REMOTO
+N00631,C0414,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00632,C0415,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,130.15,PRESENZA
+N00633,C0418,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00634,C0418,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,160.21,REMOTO
+N00635,C0418,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00636,C0419,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,153.35,REMOTO
+N00637,C0420,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,319.6,REMOTO
+N00638,C0420,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00639,C0421,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5448.6,PRESENZA
+N00640,C0422,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00641,C0422,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,85.7,PRESENZA
+N00642,C0422,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00643,C0424,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,229.99,REMOTO
+N00644,C0424,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00645,C0425,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00646,C0425,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00647,C0426,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00648,C0427,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,256.44,PRESENZA
+N00649,C0427,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00650,C0428,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,359.97,PRESENZA
+N00651,C0428,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00652,C0429,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00653,C0431,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,86.75,PRESENZA
+N00654,C0431,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00655,C0432,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00656,C0432,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,69.26,PRESENZA
+N00657,C0432,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00658,C0433,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,162.62,PRESENZA
+N00659,C0433,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00660,C0434,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00661,C0434,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,137.66,REMOTO
+N00662,C0435,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00663,C0435,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,3946.76,REMOTO
+N00664,C0435,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00665,C0436,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3700.64,REMOTO
+N00666,C0436,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00667,C0437,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00668,C0437,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,107.28,REMOTO
+N00669,C0437,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00670,C0439,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2394.15,PRESENZA
+N00671,C0439,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00672,C0440,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00673,C0441,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2757.44,REMOTO
+N00674,C0442,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00675,C0443,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00676,C0443,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,145.25,PRESENZA
+N00677,C0443,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00678,C0444,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00679,C0444,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,186.07,REMOTO
+N00680,C0444,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00681,C0445,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00682,C0446,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00683,C0447,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,203.65,PRESENZA
+N00684,C0449,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,82.68,REMOTO
+N00685,C0449,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00686,C0450,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,389.78,PRESENZA
+N00687,C0451,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2125.74,REMOTO
+N00688,C0452,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00689,C0452,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,138.13,PRESENZA
+N00690,C0453,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4809.1,REMOTO
+N00691,C0454,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00692,C0454,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,1503.66,REMOTO
+N00693,C0455,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00694,C0455,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,5259.85,PRESENZA
+N00695,C0456,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00696,C0456,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,199.16,REMOTO
+N00697,C0457,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,257.55,PRESENZA
+N00698,C0458,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4963.46,PRESENZA
+N00699,C0459,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,112.84,REMOTO
+N00700,C0459,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00701,C0460,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,375.31,PRESENZA
+N00702,C0460,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00703,C0461,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,146.28,PRESENZA
+N00704,C0462,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00705,C0462,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,5289.42,PRESENZA
+N00706,C0463,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,176.09,PRESENZA
+N00707,C0466,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,89.41,PRESENZA
+N00708,C0466,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00709,C0468,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00710,C0468,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,328.27,REMOTO
+N00711,C0468,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00712,C0469,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00713,C0471,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00714,C0471,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00715,C0472,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00716,C0472,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,232.14,PRESENZA
+N00717,C0472,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00718,C0473,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00719,C0473,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,86.27,PRESENZA
+N00720,C0474,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,161.31,PRESENZA
+N00721,C0474,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00722,C0475,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,82.88,PRESENZA
+N00723,C0476,A02,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,96.38,PRESENZA
+N00724,C0477,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3879.44,REMOTO
+N00725,C0477,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00726,C0478,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00727,C0479,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00728,C0481,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00729,C0481,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,73.05,PRESENZA
+N00730,C0482,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,89.27,PRESENZA
+N00731,C0482,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00732,C0483,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6217.85,PRESENZA
+N00733,C0484,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,144.1,REMOTO
+N00734,C0484,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00735,C0485,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00736,C0485,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,152.13,PRESENZA
+N00737,C0487,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,226.15,REMOTO
+N00738,C0487,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00739,C0488,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00740,C0488,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00741,C0490,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6158.34,PRESENZA
+N00742,C0492,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,161.24,PRESENZA
+N00743,C0493,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,212.03,REMOTO
+N00744,C0494,A02,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,105.46,PRESENZA
+N00745,C0495,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,317.42,PRESENZA
+N00746,C0496,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00747,C0496,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,175.09,PRESENZA
+N00748,C0496,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00749,C0497,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00750,C0497,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,298.37,PRESENZA
+N00751,C0497,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00752,C0498,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2431.09,PRESENZA
+N00753,C0499,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,76.41,PRESENZA
+N00754,C0500,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3152.79,PRESENZA
+N00755,C0501,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00756,C0501,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,104.64,PRESENZA
+N00757,C0502,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00758,C0502,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,217.97,PRESENZA
+N00759,C0502,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00760,C0503,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2673.46,PRESENZA
+N00761,C0503,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00762,C0504,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00763,C0504,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00764,C0505,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00765,C0505,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,122.46,REMOTO
+N00766,C0505,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00767,C0506,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3279.23,PRESENZA
+N00768,C0507,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,305.21,REMOTO
+N00769,C0508,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,267.5,REMOTO
+N00770,C0508,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00771,C0509,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,104.24,PRESENZA
+N00772,C0509,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00773,C0510,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,153.93,PRESENZA
+N00774,C0510,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00775,C0512,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00776,C0512,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,4877.25,PRESENZA
+N00777,C0513,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,98.91,PRESENZA
+N00778,C0513,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00779,C0515,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00780,C0515,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,143.21,REMOTO
+N00781,C0516,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,314.22,PRESENZA
+N00782,C0517,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00783,C0518,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5641.54,PRESENZA
+N00784,C0519,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00785,C0519,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,141.7,PRESENZA
+N00786,C0520,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,149.56,REMOTO
+N00787,C0520,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00788,C0522,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,336.97,REMOTO
+N00789,C0522,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00790,C0523,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00791,C0523,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,1482.47,PRESENZA
+N00792,C0525,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,173.11,REMOTO
+N00793,C0525,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00794,C0526,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,279.6,PRESENZA
+N00795,C0526,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00796,C0527,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00797,C0527,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,78.32,REMOTO
+N00798,C0527,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00799,C0528,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,177.36,PRESENZA
+N00800,C0528,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00801,C0529,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00802,C0529,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,2006.75,PRESENZA
+N00803,C0529,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00804,C0530,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,201.72,REMOTO
+N00805,C0531,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,131.22,PRESENZA
+N00806,C0531,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00807,C0532,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00808,C0533,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2726.25,REMOTO
+N00809,C0533,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00810,C0534,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00811,C0534,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,99.85,PRESENZA
+N00812,C0534,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00813,C0535,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,115.62,PRESENZA
+N00814,C0535,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00815,C0536,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,134.19,PRESENZA
+N00816,C0536,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00817,C0537,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00818,C0537,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,1828.85,REMOTO
+N00819,C0537,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00820,C0538,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,279.87,PRESENZA
+N00821,C0539,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,141.96,PRESENZA
+N00822,C0540,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,149.33,PRESENZA
+N00823,C0540,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00824,C0541,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00825,C0542,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,96.65,PRESENZA
+N00826,C0543,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,271.48,PRESENZA
+N00827,C0545,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,389.86,PRESENZA
+N00828,C0545,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00829,C0546,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,88.36,PRESENZA
+N00830,C0547,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6452.9,PRESENZA
+N00831,C0547,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00832,C0548,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,161.52,PRESENZA
+N00833,C0548,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00834,C0549,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00835,C0550,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00836,C0550,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00837,C0551,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,91.63,REMOTO
+N00838,C0551,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00839,C0552,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,86.6,PRESENZA
+N00840,C0552,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00841,C0553,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1617.82,REMOTO
+N00842,C0554,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,92.05,PRESENZA
+N00843,C0554,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00844,C0555,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4192.98,PRESENZA
+N00845,C0556,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,88.49,REMOTO
+N00846,C0556,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00847,C0557,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00848,C0557,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,205.36,PRESENZA
+N00849,C0558,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,99.29,PRESENZA
+N00850,C0559,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00851,C0559,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,179.14,REMOTO
+N00852,C0560,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,133.67,PRESENZA
+N00853,C0561,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,111.36,PRESENZA
+N00854,C0562,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00855,C0563,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3705.24,REMOTO
+N00856,C0564,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00857,C0564,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,3577.28,PRESENZA
+N00858,C0565,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,218.54,PRESENZA
+N00859,C0566,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,90.41,PRESENZA
+N00860,C0567,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00861,C0568,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00862,C0568,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,98.2,PRESENZA
+N00863,C0568,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00864,C0569,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,108.82,REMOTO
+N00865,C0570,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,112.95,PRESENZA
+N00866,C0571,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3026.76,PRESENZA
+N00867,C0572,A02,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,175.33,PRESENZA
+N00868,C0573,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00869,C0573,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,2925.06,PRESENZA
+N00870,C0573,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00871,C0574,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00872,C0574,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00873,C0575,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00874,C0575,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,2740.46,PRESENZA
+N00875,C0575,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00876,C0576,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,136.87,REMOTO
+N00877,C0576,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00878,C0577,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2600.67,REMOTO
+N00879,C0578,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,167.37,REMOTO
+N00880,C0580,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,95.41,REMOTO
+N00881,C0581,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,146.14,PRESENZA
+N00882,C0582,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2165.4,REMOTO
+N00883,C0583,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2387.62,PRESENZA
+N00884,C0585,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00885,C0585,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,247.95,PRESENZA
+N00886,C0586,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00887,C0586,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,366.28,PRESENZA
+N00888,C0587,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3915.01,REMOTO
+N00889,C0587,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00890,C0588,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,133.55,REMOTO
+N00891,C0588,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00892,C0589,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4365.54,PRESENZA
+N00893,C0590,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,95.15,PRESENZA
+N00894,C0591,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00895,C0591,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,1517.12,REMOTO
+N00896,C0591,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00897,C0592,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,134.3,PRESENZA
+N00898,C0592,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00899,C0593,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00900,C0594,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3643.96,REMOTO
+N00901,C0595,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,114.35,REMOTO
+N00902,C0596,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00903,C0596,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,111.74,PRESENZA
+N00904,C0597,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00905,C0597,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,235.37,REMOTO
+N00906,C0597,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00907,C0598,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00908,C0598,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00909,C0599,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,110.91,PRESENZA
+N00910,C0600,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00911,C0601,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,96.17,PRESENZA
+N00912,C0601,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00913,C0602,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2063.84,PRESENZA
+N00914,C0603,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4567.5,REMOTO
+N00915,C0604,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,120.92,PRESENZA
+N00916,C0605,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,126.89,REMOTO
+N00917,C0605,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00918,C0606,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00919,C0607,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,247.98,PRESENZA
+N00920,C0607,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00921,C0608,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00922,C0610,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,143.22,PRESENZA
+N00923,C0610,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00924,C0611,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,127.34,REMOTO
+N00925,C0613,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6231.2,PRESENZA
+N00926,C0616,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,200.44,PRESENZA
+N00927,C0616,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00928,C0617,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00929,C0617,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,3777.64,PRESENZA
+N00930,C0617,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00931,C0618,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00932,C0618,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,147.14,PRESENZA
+N00933,C0619,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1699.6,REMOTO
+N00934,C0619,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00935,C0620,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00936,C0620,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,119.13,REMOTO
+N00937,C0621,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,262.09,PRESENZA
+N00938,C0621,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00939,C0622,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3990.63,PRESENZA
+N00940,C0624,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00941,C0626,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4558.28,REMOTO
+N00942,C0626,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00943,C0627,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,108.84,REMOTO
+N00944,C0627,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00945,C0628,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1794.14,PRESENZA
+N00946,C0628,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00947,C0629,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00948,C0629,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,166.24,REMOTO
+N00949,C0630,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,53.15,PRESENZA
+N00950,C0631,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,191.1,PRESENZA
+N00951,C0632,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00952,C0633,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,80.19,REMOTO
+N00953,C0634,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,180.49,REMOTO
+N00954,C0635,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00955,C0635,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,217.72,PRESENZA
+N00956,C0636,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00957,C0636,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,122.77,PRESENZA
+N00958,C0637,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00959,C0637,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,130.01,REMOTO
+N00960,C0638,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,93.32,PRESENZA
+N00961,C0640,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00962,C0640,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,5650.56,PRESENZA
+N00963,C0641,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00964,C0641,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,5343.19,REMOTO
+N00965,C0642,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00966,C0642,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,230.17,PRESENZA
+N00967,C0642,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00968,C0643,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00969,C0643,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,102.3,PRESENZA
+N00970,C0643,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00971,C0644,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00972,C0644,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,358.48,REMOTO
+N00973,C0644,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00974,C0645,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4334.73,REMOTO
+N00975,C0646,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6496.24,PRESENZA
+N00976,C0647,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00977,C0648,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1805.95,PRESENZA
+N00978,C0648,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00979,C0649,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,159.05,PRESENZA
+N00980,C0649,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00981,C0650,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,154.77,PRESENZA
+N00982,C0651,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3804.32,PRESENZA
+N00983,C0651,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00984,C0652,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,58.25,REMOTO
+N00985,C0653,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,322.05,PRESENZA
+N00986,C0654,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1745.11,PRESENZA
+N00987,C0654,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00988,C0655,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N00989,C0655,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,171.59,PRESENZA
+N00990,C0655,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00991,C0656,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,380.65,PRESENZA
+N00992,C0656,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00993,C0657,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00994,C0658,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00995,C0658,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,248.86,REMOTO
+N00996,C0659,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N00997,C0660,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3476.82,PRESENZA
+N00998,C0660,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N00999,C0661,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,165.45,REMOTO
+N01000,C0662,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01001,C0663,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,71.11,PRESENZA
+N01002,C0664,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,114.89,REMOTO
+N01003,C0664,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01004,C0665,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,129.48,REMOTO
+N01005,C0666,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01006,C0666,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,3449.64,REMOTO
+N01007,C0666,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01008,C0667,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01009,C0667,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,311.93,PRESENZA
+N01010,C0668,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,83.59,REMOTO
+N01011,C0669,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01012,C0669,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,177.79,PRESENZA
+N01013,C0669,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01014,C0670,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01015,C0670,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01016,C0671,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,202.72,PRESENZA
+N01017,C0672,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3168.64,PRESENZA
+N01018,C0672,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01019,C0673,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01020,C0673,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01021,C0675,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01022,C0675,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,195.78,REMOTO
+N01023,C0675,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01024,C0676,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01025,C0676,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,113.53,PRESENZA
+N01026,C0676,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01027,C0677,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5986.29,PRESENZA
+N01028,C0677,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01029,C0678,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,308.95,PRESENZA
+N01030,C0679,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01031,C0679,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,1969.33,REMOTO
+N01032,C0679,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01033,C0680,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,284.26,REMOTO
+N01034,C0681,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2136.61,PRESENZA
+N01035,C0681,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01036,C0683,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5044.15,PRESENZA
+N01037,C0683,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01038,C0684,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01039,C0685,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2401.88,REMOTO
+N01040,C0685,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01041,C0686,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5253.25,PRESENZA
+N01042,C0686,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01043,C0687,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,106.08,PRESENZA
+N01044,C0688,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,97.12,PRESENZA
+N01045,C0689,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5064.27,PRESENZA
+N01046,C0690,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,86.92,PRESENZA
+N01047,C0690,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01048,C0691,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4588.19,PRESENZA
+N01049,C0691,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01050,C0692,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2885.78,PRESENZA
+N01051,C0692,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01052,C0693,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01053,C0693,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,4077.82,PRESENZA
+N01054,C0694,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2243.77,PRESENZA
+N01055,C0694,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01056,C0695,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01057,C0696,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,348.4,PRESENZA
+N01058,C0697,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01059,C0700,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,80.89,PRESENZA
+N01060,C0700,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01061,C0701,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01062,C0701,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,368.32,REMOTO
+N01063,C0702,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01064,C0703,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,104.3,PRESENZA
+N01065,C0704,A02,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,110.44,PRESENZA
+N01066,C0704,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01067,C0705,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,227.44,PRESENZA
+N01068,C0706,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,69.61,PRESENZA
+N01069,C0706,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01070,C0707,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1879.08,PRESENZA
+N01071,C0708,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,193.21,PRESENZA
+N01072,C0709,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2160.68,REMOTO
+N01073,C0709,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01074,C0710,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01075,C0712,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01076,C0712,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,6254.78,REMOTO
+N01077,C0713,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,150.1,PRESENZA
+N01078,C0714,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01079,C0714,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,217.78,REMOTO
+N01080,C0715,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,176.77,PRESENZA
+N01081,C0715,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01082,C0716,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01083,C0716,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,100.06,PRESENZA
+N01084,C0717,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,201.46,REMOTO
+N01085,C0718,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,102.15,PRESENZA
+N01086,C0718,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01087,C0719,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,83.82,REMOTO
+N01088,C0721,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01089,C0721,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,184.51,PRESENZA
+N01090,C0721,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01091,C0722,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01092,C0723,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01093,C0723,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,195.54,PRESENZA
+N01094,C0724,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,116.88,PRESENZA
+N01095,C0725,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01096,C0726,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,306.25,REMOTO
+N01097,C0726,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01098,C0728,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,208.59,REMOTO
+N01099,C0729,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01100,C0729,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,197.3,PRESENZA
+N01101,C0730,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,103.61,PRESENZA
+N01102,C0731,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01103,C0731,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,81.57,REMOTO
+N01104,C0734,A02,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,318.24,REMOTO
+N01105,C0735,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1738.89,REMOTO
+N01106,C0736,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,142.93,PRESENZA
+N01107,C0736,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01108,C0737,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,104.94,PRESENZA
+N01109,C0738,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,64.22,PRESENZA
+N01110,C0738,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01111,C0739,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,216.62,PRESENZA
+N01112,C0740,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,115.51,PRESENZA
+N01113,C0740,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01114,C0742,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,178.87,PRESENZA
+N01115,C0743,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01116,C0744,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,100.55,REMOTO
+N01117,C0745,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01118,C0745,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,64.17,PRESENZA
+N01119,C0746,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,141.29,PRESENZA
+N01120,C0746,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01121,C0747,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01122,C0748,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1391.03,PRESENZA
+N01123,C0749,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,108.65,PRESENZA
+N01124,C0749,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01125,C0750,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01126,C0750,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,370.45,PRESENZA
+N01127,C0750,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01128,C0751,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1803.3,REMOTO
+N01129,C0752,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,326.53,PRESENZA
+N01130,C0752,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01131,C0753,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01132,C0753,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,206.63,PRESENZA
+N01133,C0754,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,338.53,REMOTO
+N01134,C0755,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,295.01,REMOTO
+N01135,C0755,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01136,C0756,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,105.59,PRESENZA
+N01137,C0757,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01138,C0757,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,198.44,PRESENZA
+N01139,C0758,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,107.92,REMOTO
+N01140,C0759,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,290.45,PRESENZA
+N01141,C0760,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,63.44,PRESENZA
+N01142,C0761,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01143,C0761,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,122.17,PRESENZA
+N01144,C0762,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01145,C0762,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01146,C0763,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,142.18,REMOTO
+N01147,C0765,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,185.09,REMOTO
+N01148,C0765,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01149,C0767,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2828.64,PRESENZA
+N01150,C0768,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,124.87,PRESENZA
+N01151,C0769,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,199.47,PRESENZA
+N01152,C0770,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,339.55,PRESENZA
+N01153,C0770,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01154,C0771,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,226.37,REMOTO
+N01155,C0771,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01156,C0772,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,174.77,REMOTO
+N01157,C0772,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01158,C0773,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01159,C0773,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,85.97,PRESENZA
+N01160,C0774,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,57.31,REMOTO
+N01161,C0774,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01162,C0775,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,164.99,PRESENZA
+N01163,C0776,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,292.43,REMOTO
+N01164,C0776,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01165,C0777,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5890.0,PRESENZA
+N01166,C0777,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01167,C0778,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,119.47,PRESENZA
+N01168,C0779,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,197.81,REMOTO
+N01169,C0779,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01170,C0780,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01171,C0780,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,282.14,PRESENZA
+N01172,C0781,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6314.68,PRESENZA
+N01173,C0781,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01174,C0782,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,129.17,PRESENZA
+N01175,C0782,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01176,C0783,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01177,C0783,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,192.73,PRESENZA
+N01178,C0783,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01179,C0785,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,136.57,PRESENZA
+N01180,C0786,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,179.54,PRESENZA
+N01181,C0787,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4093.42,REMOTO
+N01182,C0788,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,255.46,PRESENZA
+N01183,C0789,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01184,C0789,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,334.21,PRESENZA
+N01185,C0790,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,129.7,PRESENZA
+N01186,C0791,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01187,C0791,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,203.53,PRESENZA
+N01188,C0791,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01189,C0792,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,210.66,REMOTO
+N01190,C0792,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01191,C0793,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01192,C0794,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01193,C0794,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,216.59,PRESENZA
+N01194,C0794,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01195,C0795,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,107.12,PRESENZA
+N01196,C0795,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01197,C0796,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,297.38,PRESENZA
+N01198,C0796,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01199,C0797,A05,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,127.3,REMOTO
+N01200,C0797,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01201,C0798,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01202,C0800,A02,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,189.88,REMOTO
+N01203,C0801,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6248.53,REMOTO
+N01204,C0802,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01205,C0802,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,396.56,REMOTO
+N01206,C0802,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01207,C0803,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01208,C0803,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,2265.71,REMOTO
+N01209,C0803,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01210,C0804,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,121.37,PRESENZA
+N01211,C0805,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01212,C0806,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01213,C0806,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,108.83,PRESENZA
+N01214,C0806,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01215,C0808,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01216,C0808,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,3840.56,PRESENZA
+N01217,C0808,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01218,C0810,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01219,C0811,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01220,C0812,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01221,C0812,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,3240.72,REMOTO
+N01222,C0812,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01223,C0813,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4961.55,PRESENZA
+N01224,C0814,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01225,C0815,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01226,C0815,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,130.48,REMOTO
+N01227,C0816,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,345.5,REMOTO
+N01228,C0817,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01229,C0818,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,115.02,REMOTO
+N01230,C0818,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01231,C0819,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01232,C0821,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5226.03,REMOTO
+N01233,C0822,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,109.13,PRESENZA
+N01234,C0823,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,134.18,PRESENZA
+N01235,C0824,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01236,C0824,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,3198.84,PRESENZA
+N01237,C0825,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2042.71,PRESENZA
+N01238,C0826,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,101.62,PRESENZA
+N01239,C0828,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,244.94,PRESENZA
+N01240,C0828,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01241,C0829,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,81.16,REMOTO
+N01242,C0830,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,118.69,PRESENZA
+N01243,C0830,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01244,C0831,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4102.53,REMOTO
+N01245,C0832,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,124.97,PRESENZA
+N01246,C0833,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01247,C0833,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01248,C0834,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,77.22,PRESENZA
+N01249,C0834,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01250,C0835,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,96.85,PRESENZA
+N01251,C0836,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6289.44,PRESENZA
+N01252,C0837,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1548.49,PRESENZA
+N01253,C0838,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1547.63,REMOTO
+N01254,C0838,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01255,C0839,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,103.76,PRESENZA
+N01256,C0840,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,200.02,REMOTO
+N01257,C0841,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,203.22,REMOTO
+N01258,C0841,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01259,C0842,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01260,C0842,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,6497.51,PRESENZA
+N01261,C0843,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01262,C0843,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,101.64,PRESENZA
+N01263,C0843,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01264,C0844,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01265,C0845,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,97.82,PRESENZA
+N01266,C0846,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01267,C0846,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,124.19,PRESENZA
+N01268,C0848,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01269,C0848,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,2552.14,PRESENZA
+N01270,C0849,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6310.07,PRESENZA
+N01271,C0850,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,176.47,REMOTO
+N01272,C0850,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01273,C0851,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01274,C0851,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,318.3,REMOTO
+N01275,C0852,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01276,C0852,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01277,C0853,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01278,C0854,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,67.74,REMOTO
+N01279,C0855,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01280,C0857,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,155.31,REMOTO
+N01281,C0858,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1209.19,PRESENZA
+N01282,C0858,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01283,C0859,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01284,C0859,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,196.3,REMOTO
+N01285,C0860,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01286,C0861,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,1294.31,PRESENZA
+N01287,C0861,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01288,C0862,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,105.01,PRESENZA
+N01289,C0863,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01290,C0865,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,89.42,PRESENZA
+N01291,C0866,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01292,C0866,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,351.19,PRESENZA
+N01293,C0867,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,214.49,PRESENZA
+N01294,C0868,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,91.84,REMOTO
+N01295,C0870,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01296,C0870,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01297,C0873,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,299.05,PRESENZA
+N01298,C0873,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01299,C0874,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01300,C0875,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,139.07,REMOTO
+N01301,C0876,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01302,C0876,A06,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,255.86,PRESENZA
+N01303,C0877,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01304,C0877,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,5115.39,PRESENZA
+N01305,C0878,A02,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,156.47,REMOTO
+N01306,C0878,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01307,C0879,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,90.0,PRESENZA
+N01308,C0879,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01309,C0880,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2125.65,PRESENZA
+N01310,C0881,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,257.28,PRESENZA
+N01311,C0882,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5710.36,PRESENZA
+N01312,C0883,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01313,C0883,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,164.4,PRESENZA
+N01314,C0883,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01315,C0884,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01316,C0884,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,122.22,PRESENZA
+N01317,C0884,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01318,C0885,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01319,C0885,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,6106.6,REMOTO
+N01320,C0885,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01321,C0886,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,169.5,PRESENZA
+N01322,C0887,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01323,C0887,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,250.18,PRESENZA
+N01324,C0887,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01325,C0888,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01326,C0890,A02,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,364.11,PRESENZA
+N01327,C0891,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01328,C0891,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,1658.72,REMOTO
+N01329,C0892,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,108.06,PRESENZA
+N01330,C0893,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3304.78,REMOTO
+N01331,C0893,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01332,C0894,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2256.51,PRESENZA
+N01333,C0895,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,102.62,PRESENZA
+N01334,C0895,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01335,C0896,A02,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,91.39,REMOTO
+N01336,C0896,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01337,C0897,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,180.61,PRESENZA
+N01338,C0898,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,151.85,PRESENZA
+N01339,C0898,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01340,C0900,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,183.31,PRESENZA
+N01341,C0901,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01342,C0901,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,120.31,PRESENZA
+N01343,C0902,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2751.48,REMOTO
+N01344,C0902,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01345,C0903,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,281.16,REMOTO
+N01346,C0904,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,246.57,REMOTO
+N01347,C0904,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01348,C0906,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01349,C0906,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,5985.35,REMOTO
+N01350,C0906,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01351,C0907,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,94.29,PRESENZA
+N01352,C0908,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,381.53,PRESENZA
+N01353,C0908,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01354,C0910,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3004.28,REMOTO
+N01355,C0911,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,89.12,PRESENZA
+N01356,C0911,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01357,C0912,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,78.49,PRESENZA
+N01358,C0912,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01359,C0914,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,5940.28,REMOTO
+N01360,C0914,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01361,C0915,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,335.94,PRESENZA
+N01362,C0916,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01363,C0916,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,399.79,REMOTO
+N01364,C0919,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4698.98,PRESENZA
+N01365,C0920,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01366,C0921,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,102.08,PRESENZA
+N01367,C0921,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01368,C0922,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2658.4,PRESENZA
+N01369,C0923,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,329.79,PRESENZA
+N01370,C0924,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,159.04,PRESENZA
+N01371,C0925,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01372,C0925,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,169.33,PRESENZA
+N01373,C0927,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,106.09,PRESENZA
+N01374,C0928,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01375,C0928,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,5076.41,PRESENZA
+N01376,C0928,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01377,C0929,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,4747.26,PRESENZA
+N01378,C0930,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01379,C0930,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01380,C0931,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01381,C0931,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,60.24,PRESENZA
+N01382,C0932,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,385.21,PRESENZA
+N01383,C0933,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01384,C0933,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,149.93,PRESENZA
+N01385,C0933,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01386,C0934,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01387,C0934,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,127.26,PRESENZA
+N01388,C0934,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01389,C0935,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,297.68,PRESENZA
+N01390,C0936,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01391,C0937,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,113.92,REMOTO
+N01392,C0938,A02,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,320.9,REMOTO
+N01393,C0939,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01394,C0940,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,81.05,PRESENZA
+N01395,C0942,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01396,C0942,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,2013.71,PRESENZA
+N01397,C0943,A01,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,211.94,REMOTO
+N01398,C0944,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01399,C0944,A02,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,134.88,REMOTO
+N01400,C0946,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,2745.48,PRESENZA
+N01401,C0946,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01402,C0947,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01403,C0947,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01404,C0948,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01405,C0948,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,227.84,PRESENZA
+N01406,C0949,A01,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,209.26,PRESENZA
+N01407,C0949,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01408,C0950,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,369.99,PRESENZA
+N01409,C0951,A03,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,6257.19,REMOTO
+N01410,C0952,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01411,C0952,A04,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,4280.14,REMOTO
+N01412,C0953,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01413,C0953,A05,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,4614.29,PRESENZA
+N01414,C0953,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01415,C0954,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01416,C0954,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,54.01,PRESENZA
+N01417,C0954,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01418,C0955,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01419,C0955,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,132.76,REMOTO
+N01420,C0955,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01421,C0957,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,140.33,PRESENZA
+N01422,C0957,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01423,C0958,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,217.94,PRESENZA
+N01424,C0959,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01425,C0960,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,104.86,PRESENZA
+N01426,C0961,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3144.96,PRESENZA
+N01427,C0961,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01428,C0962,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01429,C0962,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01430,C0963,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,136.71,PRESENZA
+N01431,C0964,A04,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,190.2,PRESENZA
+N01432,C0964,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01433,C0965,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01434,C0965,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,381.01,PRESENZA
+N01435,C0965,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01436,C0966,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,207.5,PRESENZA
+N01437,C0968,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,259.51,PRESENZA
+N01438,C0969,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,275.26,PRESENZA
+N01439,C0971,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01440,C0971,A05,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,89.79,PRESENZA
+N01441,C0972,A06,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,358.23,PRESENZA
+N01442,C0972,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01443,C0974,A02,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,82.52,REMOTO
+N01444,C0974,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01445,C0975,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01446,C0975,A03,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,113.13,PRESENZA
+N01447,C0976,A04,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01448,C0977,A05,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,120.33,PRESENZA
+N01449,C0978,A06,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,190.01,PRESENZA
+N01450,C0979,A01,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01451,C0979,A01,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,6102.91,REMOTO
+N01452,C0980,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01453,C0980,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,2492.24,PRESENZA
+N01454,C0980,A02,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01455,C0981,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01456,C0981,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,323.05,PRESENZA
+N01457,C0981,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01458,C0982,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,193.37,REMOTO
+N01459,C0983,A05,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,128.86,REMOTO
+N01460,C0984,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01461,C0984,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,5865.89,PRESENZA
+N01462,C0984,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01463,C0985,A01,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,89.06,PRESENZA
+N01464,C0986,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,397.77,PRESENZA
+N01465,C0987,A03,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01466,C0987,A03,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,244.17,REMOTO
+N01467,C0987,A03,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01468,C0988,A04,PROPORRE,PS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,168.15,PRESENZA
+N01469,C0989,A05,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01470,C0990,A06,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,PRESENZA
+N01471,C0990,A06,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,109.19,PRESENZA
+N01472,C0991,A01,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,202.8,PRESENZA
+N01473,C0991,A01,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01474,C0992,A02,RIPROFILARE,,Profilo da aggiornare prima di una proposta di investimento,30,,2027-01-11,2027-02-05,0,REMOTO
+N01475,C0992,A02,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,RIPROFILARE,2027-01-11,2027-02-05,5214.68,REMOTO
+N01476,C0993,A03,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,112.02,PRESENZA
+N01477,C0994,A04,PROPORRE,CS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,105.23,PRESENZA
+N01478,C0994,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01479,C0995,A05,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01480,C0996,A06,PROPORRE,FS,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,3278.14,PRESENZA
+N01481,C0996,A06,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO
+N01482,C0998,A02,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,217.06,PRESENZA
+N01483,C0999,A03,PROPORRE,RC,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,240.68,PRESENZA
+N01484,C1000,A04,PROPORRE,SP,Opportunità commerciale da verificare nel colloquio,60,,2027-01-11,2027-02-05,209.21,PRESENZA
+N01485,C1000,A04,APPROFONDIRE,,Aggiornare i bisogni dichiarati di protezione e pianificazione,30,,2027-01-11,2027-02-05,0,REMOTO

@@ -1,0 +1,145 @@
+{
+ "_doc": "Glossario finanziario mock.",
+ "terms": [
+  {
+   "termine": "ETF",
+   "definizione": "Un ETF (Exchange Traded Fund) è un fondo d'investimento quotato in borsa che replica l'andamento di un indice di mercato, con costi generalmente contenuti e negoziabilità in tempo reale."
+  },
+  {
+   "termine": "Obbligazione",
+   "definizione": "Un'obbligazione è uno strumento di debito emesso da una società o da un governo, che prevede il rimborso del capitale a scadenza e il pagamento periodico di interessi (cedole)."
+  },
+  {
+   "termine": "Azione",
+   "definizione": "Un'azione è un titolo che rappresenta una quota di proprietà di una società e attribuisce diritti patrimoniali (dividendi) e amministrativi (voto)."
+  },
+  {
+   "termine": "Duration",
+   "definizione": "La duration è una misura della sensibilità del prezzo di un'obbligazione alle variazioni dei tassi d'interesse: più è alta, maggiore è la variazione di prezzo a parità di variazione dei tassi."
+  },
+  {
+   "termine": "NAV",
+   "definizione": "Il NAV (Net Asset Value) rappresenta il valore patrimoniale netto di un fondo, calcolato come valore delle attività meno le passività, diviso per il numero di quote."
+  },
+  {
+   "termine": "VaR",
+   "definizione": "Il VaR (Value at Risk) stima la perdita massima potenziale di un portafoglio in un determinato orizzonte temporale e con un dato livello di confidenza."
+  },
+  {
+   "termine": "Inflazione",
+   "definizione": "Inflazione: un aumento sostenuto del livello generale dei prezzi di beni e servizi, che riduce il potere d'acquisto della moneta."
+  },
+  {
+   "termine": "Stagflazione",
+   "definizione": "Stagflazione: la combinazione di stagnazione economica (crescita bassa o nulla, disoccupazione elevata) e inflazione elevata."
+  },
+  {
+   "termine": "Deflazione",
+   "definizione": "Deflazione: diminuzione generalizzata e persistente del livello dei prezzi, ovvero inflazione negativa."
+  },
+  {
+   "termine": "Spread",
+   "definizione": "Lo spread è il differenziale di rendimento tra due titoli, ad esempio tra un titolo di Stato italiano e uno tedesco di pari scadenza; misura il rischio percepito."
+  },
+  {
+   "termine": "Rating",
+   "definizione": "Il rating è un giudizio sintetico espresso da un'agenzia specializzata sul merito di credito di un emittente o di un titolo di debito."
+  },
+  {
+   "termine": "Benchmark",
+   "definizione": "Il benchmark è un parametro di riferimento (tipicamente un indice di mercato) con cui confrontare la performance di un fondo o di una linea di investimento."
+  },
+  {
+   "termine": "Volatilità",
+   "definizione": "La volatilità misura l'ampiezza delle oscillazioni del prezzo di uno strumento finanziario in un periodo: è un indicatore del rischio."
+  },
+  {
+   "termine": "Asset allocation",
+   "definizione": "L'asset allocation è la ripartizione del patrimonio tra diverse classi di attività (azioni, obbligazioni, liquidità, ecc.) in funzione di obiettivi e profilo di rischio."
+  },
+  {
+   "termine": "Diversificazione",
+   "definizione": "La diversificazione consiste nel distribuire gli investimenti su strumenti, settori o aree geografiche diverse per ridurre il rischio complessivo del portafoglio."
+  },
+  {
+   "termine": "Gestione separata",
+   "definizione": "La gestione separata è un portafoglio di investimenti, distinto dal patrimonio della compagnia, a cui sono collegate le prestazioni delle polizze rivalutabili di Ramo I; tipicamente prevede garanzie sul capitale."
+  },
+  {
+   "termine": "OICR",
+   "definizione": "Gli OICR (Organismi di Investimento Collettivo del Risparmio) sono fondi comuni e SICAV che raccolgono il risparmio di più investitori e lo investono collettivamente."
+  },
+  {
+   "termine": "Polizza multiramo",
+   "definizione": "Una polizza multiramo combina una componente di Ramo I (gestione separata, con garanzie) e una componente di Ramo III (unit linked, collegata a fondi) in un unico contratto."
+  },
+  {
+   "termine": "Unit linked",
+   "definizione": "Una polizza unit linked è un contratto assicurativo di Ramo III le cui prestazioni sono collegate al valore di quote di fondi interni o OICR; il rischio di investimento è a carico del contraente."
+  },
+  {
+   "termine": "High yield",
+   "definizione": "Le obbligazioni high yield sono titoli di debito con rating inferiore all'investment grade: offrono rendimenti più alti a fronte di un rischio di credito maggiore."
+  },
+  {
+   "termine": "Investment grade",
+   "definizione": "Investment grade indica titoli di debito con rating elevato (da BBB- in su), considerati a basso rischio di insolvenza."
+  },
+  {
+   "termine": "Tasso di interesse",
+   "definizione": "Il tasso di interesse è il prezzo del denaro, espresso in percentuale, che il debitore paga al creditore per l'uso di una somma per un certo periodo."
+  },
+  {
+   "termine": "Politica monetaria",
+   "definizione": "La politica monetaria è l'insieme delle decisioni della banca centrale su tassi di interesse e liquidità volte a garantire la stabilità dei prezzi."
+  },
+  {
+   "termine": "Quantitative easing",
+   "definizione": "Il quantitative easing è una misura di politica monetaria non convenzionale con cui la banca centrale acquista titoli sul mercato per immettere liquidità e ridurre i tassi a lungo termine."
+  },
+  {
+   "termine": "PIL",
+   "definizione": "Il PIL (Prodotto Interno Lordo) è il valore di mercato di tutti i beni e servizi finali prodotti in un Paese in un determinato periodo."
+  },
+  {
+   "termine": "Recessione",
+   "definizione": "La recessione è una fase di contrazione dell'attività economica, convenzionalmente due trimestri consecutivi di calo del PIL."
+  },
+  {
+   "termine": "Dividendo",
+   "definizione": "Il dividendo è la quota di utile che una società distribuisce ai propri azionisti."
+  },
+  {
+   "termine": "Cedola",
+   "definizione": "La cedola è l'interesse periodico pagato al possessore di un'obbligazione."
+  },
+  {
+   "termine": "Rendimento a scadenza",
+   "definizione": "Il rendimento a scadenza è il rendimento annuo che si ottiene acquistando un'obbligazione al prezzo corrente e detenendola fino a scadenza."
+  },
+  {
+   "termine": "Drawdown",
+   "definizione": "Il drawdown misura la perdita percentuale dal massimo al minimo successivo nel valore di un investimento in un certo periodo."
+  },
+  {
+   "termine": "ESG",
+   "definizione": "ESG indica i criteri ambientali (Environmental), sociali (Social) e di governance (Governance) utilizzati per valutare la sostenibilità degli investimenti."
+  },
+  {
+   "termine": "Indice di Sharpe",
+   "definizione": "L'indice di Sharpe misura il rendimento in eccesso rispetto al tasso privo di rischio per unità di volatilità: più è alto, migliore è il rapporto rendimento/rischio."
+  },
+  {
+   "termine": "Liquidità",
+   "definizione": "La liquidità rappresenta la facilità con cui un asset può essere convertito in contanti senza perdite significative di valore."
+  },
+  {
+   "termine": "Ribilanciamento",
+   "definizione": "Il ribilanciamento è l'operazione con cui si riporta il portafoglio all'asset allocation obiettivo dopo che i movimenti di mercato l'hanno modificata."
+  },
+  {
+   "termine": "PAC",
+   "definizione": "Il PAC (Piano di Accumulo del Capitale) è una modalità di investimento con versamenti periodici di importo prefissato."
+  }
+ ]
+}

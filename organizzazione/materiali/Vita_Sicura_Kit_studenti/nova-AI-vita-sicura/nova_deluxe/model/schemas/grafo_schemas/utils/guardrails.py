@@ -1,0 +1,1 @@
+risposta_guardrails_generic=''' La domanda che hai posto non è conforme alla nostra policy interna, quindi non posso rispondere.'''

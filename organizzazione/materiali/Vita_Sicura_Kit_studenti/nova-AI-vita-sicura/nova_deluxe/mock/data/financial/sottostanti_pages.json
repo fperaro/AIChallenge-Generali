@@ -1,0 +1,155 @@
+{
+ "_doc": "Pagine mock dei documenti sui sottostanti finanziari. Qui ogni pagina e' gia' testo. Dati FITTIZI.",
+ "pages": [
+  {
+   "source": "Panoramica-Gestioni-e-Fondi_Nov26.pdf",
+   "page": 3,
+   "sottostanti": [
+    "Gestione Separata Euro Gestione Classica"
+   ],
+   "text": "Gestione Separata Euro Gestione Classica. Patrimonio: 18,4 miliardi di euro. Rendimento lordo 2025: 3,45%. Composizione: titoli di Stato 58%, obbligazioni societarie 31%, azioni 6%, liquidità 5%. Duration media: 7,8 anni. Rating medio di portafoglio: BBB+. Garanzia di restituzione del capitale secondo le condizioni di polizza."
+  },
+  {
+   "source": "Panoramica-Gestioni-e-Fondi_Nov26.pdf",
+   "page": 4,
+   "sottostanti": [
+    "Gestione Separata Euro Gestione Classica"
+   ],
+   "text": "Gestione Separata Euro Gestione Classica - rendimenti storici: 2021 3,10%; 2022 3,05%; 2023 3,20%; 2024 3,38%; 2025 3,45%. Esposizione geografica dei titoli obbligazionari: Italia 52%, Europa ex Italia 33%, USA 9%, altri 6%."
+  },
+  {
+   "source": "Panoramica-Gestioni-e-Fondi_Nov26.pdf",
+   "page": 7,
+   "sottostanti": [
+    "Linea Opportunità Sicura"
+   ],
+   "text": "Linea Opportunità Sicura. Linea di investimento con meccanismo di protezione: obiettivo di protezione dell'80% del valore massimo raggiunto. Composta dai fondi OICR Fondo Vita Sicura Flessibile Protetto (40%), Fondo Vita Sicura Global Protetto (35%), Fondo Vita Sicura Trends Protetto (25%). Performance YTD al 31/10/2026: +4,1%. Livello di rischio SRI: 3 su 7."
+  },
+  {
+   "source": "Panoramica-Gestioni-e-Fondi_Nov26.pdf",
+   "page": 8,
+   "sottostanti": [
+    "Linea Soluzione Risparmio"
+   ],
+   "text": "Linea Soluzione Risparmio. Linea bilanciata prudente: obbligazionario 65%, azionario 30%, liquidità 5%. Fondi principali: Vita Sicura Obbligazionario (35%), Fondo Vita Sicura Bilanciato (30%), Euro Short Term Bond (20%), Indice Mondo Core (15%). Performance YTD al 31/10/2026: +3,6%. SRI 3."
+  },
+  {
+   "source": "Panoramica-Gestioni-e-Fondi_Nov26.pdf",
+   "page": 9,
+   "sottostanti": [
+    "Linea Traguardo Futuro"
+   ],
+   "text": "Linea Traguardo Futuro. Linea a profilo di rischio crescente nel tempo con orizzonte consigliato di 10 anni. Azionario 55%, obbligazionario 40%, liquidità 5%. Performance YTD al 31/10/2026: +6,2%. Volatilità annua a 3 anni: 8,9%. SRI 4."
+  },
+  {
+   "source": "Panoramica-Gestioni-e-Fondi_Nov26.pdf",
+   "page": 12,
+   "sottostanti": [
+    "Vita Sicura Bilanciata"
+   ],
+   "text": "Vita Sicura Bilanciata. Fondo interno bilanciato. Rendimento YTD al 31/10/2026: +3,2%. Rendimento a 3 anni annualizzato: +4,0%. Composizione: obbligazioni governative 40%, obbligazioni societarie 15%, azioni globali 40%, liquidità 5%. Benchmark: 50% indice azionario mondiale, 50% indice obbligazionario euro aggregato."
+  },
+  {
+   "source": "Panoramica-Gestioni-e-Fondi_Nov26.pdf",
+   "page": 13,
+   "sottostanti": [
+    "Vita Sicura Garantita"
+   ],
+   "text": "Vita Sicura Garantita. Fondo con garanzia di restituzione del capitale a scadenza. Rendimento YTD al 31/10/2026: +1,9%. Composizione: titoli di Stato euro 85%, liquidità 15%. Duration 3,1 anni."
+  },
+  {
+   "source": "Panoramica-Gestioni-e-Fondi_Nov26.pdf",
+   "page": 14,
+   "sottostanti": [
+    "Vita Sicura Azionaria"
+   ],
+   "text": "Vita Sicura Azionaria. Fondo interno azionario globale. Rendimento YTD al 31/10/2026: +9,7%. Esposizione geografica: Nord America 62%, Europa 22%, Asia Pacifico 10%, emergenti 6%. Primi settori: tecnologia 26%, finanza 15%, sanità 12%. SRI 5."
+  },
+  {
+   "source": "Osservatorio-Percorsi_Nov26.pdf",
+   "page": 2,
+   "sottostanti": [
+    "Linea d'investimento 1",
+    "Linea d'investimento 2",
+    "Linea d'investimento 3",
+    "Linea d'investimento 4",
+    "Linea d'investimento 5",
+    "Linea d'investimento 6"
+   ],
+   "text": "Futuro Sicuro - Gestione Programmata. Sei linee di investimento a rischio crescente. Linea 1: azionario 10% - obbligazionario 90%. Linea 2: 25-75. Linea 3: 40-60. Linea 4: 55-45. Linea 5: 70-30. Linea 6: 85-15. Performance YTD al 31/10/2026: Linea 1 +2,1%, Linea 2 +3,0%, Linea 3 +4,4%, Linea 4 +5,6%, Linea 5 +6,9%, Linea 6 +8,3%."
+  },
+  {
+   "source": "Osservatorio-Percorsi_Nov26.pdf",
+   "page": 3,
+   "sottostanti": [
+    "Linea d'investimento 3"
+   ],
+   "text": "Linea 3 Futuro Sicuro - composizione: Euro Corporate IG Bond 20%, Vita Sicura Investments Euro Govies 20%, Euro Short Duration Bond 10%, Credito Breve Termine 10%, Indice Mondo Core 15%, Europa Azionario 10%, Globale Opportunità Azionarie 10%, Flexible Global Equities 5%. Esposizione geografica azionaria: USA 58%, Europa 30%, emergenti 12%."
+  },
+  {
+   "source": "Osservatorio-Percorsi_Nov26.pdf",
+   "page": 4,
+   "sottostanti": [
+    "Linea d'investimento 5"
+   ],
+   "text": "Linea 5 Futuro Sicuro - composizione: Indice Mondo Core 20%, World Equities 15%, Europa Value Strategico 10%, Tecnologia Opportunità 10%, Global Emerging Equities 8%, Flexible Global Equities 7%, Euro Corporate IG Bond 15%, Debito Emergente Breve 5%, Obbligazionario Corporate Plus 10%. Volatilità a 3 anni: 10,8%."
+  },
+  {
+   "source": "Osservatorio-Percorsi_Nov26.pdf",
+   "page": 5,
+   "sottostanti": [
+    "Linea d'investimento 6"
+   ],
+   "text": "Linea 6 Futuro Sicuro - linea più dinamica. Azionario 85%: Indice Mondo Core 25%, World Equities 20%, Tecnologia Opportunità 15%, Global Emerging Equities 10%, Europa Core Azionario 15%. Obbligazionario 15%: Euro Short Term Bond. Drawdown massimo a 3 anni: -14,2%."
+  },
+  {
+   "source": "Osservatorio-Percorsi_Nov26.pdf",
+   "page": 6,
+   "sottostanti": [
+    "Linea d'investimento 1",
+    "Linea d'investimento 2"
+   ],
+   "text": "Linee 1 e 2 Futuro Sicuro - per ridurre la volatilità vengono utilizzati fondi obbligazionari a breve duration (Euro Short Duration Bond, Credito Breve Termine) e una quota di liquidità tattica. Duration media Linea 1: 3,2 anni; Linea 2: 3,9 anni."
+  },
+  {
+   "source": "Schede-Fondi-Futuro-Sicuro_Nov26.pdf",
+   "page": 2,
+   "sottostanti": [
+    "Fondo Interno Moderate Global",
+    "Fondo Interno Beta Defensive Equity",
+    "Fondo Interno Dynamic 0-100"
+   ],
+   "text": "Futuro Sicuro - Gestione Su Misura - Fondi Interni. Moderate Global: bilanciato globale, YTD +3,8%. Beta Defensive Equity: azionario a bassa volatilità, YTD +5,1%. Dynamic 0-100: flessibile con esposizione azionaria tra 0% e 100%, YTD +6,4%. Aggiornamento al 31/10/2026."
+  },
+  {
+   "source": "Composizioni-Suggerite_Nov26.pdf",
+   "page": 2,
+   "sottostanti": [
+    "Portafoglio Prudente",
+    "Portafoglio Equilibrato",
+    "Portafoglio Dinamico"
+   ],
+   "text": "Composizioni Suggerite (Gestione Su Misura). Prudente: 70% Moderate Global, 30% Euro Short Term Bond; rendimento YTD +3,1%. Equilibrato: 50% Moderate Global, 30% Beta Defensive Equity, 20% Dynamic 0-100; YTD +4,7%. Dinamico: 60% Dynamic 0-100, 40% Beta Defensive Equity; YTD +6,0%. Costi di gestione annui: 1,6%-2,0%."
+  },
+  {
+   "source": "Guida-Incontro-Cliente_Nov26.pdf",
+   "page": 4,
+   "sottostanti": [],
+   "text": "Guida all'Incontro Cliente - scenario dal 2019 a oggi: pandemia 2020 con calo azionario del 34% in un mese e rapido recupero; 2022 anno di inflazione elevata e rialzo dei tassi, con calo congiunto di azioni (-18%) e obbligazioni (-17%); 2023-2025 recupero trainato dalla tecnologia. Driver macroeconomici attuali: disinflazione, tagli dei tassi, crescita moderata, tensioni commerciali."
+  },
+  {
+   "source": "Guida-Incontro-Cliente_Nov26.pdf",
+   "page": 5,
+   "sottostanti": [],
+   "text": "Guida all'Incontro Cliente - come reagiscono i sottostanti: la gestione separata stabilizza il portafoglio grazie alla contabilizzazione al costo storico; le componenti unit linked riflettono subito i movimenti di mercato. Con tassi in aumento i fondi obbligazionari a lunga duration perdono valore, quelli a breve duration risentono meno. Mercati emergenti: maggiore volatilità e sensibilità al dollaro."
+  },
+  {
+   "source": "Futuro-Sicuro_Ribilanciamento-Percorsi.pdf",
+   "page": 1,
+   "sottostanti": [
+    "Linea d'investimento 4"
+   ],
+   "text": "Ribilanciamento dei Percorsi di ottobre 2026: nella Linea 4 ridotta la componente obbligazionaria governativa di 5 punti a favore dell'azionario europeo (Europa Value Strategico), per sfruttare valutazioni più contenute."
+  }
+ ]
+}

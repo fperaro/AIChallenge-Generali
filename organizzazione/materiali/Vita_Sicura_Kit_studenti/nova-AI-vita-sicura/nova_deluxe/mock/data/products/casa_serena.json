@@ -1,0 +1,89 @@
+{
+ "_doc": "Chunk MOCK (CasaSerena, famiglia CASA): contenuti di fantasia, non corrispondono a nessun prodotto reale.",
+ "documents": [
+  {
+   "page_content": "CasaSerena tutela l'abitazione dell'assicurato con le garanzie Incendio (fabbricato e contenuto), Danni da acqua, Eventi atmosferici, Furto e Responsabilità civile della famiglia. La garanzia Incendio è obbligatoria; le altre sono facoltative.",
+   "metadata": {
+    "id": "CasaSerena-1",
+    "source": "CasaSerena",
+    "page_number": 3,
+    "header": "Condizioni di Assicurazione CasaSerena",
+    "footer": "Edizione 01/2026",
+    "title": "Oggetto dell'assicurazione",
+    "article": "Art. 1",
+    "keywords": "incendio, fabbricato, contenuto",
+    "filename": "CGA_CasaSerena.pdf"
+   }
+  },
+  {
+   "page_content": "Sono indennizzati i danni materiali causati da fuoriuscita di acqua condotta a seguito di rottura accidentale degli impianti, con una franchigia di 150 euro per sinistro. Le spese di ricerca e riparazione del guasto sono rimborsate fino a 2.500 euro per anno. Sono esclusi i danni da umidità e stillicidio e le infiltrazioni da falda.",
+   "metadata": {
+    "id": "CasaSerena-2",
+    "source": "CasaSerena",
+    "page_number": 5,
+    "header": "Condizioni di Assicurazione CasaSerena",
+    "footer": "Edizione 01/2026",
+    "title": "Danni da acqua",
+    "article": "Art. 4",
+    "keywords": "acqua condotta, ricerca guasto, infiltrazioni",
+    "filename": "CGA_CasaSerena.pdf"
+   }
+  },
+  {
+   "page_content": "La garanzia Furto copre il contenuto dell'abitazione in caso di furto con scasso o introduzione clandestina. Gioielli e preziosi sono indennizzati fino al 20% della somma assicurata per il contenuto, con il massimo di 5.000 euro se non custoditi in cassaforte.",
+   "metadata": {
+    "id": "CasaSerena-3",
+    "source": "CasaSerena",
+    "page_number": 7,
+    "header": "Condizioni di Assicurazione CasaSerena",
+    "footer": "Edizione 01/2026",
+    "title": "Furto",
+    "article": "Art. 6",
+    "keywords": "furto, scasso, gioielli, preziosi",
+    "filename": "CGA_CasaSerena.pdf"
+   }
+  },
+  {
+   "page_content": "La Compagnia tiene indenne l'assicurato di quanto debba pagare quale civilmente responsabile per danni involontariamente cagionati a terzi nell'ambito della vita privata, compresi i danni causati dagli animali domestici, fino al massimale di 500.000 euro per sinistro.",
+   "metadata": {
+    "id": "CasaSerena-4",
+    "source": "CasaSerena",
+    "page_number": 9,
+    "header": "Condizioni di Assicurazione CasaSerena",
+    "footer": "Edizione 01/2026",
+    "title": "Responsabilità civile della famiglia",
+    "article": "Art. 8",
+    "keywords": "responsabilità civile, animali domestici, danni a terzi",
+    "filename": "CGA_CasaSerena.pdf"
+   }
+  },
+  {
+   "page_content": "Sono coperti i danni causati da uragano, bufera, tempesta, grandine e vento quando la violenza dell'evento sia riscontrabile su una pluralità di beni. Franchigia di 250 euro per sinistro; sono esclusi i danni a serramenti e vetrate per grandine se non è stata acquistata l'estensione specifica.",
+   "metadata": {
+    "id": "CasaSerena-5",
+    "source": "CasaSerena",
+    "page_number": 11,
+    "header": "Condizioni di Assicurazione CasaSerena",
+    "footer": "Edizione 01/2026",
+    "title": "Eventi atmosferici",
+    "article": "Art. 10",
+    "keywords": "grandine, vento, eventi atmosferici, franchigia",
+    "filename": "CGA_CasaSerena.pdf"
+   }
+  },
+  {
+   "page_content": "In caso di sinistro l'assicurato deve darne avviso alla Compagnia entro 3 giorni da quando ne ha avuto conoscenza; in caso di furto deve presentare denuncia all'autorità giudiziaria e inviarne copia alla Compagnia.",
+   "metadata": {
+    "id": "CasaSerena-6",
+    "source": "CasaSerena",
+    "page_number": 13,
+    "header": "Condizioni di Assicurazione CasaSerena",
+    "footer": "Edizione 01/2026",
+    "title": "Denuncia del sinistro",
+    "article": "Art. 14",
+    "keywords": "denuncia, sinistro, termini",
+    "filename": "CGA_CasaSerena.pdf"
+   }
+  }
+ ]
+}

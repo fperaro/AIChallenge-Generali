@@ -1,0 +1,89 @@
+{
+ "_doc": "Chunk MOCK (PensioneSerenita, famiglia PREVIDENZA): contenuti di fantasia, non corrispondono a nessun prodotto reale.",
+ "documents": [
+  {
+   "page_content": "PensioneSerenità è un piano individuale pensionistico di previdenza complementare. L'iscritto sceglie un comparto tra Garantito, Bilanciato e Azionario e può cambiarlo dopo almeno 12 mesi dall'ultima scelta.",
+   "metadata": {
+    "id": "PensioneSerenita-1",
+    "source": "PensioneSerenita",
+    "page_number": 3,
+    "header": "Regolamento PensioneSerenità",
+    "footer": "Edizione 01/2026",
+    "title": "Caratteristiche",
+    "article": "Art. 1",
+    "keywords": "piano individuale pensionistico, comparti, cambio comparto",
+    "filename": "Regolamento_PensioneSerenita.pdf"
+   }
+  },
+  {
+   "page_content": "La contribuzione è libera, con un minimo di 300 euro annui. I contributi sono deducibili dal reddito fino a 5.164,57 euro annui. Il lavoratore dipendente può versare anche il TFR.",
+   "metadata": {
+    "id": "PensioneSerenita-2",
+    "source": "PensioneSerenita",
+    "page_number": 4,
+    "header": "Regolamento PensioneSerenità",
+    "footer": "Edizione 01/2026",
+    "title": "Contribuzione",
+    "article": "Art. 4",
+    "keywords": "contribuzione, deducibilità, TFR",
+    "filename": "Regolamento_PensioneSerenita.pdf"
+   }
+  },
+  {
+   "page_content": "Le aziende convenzionate possono destinare a PensioneSerenità il contributo del datore di lavoro o il credito welfare dei dipendenti, con un minimo di 200 euro annui per dipendente. L'azienda sottoscrive l'accordo di adesione collettiva e carica l'elenco degli aderenti sulla piattaforma dedicata.",
+   "metadata": {
+    "id": "PensioneSerenita-3",
+    "source": "PensioneSerenita",
+    "page_number": 5,
+    "header": "Regolamento PensioneSerenità",
+    "footer": "Edizione 01/2026",
+    "title": "Adesione tramite welfare aziendale",
+    "article": "Art. 5",
+    "keywords": "welfare aziendale, contributo datore di lavoro, credito welfare",
+    "filename": "Regolamento_PensioneSerenita.pdf"
+   }
+  },
+  {
+   "page_content": "L'iscritto può chiedere un'anticipazione: in qualsiasi momento fino al 75% per spese sanitarie gravi; dopo 8 anni di partecipazione fino al 75% per acquisto o ristrutturazione della prima casa e fino al 30% per altre esigenze.",
+   "metadata": {
+    "id": "PensioneSerenita-4",
+    "source": "PensioneSerenita",
+    "page_number": 6,
+    "header": "Regolamento PensioneSerenità",
+    "footer": "Edizione 01/2026",
+    "title": "Anticipazioni",
+    "article": "Art. 7",
+    "keywords": "anticipazione, spese sanitarie, prima casa",
+    "filename": "Regolamento_PensioneSerenita.pdf"
+   }
+  },
+  {
+   "page_content": "La prestazione si ottiene al raggiungimento dei requisiti per la pensione obbligatoria con almeno 5 anni di partecipazione a forme pensionistiche complementari. È possibile ricevere fino al 50% in capitale e il resto in rendita.",
+   "metadata": {
+    "id": "PensioneSerenita-5",
+    "source": "PensioneSerenita",
+    "page_number": 7,
+    "header": "Regolamento PensioneSerenità",
+    "footer": "Edizione 01/2026",
+    "title": "Prestazioni pensionistiche",
+    "article": "Art. 9",
+    "keywords": "prestazione pensionistica, capitale, rendita",
+    "filename": "Regolamento_PensioneSerenita.pdf"
+   }
+  },
+  {
+   "page_content": "Il riscatto parziale del 50% è ammesso in caso di cessazione dell'attività lavorativa con inoccupazione tra 12 e 48 mesi; il riscatto totale in caso di invalidità permanente che riduca la capacità lavorativa a meno di un terzo o di inoccupazione superiore a 48 mesi.",
+   "metadata": {
+    "id": "PensioneSerenita-6",
+    "source": "PensioneSerenita",
+    "page_number": 8,
+    "header": "Regolamento PensioneSerenità",
+    "footer": "Edizione 01/2026",
+    "title": "Riscatto",
+    "article": "Art. 11",
+    "keywords": "riscatto parziale, riscatto totale, invalidità",
+    "filename": "Regolamento_PensioneSerenita.pdf"
+   }
+  }
+ ]
+}

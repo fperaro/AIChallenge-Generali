@@ -1,0 +1,6706 @@
+{
+ "_doc": "Clienti mock (dati di fantasia). Le date (visite, appuntamenti, campagne, note) sono riferite a _reference_date e vengono traslate a runtime di un multiplo di 7 giorni per restare attuali. _nota_ambiguita descrive i casi di test voluti.",
+ "_reference_date": "2026-12-02",
+ "clienti": [
+  {
+   "codice_cliente": "5100001",
+   "cdagente": "100001",
+   "nome": "Mario",
+   "cognome": "Rossi",
+   "data_nascita": "12/03/1965",
+   "sesso": "M",
+   "luogo_nascita": "Milano",
+   "codice_fiscale": "XXXXXX65X12X727X",
+   "stato_civile": "Coniugato",
+   "professione": "Impiegato amministrativo",
+   "indirizzo": {
+    "via": "Via Bergamini 18",
+    "comune": "Milano",
+    "provincia": "MI",
+    "cap": "20135"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "mario.rossi@example.com",
+    "cellulare": "+39 394 5363019"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA72459XX",
+    "scadenza": "2028-02-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000000",
+   "ultima_visita": "2026-06-16",
+   "prossima_visita": null,
+   "data_ultimo_profilo": "2025-11-17",
+   "profilo_idd": "Medio Basso",
+   "target_market": {
+    "propensione_rischio": "Prudente",
+    "orizzonte_temporale": "Breve",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "10 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "persona",
+     "investimento",
+     "previdenza",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Medio",
+     "patrimonio": "Basso",
+     "investimento": "Medio",
+     "previdenza": "Medio",
+     "risparmio": "Medio"
+    },
+    "obiettivi": [
+     "Far crescere i risparmi",
+     "Studi dei figli"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 84000,
+     "liquidita": 62000,
+     "attivita_finanziarie": 110000,
+     "immobili": "Prima casa e seconda casa"
+    }
+   },
+   "famiglia": [
+    {
+     "relazione": "Coniuge",
+     "nome": "Elena",
+     "cognome": "Galli",
+     "data_nascita": "22/07/1967"
+    },
+    {
+     "relazione": "Figlia",
+     "nome": "Chiara",
+     "cognome": "Rossi",
+     "data_nascita": "03/05/1994"
+    }
+   ],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 1000,
+     "scadenza": "2048-12-31"
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "50709944",
+     "prodotto": "SaluteProtetta",
+     "area": "Protezione salute",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Mario Rossi",
+     "premio_annuo": 988.74,
+     "rateazione": "Annuale",
+     "decorrenza": "2016-09-01",
+     "scadenza": "2031-09-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    },
+    {
+     "numero": "43622391",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Mario Rossi",
+     "premio_annuo": 6946.95,
+     "rateazione": "Mensile",
+     "decorrenza": "2014-02-01",
+     "scadenza": "2029-02-01",
+     "capitale_caso_vita": 81430.56,
+     "capitale_caso_morte": 341743.19,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "73369922",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Mario Rossi",
+     "premio_annuo": 0,
+     "rateazione": "Semestrale",
+     "decorrenza": "2022-06-01",
+     "scadenza": "2037-06-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": true,
+    "salto_rata": true,
+    "semaforo_rischio": "Giallo"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "FuturoSicuro",
+     "PensioneSerenita"
+    ],
+    "aree_bisogno": {},
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Da lavorare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-01-13",
+     "ora_inizio": "9:00",
+     "durata_minuti": 60,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-03-14",
+     "ora_inizio": "14:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-06-16",
+     "ora_inizio": "16:00",
+     "durata_minuti": 30,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-09-18",
+     "ora_inizio": "17:00",
+     "durata_minuti": 60,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-09-27",
+     "ora_inizio": "15:00",
+     "durata_minuti": 45,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Cliente assente"
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5100002",
+   "cdagente": "100001",
+   "nome": "Mario",
+   "cognome": "Rossi",
+   "data_nascita": "04/09/1988",
+   "sesso": "M",
+   "luogo_nascita": "Bari",
+   "codice_fiscale": "XXXXXX88X04X122X",
+   "stato_civile": "Celibe",
+   "professione": "Tecnico informatico",
+   "indirizzo": {
+    "via": "Via Lecco 7",
+    "comune": "Monza",
+    "provincia": "MB",
+    "cap": "20900"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "mario.rossi@example.com",
+    "cellulare": "+39 363 2677726"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA34367XX",
+    "scadenza": "2031-02-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000001",
+   "ultima_visita": "2026-02-25",
+   "prossima_visita": null,
+   "data_ultimo_profilo": "2025-01-01",
+   "profilo_idd": "Medio",
+   "target_market": {
+    "propensione_rischio": "Dinamica",
+    "orizzonte_temporale": "Lungo",
+    "preferenze_esg": "Forte interesse ESG",
+    "conoscenza_esperienza": "8 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "persona",
+     "investimento",
+     "previdenza"
+    ]
+   },
+   "fascia_reddito": "25.000 - 50.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Medio",
+     "patrimonio": "Basso",
+     "investimento": "Medio",
+     "previdenza": "Medio",
+     "risparmio": "Non espresso"
+    },
+    "obiettivi": [
+     "Studi dei figli",
+     "Far crescere i risparmi"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 130000,
+     "liquidita": 129000,
+     "attivita_finanziarie": 258000,
+     "immobili": "Prima casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Affitto",
+     "rata_mensile": 900,
+     "scadenza": null
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "73383683",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio per i figli",
+     "stato": "Uscita",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Mario Rossi",
+     "premio_annuo": 1969.73,
+     "rateazione": "Annuale",
+     "decorrenza": "2013-08-01",
+     "scadenza": "2038-08-01",
+     "capitale_caso_vita": 16427.88,
+     "capitale_caso_morte": 105243.86,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Rosso"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "FuturoSicuro"
+    ],
+    "aree_bisogno": {},
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Previdenza Fine Anno",
+     "offerta": "Versamento aggiuntivo PensioneSerenità prima del 31/12",
+     "canale": "Visita",
+     "periodo_da": "2026-11-15",
+     "periodo_a": "2026-12-31",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Richiamare a gennaio"
+    },
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Da contattare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-01-31",
+     "ora_inizio": "9:00",
+     "durata_minuti": 45,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-02-25",
+     "ora_inizio": "9:00",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-02-20",
+     "testo": "Interessato a soluzioni per la pensione."
+    },
+    {
+     "data": "2026-05-20",
+     "testo": "Ha chiesto un preventivo per la casa al mare."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5100003",
+   "cdagente": "100001",
+   "nome": "Chiara",
+   "cognome": "Rossi",
+   "data_nascita": "03/05/1994",
+   "sesso": "F",
+   "luogo_nascita": "Genova",
+   "codice_fiscale": "XXXXXX94X03X572X",
+   "stato_civile": "Nubile",
+   "professione": "Architetta libera professionista",
+   "indirizzo": {
+    "via": "Viale Umbria 44",
+    "comune": "Milano",
+    "provincia": "MI",
+    "cap": "20137"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "chiara.rossi@example.com",
+    "cellulare": "+39 354 8659656"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA73780XX",
+    "scadenza": "2030-06-15"
+   },
+   "iban_pagamento": null,
+   "ultima_visita": "2026-11-17",
+   "prossima_visita": "2027-01-01",
+   "data_ultimo_profilo": "2026-11-02",
+   "profilo_idd": "Medio Basso",
+   "target_market": {
+    "propensione_rischio": "Dinamica",
+    "orizzonte_temporale": "Medio",
+    "preferenze_esg": "Interesse ESG",
+    "conoscenza_esperienza": "6 su 10",
+    "capacita_sostenere_perdite": "Perdite limitate",
+    "bisogni_espressi": [
+     "persona"
+    ]
+   },
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Medio",
+     "patrimonio": "Non espresso",
+     "investimento": "Basso",
+     "previdenza": "Non espresso",
+     "risparmio": "Basso"
+    },
+    "obiettivi": [
+     "Tutela salute",
+     "Proteggere il reddito familiare"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 80000,
+     "liquidita": 133000,
+     "attivita_finanziarie": 187000,
+     "immobili": "Prima casa e seconda casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": null
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "FuturoSicuro",
+     "CasaSerena"
+    ],
+    "aree_bisogno": {},
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Visitato positivo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Non risponde"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-01-07",
+     "ora_inizio": "14:00",
+     "durata_minuti": 60,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-02-16",
+     "ora_inizio": "10:00",
+     "durata_minuti": 45,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-04-27",
+     "ora_inizio": "15:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-07-15",
+     "ora_inizio": "9:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Cliente assente"
+    },
+    {
+     "data": "2026-08-13",
+     "ora_inizio": "15:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Cliente assente"
+    },
+    {
+     "data": "2026-11-17",
+     "ora_inizio": "10:00",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2027-01-01",
+     "ora_inizio": "17:30",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-02-06",
+     "testo": "Preferisce essere contattato dopo le 18."
+    },
+    {
+     "data": "2026-11-02",
+     "testo": "Valuta il riscatto parziale a inizio anno."
+    }
+   ],
+   "_nota_ambiguita": "figlia di Mario Rossi (1965), cliente con scheda propria"
+  },
+  {
+   "codice_cliente": "5100004",
+   "cdagente": "100001",
+   "nome": "Anna",
+   "cognome": "Ferraro",
+   "data_nascita": "19/11/1979",
+   "sesso": "F",
+   "luogo_nascita": "Napoli",
+   "codice_fiscale": "XXXXXX79X19X364X",
+   "stato_civile": "Coniugata",
+   "professione": "Insegnante",
+   "indirizzo": {
+    "via": "Via Fratelli Bronzetti 21",
+    "comune": "Milano",
+    "provincia": "MI",
+    "cap": "20129"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "anna.ferraro@example.com",
+    "cellulare": "+39 396 8317581"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA92136XX",
+    "scadenza": "2031-07-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000003",
+   "ultima_visita": "2026-10-28",
+   "prossima_visita": "2027-01-26",
+   "data_ultimo_profilo": "2026-08-04",
+   "profilo_idd": "Alto",
+   "target_market": {
+    "propensione_rischio": "Moderata",
+    "orizzonte_temporale": "Lungo",
+    "preferenze_esg": "Interesse ESG",
+    "conoscenza_esperienza": "10 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "patrimonio",
+     "investimento",
+     "previdenza"
+    ]
+   },
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Basso",
+     "patrimonio": "Alto",
+     "investimento": "Alto",
+     "previdenza": "Medio",
+     "risparmio": "Non espresso"
+    },
+    "obiettivi": [
+     "Proteggere il reddito familiare",
+     "Studi dei figli"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 105000,
+     "liquidita": 9000,
+     "attivita_finanziarie": 143000,
+     "immobili": "Prima casa e seconda casa"
+    }
+   },
+   "famiglia": [
+    {
+     "relazione": "Coniuge",
+     "nome": "Davide",
+     "cognome": "Colombo",
+     "data_nascita": "02/02/1977"
+    },
+    {
+     "relazione": "Figlio",
+     "nome": "Tommaso",
+     "cognome": "Colombo",
+     "data_nascita": "15/06/2010"
+    }
+   ],
+   "impegni_finanziari": [
+    {
+     "tipo": "Affitto",
+     "rata_mensile": 1400,
+     "scadenza": null
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "18795134",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Davide Colombo",
+     "premio_annuo": 7005.76,
+     "rateazione": "Semestrale",
+     "decorrenza": "2021-08-01",
+     "scadenza": "2041-08-01",
+     "capitale_caso_vita": 102350.06,
+     "capitale_caso_morte": 193847.73,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "A",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "RisparmioCostante"
+    ],
+    "aree_bisogno": {
+     "patrimonio": "Alto",
+     "investimento": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [],
+   "appuntamenti": [
+    {
+     "data": "2026-08-03",
+     "ora_inizio": "16:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-10-28",
+     "ora_inizio": "10:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2027-01-26",
+     "ora_inizio": "16:30",
+     "durata_minuti": 45,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-07-05",
+     "testo": "Non ama le telefonate, meglio messaggio."
+    },
+    {
+     "data": "2026-09-25",
+     "testo": "Ha chiesto un preventivo per la casa al mare."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5100005",
+   "cdagente": "100001",
+   "nome": "Luigi",
+   "cognome": "Bianchi",
+   "data_nascita": "27/01/1958",
+   "sesso": "M",
+   "luogo_nascita": "Bari",
+   "codice_fiscale": "XXXXXX58X27X365X",
+   "stato_civile": "Vedovo",
+   "professione": "Pensionato (ex dirigente)",
+   "indirizzo": {
+    "via": "Corso Magenta 63",
+    "comune": "Milano",
+    "provincia": "MI",
+    "cap": "20123"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "luigi.bianchi@example.com",
+    "cellulare": "+39 315 2360220"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA16071XX",
+    "scadenza": "2034-05-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000004",
+   "ultima_visita": "2026-10-16",
+   "prossima_visita": null,
+   "data_ultimo_profilo": null,
+   "profilo_idd": null,
+   "target_market": null,
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": null,
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [
+    {
+     "numero": "22093050",
+     "prodotto": "CasaSerena",
+     "area": "Protezione casa",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Luigi Bianchi",
+     "premio_annuo": 293.66,
+     "rateazione": "Semestrale",
+     "decorrenza": "2023-07-01",
+     "scadenza": "2033-07-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    },
+    {
+     "numero": "33174640",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio per i figli",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Luigi Bianchi",
+     "premio_annuo": 1248.44,
+     "rateazione": "Annuale",
+     "decorrenza": "2020-09-01",
+     "scadenza": "2040-09-01",
+     "capitale_caso_vita": 21979.25,
+     "capitale_caso_morte": 34628.51,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "FuturoSicuro"
+    ],
+    "aree_bisogno": {},
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": false
+    }
+   },
+   "campagne": [],
+   "appuntamenti": [
+    {
+     "data": "2026-06-29",
+     "ora_inizio": "9:00",
+     "durata_minuti": 45,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-07-25",
+     "ora_inizio": "10:00",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-10-16",
+     "ora_inizio": "17:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-07-09",
+     "testo": "Valuta il riscatto parziale a inizio anno."
+    },
+    {
+     "data": "2026-08-25",
+     "testo": "Figlio in partenza per l'universita' a settembre."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5100006",
+   "cdagente": "100001",
+   "nome": "Giorgio",
+   "cognome": "Esposito",
+   "data_nascita": "14/02/1983",
+   "sesso": "M",
+   "luogo_nascita": "Bari",
+   "codice_fiscale": "XXXXXX83X14X166X",
+   "stato_civile": "Celibe",
+   "professione": "Operaio specializzato",
+   "indirizzo": {
+    "via": "Via Borgo Palazzo 90",
+    "comune": "Bergamo",
+    "provincia": "BG",
+    "cap": "24122"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "giorgio.esposito@example.com",
+    "cellulare": "+39 352 6055966"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA89050XX",
+    "scadenza": "2027-06-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000005",
+   "ultima_visita": "2026-11-29",
+   "prossima_visita": null,
+   "data_ultimo_profilo": "2026-05-16",
+   "profilo_idd": "Basso",
+   "target_market": {
+    "propensione_rischio": "Moderata",
+    "orizzonte_temporale": "Medio",
+    "preferenze_esg": "Interesse ESG",
+    "conoscenza_esperienza": "9 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "persona",
+     "previdenza",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "50.000 - 100.000 EUR",
+   "fascia_patrimonio": "< 50.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Alto",
+     "patrimonio": "Basso",
+     "investimento": "Non espresso",
+     "previdenza": "Medio",
+     "risparmio": "Medio"
+    },
+    "obiettivi": [
+     "Acquisto casa",
+     "Tutela salute"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 108000,
+     "liquidita": 47000,
+     "attivita_finanziarie": 29000,
+     "immobili": "Prima casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [
+    {
+     "numero": "43427281",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Giorgio Esposito",
+     "premio_annuo": 0,
+     "rateazione": "Annuale",
+     "decorrenza": "2012-08-01",
+     "scadenza": "2032-08-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    },
+    {
+     "numero": "23686772",
+     "prodotto": "PensioneSerenita",
+     "area": "Previdenza complementare",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Giorgio Esposito",
+     "premio_annuo": 2646.88,
+     "rateazione": "Annuale",
+     "decorrenza": "2025-04-01",
+     "scadenza": "2050-04-01",
+     "capitale_caso_vita": 30052.12,
+     "capitale_caso_morte": 149955.85,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [
+     {
+      "polizza": "23686772",
+      "rate_arretrate": 3,
+      "importo": 661.72
+     }
+    ],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Giallo"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "PensioneSerenita"
+    ],
+    "aree_bisogno": {
+     "persona": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Da lavorare",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Non risponde"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-07-04",
+     "ora_inizio": "11:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-11-29",
+     "ora_inizio": "17:00",
+     "durata_minuti": 30,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-11-23",
+     "testo": "Non ama le telefonate, meglio messaggio."
+    }
+   ],
+   "_nota_ambiguita": "stesso cognome della moglie di Roberto Marino (Silvia Esposito), ma NON imparentato"
+  },
+  {
+   "codice_cliente": "5100007",
+   "cdagente": "100001",
+   "nome": "Francesca",
+   "cognome": "Moretti",
+   "data_nascita": "21/06/1990",
+   "sesso": "F",
+   "luogo_nascita": "Napoli",
+   "codice_fiscale": "XXXXXX90X21X219X",
+   "stato_civile": "Nubile",
+   "professione": "Infermiera",
+   "indirizzo": {
+    "via": "Via Italia 3",
+    "comune": "Monza",
+    "provincia": "MB",
+    "cap": "20900"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "francesca.moretti@example.com",
+    "cellulare": "+39 387 5494358"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA50931XX",
+    "scadenza": "2030-07-15"
+   },
+   "iban_pagamento": null,
+   "ultima_visita": "2026-05-22",
+   "prossima_visita": "2027-02-20",
+   "data_ultimo_profilo": "2025-01-01",
+   "profilo_idd": "Medio Alto",
+   "target_market": {
+    "propensione_rischio": "Prudente",
+    "orizzonte_temporale": "Breve",
+    "preferenze_esg": "Forte interesse ESG",
+    "conoscenza_esperienza": "5 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "previdenza",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "< 25.000 EUR",
+   "fascia_patrimonio": "< 50.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Non espresso",
+     "patrimonio": "Basso",
+     "investimento": "Basso",
+     "previdenza": "Alto",
+     "risparmio": "Alto"
+    },
+    "obiettivi": [
+     "Proteggere il reddito familiare",
+     "Integrare la pensione"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 100000,
+     "liquidita": 87000,
+     "attivita_finanziarie": 285000,
+     "immobili": "Prima casa e seconda casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Affitto",
+     "rata_mensile": 1200,
+     "scadenza": null
+    }
+   ],
+   "polizze": [],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": null
+   },
+   "nbo": {
+    "prodotti_consigliati": [],
+    "aree_bisogno": {
+     "previdenza": "Alto",
+     "risparmio": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Previdenza Fine Anno",
+     "offerta": "Versamento aggiuntivo PensioneSerenità prima del 31/12",
+     "canale": "Visita",
+     "periodo_da": "2026-11-15",
+     "periodo_a": "2026-12-31",
+     "stato": "Da lavorare",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Non risponde"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-01-08",
+     "ora_inizio": "17:00",
+     "durata_minuti": 45,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-01-21",
+     "ora_inizio": "16:00",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-05-02",
+     "ora_inizio": "15:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-05-04",
+     "ora_inizio": "17:00",
+     "durata_minuti": 45,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-05-22",
+     "ora_inizio": "11:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2027-02-20",
+     "ora_inizio": "17:30",
+     "durata_minuti": 30,
+     "tipo": "Visita per Profilo",
+     "stato": "Pianificato",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-09-24",
+     "testo": "Ha chiesto un preventivo per la casa al mare."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5100008",
+   "cdagente": "100001",
+   "nome": "Roberto",
+   "cognome": "Marino",
+   "data_nascita": "05/12/1969",
+   "sesso": "M",
+   "luogo_nascita": "Genova",
+   "codice_fiscale": "XXXXXX69X05X996X",
+   "stato_civile": "Coniugato",
+   "professione": "Ristoratore",
+   "indirizzo": {
+    "via": "Via Paolo Sarpi 30",
+    "comune": "Milano",
+    "provincia": "MI",
+    "cap": "20154"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "roberto.marino@example.com",
+    "cellulare": "+39 353 8530188"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA47740XX",
+    "scadenza": "2028-02-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000007",
+   "ultima_visita": "2026-08-29",
+   "prossima_visita": "2026-12-04",
+   "data_ultimo_profilo": "2026-08-04",
+   "profilo_idd": "Alto",
+   "target_market": {
+    "propensione_rischio": "Moderata",
+    "orizzonte_temporale": "Breve",
+    "preferenze_esg": "Interesse ESG",
+    "conoscenza_esperienza": "4 su 10",
+    "capacita_sostenere_perdite": "Perdite limitate",
+    "bisogni_espressi": [
+     "persona",
+     "patrimonio",
+     "investimento",
+     "previdenza"
+    ]
+   },
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "< 50.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Medio",
+     "patrimonio": "Medio",
+     "investimento": "Medio",
+     "previdenza": "Alto",
+     "risparmio": "Basso"
+    },
+    "obiettivi": [
+     "Tutela salute",
+     "Integrare la pensione"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 115000,
+     "liquidita": 144000,
+     "attivita_finanziarie": 293000,
+     "immobili": "Prima casa"
+    }
+   },
+   "famiglia": [
+    {
+     "relazione": "Coniuge",
+     "nome": "Silvia",
+     "cognome": "Esposito",
+     "data_nascita": "11/01/1971"
+    },
+    {
+     "relazione": "Figlio",
+     "nome": "Andrea",
+     "cognome": "Marino",
+     "data_nascita": "09/09/2001"
+    },
+    {
+     "relazione": "Figlia",
+     "nome": "Sofia",
+     "cognome": "Marino",
+     "data_nascita": "17/12/2005"
+    }
+   ],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 900,
+     "scadenza": "2041-12-31"
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "88220482",
+     "prodotto": "SaluteProtetta",
+     "area": "Protezione salute",
+     "stato": "Uscita",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Roberto Marino",
+     "premio_annuo": 675.3,
+     "rateazione": "Annuale",
+     "decorrenza": "2013-09-01",
+     "scadenza": "2023-09-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    },
+    {
+     "numero": "83960310",
+     "prodotto": "PensioneSerenita",
+     "area": "Previdenza complementare",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Silvia Esposito",
+     "premio_annuo": 2114.52,
+     "rateazione": "Annuale",
+     "decorrenza": "2018-02-01",
+     "scadenza": "2033-02-01",
+     "capitale_caso_vita": 32917.81,
+     "capitale_caso_morte": 91600.74,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "39673100",
+     "prodotto": "CasaSerena",
+     "area": "Protezione casa",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Silvia Esposito",
+     "premio_annuo": 269.0,
+     "rateazione": "Semestrale",
+     "decorrenza": "2021-10-01",
+     "scadenza": "2046-10-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "PensioneSerenita"
+    ],
+    "aree_bisogno": {
+     "previdenza": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Da lavorare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Richiamare a gennaio"
+    },
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Da contattare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Richiamare a gennaio"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-12-04",
+     "ora_inizio": "15:30",
+     "durata_minuti": 30,
+     "tipo": "Visita commerciale",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2027-01-26",
+     "ora_inizio": "17:30",
+     "durata_minuti": 45,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5100009",
+   "cdagente": "100001",
+   "nome": "Elisa",
+   "cognome": "Lombardi",
+   "data_nascita": "30/04/1985",
+   "sesso": "F",
+   "luogo_nascita": "Torino",
+   "codice_fiscale": "XXXXXX85X30X980X",
+   "stato_civile": "Coniugata",
+   "professione": "Impiegata bancaria",
+   "indirizzo": {
+    "via": "Viale Gramsci 140",
+    "comune": "Sesto San Giovanni",
+    "provincia": "MI",
+    "cap": "20099"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "elisa.lombardi@example.com",
+    "cellulare": "+39 384 8654825"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA86594XX",
+    "scadenza": "2034-05-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000008",
+   "ultima_visita": "2026-10-23",
+   "prossima_visita": "2026-12-10",
+   "data_ultimo_profilo": "2026-05-16",
+   "profilo_idd": "Alto",
+   "target_market": {
+    "propensione_rischio": "Moderata",
+    "orizzonte_temporale": "Medio",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "4 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "persona",
+     "patrimonio",
+     "investimento",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "< 25.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Medio",
+     "patrimonio": "Alto",
+     "investimento": "Alto",
+     "previdenza": "Non espresso",
+     "risparmio": "Medio"
+    },
+    "obiettivi": [
+     "Tutela salute",
+     "Studi dei figli"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 107000,
+     "liquidita": 93000,
+     "attivita_finanziarie": 329000,
+     "immobili": "Prima casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 1200,
+     "scadenza": "2049-12-31"
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "28366758",
+     "prodotto": "SaluteProtetta",
+     "area": "Protezione salute e infortuni",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Elisa Lombardi",
+     "premio_annuo": 221.89,
+     "rateazione": "Annuale",
+     "decorrenza": "2015-12-01",
+     "scadenza": "2040-12-01",
+     "capitale_caso_vita": 3484.21,
+     "capitale_caso_morte": 8512.89,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "86923525",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Elisa Lombardi",
+     "premio_annuo": 0,
+     "rateazione": "Annuale",
+     "decorrenza": "2018-08-01",
+     "scadenza": "2043-08-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    },
+    {
+     "numero": "79817085",
+     "prodotto": "CasaSerena",
+     "area": "Protezione casa",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Elisa Lombardi",
+     "premio_annuo": 360.35,
+     "rateazione": "Semestrale",
+     "decorrenza": "2024-01-01",
+     "scadenza": "2034-01-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "M",
+    "proroga": false,
+    "salto_rata": true,
+    "semaforo_rischio": "Giallo"
+   },
+   "nbo": {
+    "prodotti_consigliati": [],
+    "aree_bisogno": {
+     "patrimonio": "Alto",
+     "investimento": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Da lavorare",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Interessato"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-12-10",
+     "ora_inizio": "16:30",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-10-22",
+     "testo": "Ha chiesto un preventivo per la casa al mare."
+    },
+    {
+     "data": "2026-03-13",
+     "testo": "Non ama le telefonate, meglio messaggio."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5100010",
+   "cdagente": "100001",
+   "nome": "Stefano",
+   "cognome": "Galli",
+   "data_nascita": "17/09/1961",
+   "sesso": "M",
+   "luogo_nascita": "Milano",
+   "codice_fiscale": "XXXXXX61X17X521X",
+   "stato_civile": "Coniugato",
+   "professione": "Medico di base",
+   "indirizzo": {
+    "via": "Via Bergamini 22",
+    "comune": "Milano",
+    "provincia": "MI",
+    "cap": "20135"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "stefano.galli@example.com",
+    "cellulare": "+39 317 7355484"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA74449XX",
+    "scadenza": "2029-01-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000009",
+   "ultima_visita": "2026-06-25",
+   "prossima_visita": "2026-12-10",
+   "data_ultimo_profilo": null,
+   "profilo_idd": null,
+   "target_market": null,
+   "fascia_reddito": "25.000 - 50.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": null,
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [
+    {
+     "numero": "10863698",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio per i figli",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Stefano Galli",
+     "premio_annuo": 2159.81,
+     "rateazione": "Mensile",
+     "decorrenza": "2014-03-01",
+     "scadenza": "2024-03-01",
+     "capitale_caso_vita": 25935.62,
+     "capitale_caso_morte": 124092.82,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "70669220",
+     "prodotto": "SaluteProtetta",
+     "area": "Protezione salute",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Stefano Galli",
+     "premio_annuo": 735.53,
+     "rateazione": "Annuale",
+     "decorrenza": "2023-07-01",
+     "scadenza": "2038-07-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "M",
+    "proroga": true,
+    "salto_rata": false,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [],
+    "aree_bisogno": {
+     "previdenza": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": false
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Da contattare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-12-10",
+     "ora_inizio": "16:30",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Agenzia",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-10-16",
+     "testo": "Preferisce essere contattato dopo le 18."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5100011",
+   "cdagente": "100001",
+   "nome": "Valentina",
+   "cognome": "Ricci",
+   "data_nascita": "09/03/1997",
+   "sesso": "F",
+   "luogo_nascita": "Bari",
+   "codice_fiscale": "XXXXXX97X09X946X",
+   "stato_civile": "Nubile",
+   "professione": "Studentessa lavoratrice",
+   "indirizzo": {
+    "via": "Via Manzoni 15",
+    "comune": "Monza",
+    "provincia": "MB",
+    "cap": "20900"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "valentina.ricci@example.com",
+    "cellulare": "+39 396 5401017"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA69877XX",
+    "scadenza": "2029-05-15"
+   },
+   "iban_pagamento": null,
+   "ultima_visita": null,
+   "prossima_visita": null,
+   "data_ultimo_profilo": "2025-01-01",
+   "profilo_idd": "Medio",
+   "target_market": {
+    "propensione_rischio": "Prudente",
+    "orizzonte_temporale": "Medio",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "9 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "patrimonio"
+    ]
+   },
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "< 50.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Non espresso",
+     "patrimonio": "Medio",
+     "investimento": "Basso",
+     "previdenza": "Non espresso",
+     "risparmio": "Non espresso"
+    },
+    "obiettivi": [
+     "Far crescere i risparmi",
+     "Integrare la pensione"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 48000,
+     "liquidita": 36000,
+     "attivita_finanziarie": 99000,
+     "immobili": "Prima casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 1200,
+     "scadenza": "2041-12-31"
+    }
+   ],
+   "polizze": [],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": null
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "PensioneSerenita",
+     "SaluteProtetta"
+    ],
+    "aree_bisogno": {},
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Visitato negativo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    },
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Richiamare a gennaio"
+    },
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Visitato negativo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Richiamare a gennaio"
+    }
+   ],
+   "appuntamenti": [],
+   "note": [
+    {
+     "data": "2026-04-18",
+     "testo": "Non ama le telefonate, meglio messaggio."
+    },
+    {
+     "data": "2026-04-01",
+     "testo": "Figlio in partenza per l'universita' a settembre."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5100012",
+   "cdagente": "100001",
+   "nome": "Antonio",
+   "cognome": "De Luca",
+   "data_nascita": "23/10/1954",
+   "sesso": "M",
+   "luogo_nascita": "Milano",
+   "codice_fiscale": "XXXXXX54X23X519X",
+   "stato_civile": "Coniugato",
+   "professione": "Pensionato",
+   "indirizzo": {
+    "via": "Via Statuto 5",
+    "comune": "Bergamo",
+    "provincia": "BG",
+    "cap": "24123"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "antonio.deluca@example.com",
+    "cellulare": "+39 325 3258154"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA42294XX",
+    "scadenza": "2028-01-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000011",
+   "ultima_visita": "2026-07-04",
+   "prossima_visita": null,
+   "data_ultimo_profilo": "2025-01-01",
+   "profilo_idd": "Basso",
+   "target_market": {
+    "propensione_rischio": "Moderata",
+    "orizzonte_temporale": "Medio",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "10 su 10",
+    "capacita_sostenere_perdite": "Nessuna perdita",
+    "bisogni_espressi": [
+     "investimento"
+    ]
+   },
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Basso",
+     "patrimonio": "Basso",
+     "investimento": "Alto",
+     "previdenza": "Basso",
+     "risparmio": "Basso"
+    },
+    "obiettivi": [
+     "Proteggere il reddito familiare",
+     "Tutela salute"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 71000,
+     "liquidita": 166000,
+     "attivita_finanziarie": 196000,
+     "immobili": "Nessuno"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [
+    {
+     "numero": "78707214",
+     "prodotto": "PensioneSerenita",
+     "area": "Previdenza complementare",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Antonio De Luca",
+     "premio_annuo": 1921.63,
+     "rateazione": "Annuale",
+     "decorrenza": "2020-10-01",
+     "scadenza": "2030-10-01",
+     "capitale_caso_vita": 25671.28,
+     "capitale_caso_morte": 49331.71,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "97767996",
+     "prodotto": "SaluteProtetta",
+     "area": "Protezione salute",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Antonio De Luca",
+     "premio_annuo": 1371.81,
+     "rateazione": "Mensile",
+     "decorrenza": "2021-07-01",
+     "scadenza": "2031-07-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    },
+    {
+     "numero": "17992814",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Antonio De Luca",
+     "premio_annuo": 0,
+     "rateazione": "Mensile",
+     "decorrenza": "2020-02-01",
+     "scadenza": "2030-02-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "B",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Giallo"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "FuturoSicuro",
+     "RisparmioCostante"
+    ],
+    "aree_bisogno": {
+     "investimento": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Da contattare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Richiamare a gennaio"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-02-20",
+     "ora_inizio": "17:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-07-04",
+     "ora_inizio": "14:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-07-05",
+     "ora_inizio": "9:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-08-14",
+     "ora_inizio": "9:00",
+     "durata_minuti": 45,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Cliente assente"
+    },
+    {
+     "data": "2026-11-27",
+     "ora_inizio": "16:00",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Cliente assente"
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5200013",
+   "cdagente": "100002",
+   "nome": "Paolo",
+   "cognome": "Conti",
+   "data_nascita": "08/08/1972",
+   "sesso": "M",
+   "luogo_nascita": "Genova",
+   "codice_fiscale": "XXXXXX72X08X452X",
+   "stato_civile": "Coniugato",
+   "professione": "Commerciante",
+   "indirizzo": {
+    "via": "Via Cola di Rienzo 45",
+    "comune": "Roma",
+    "provincia": "RM",
+    "cap": "00192"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "paolo.conti@example.com",
+    "cellulare": "+39 387 1873402"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA77373XX",
+    "scadenza": "2034-06-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000012",
+   "ultima_visita": "2026-07-23",
+   "prossima_visita": "2026-12-03",
+   "data_ultimo_profilo": "2026-05-16",
+   "profilo_idd": "Medio Basso",
+   "target_market": {
+    "propensione_rischio": "Moderata",
+    "orizzonte_temporale": "Medio",
+    "preferenze_esg": "Interesse ESG",
+    "conoscenza_esperienza": "9 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "persona",
+     "investimento"
+    ]
+   },
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "< 50.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Alto",
+     "patrimonio": "Basso",
+     "investimento": "Alto",
+     "previdenza": "Non espresso",
+     "risparmio": "Basso"
+    },
+    "obiettivi": [
+     "Proteggere il reddito familiare",
+     "Acquisto casa"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 136000,
+     "liquidita": 142000,
+     "attivita_finanziarie": 186000,
+     "immobili": "Nessuno"
+    }
+   },
+   "famiglia": [
+    {
+     "relazione": "Coniuge",
+     "nome": "Laura",
+     "cognome": "Esposito",
+     "data_nascita": "30/10/1974"
+    }
+   ],
+   "impegni_finanziari": [],
+   "polizze": [
+    {
+     "numero": "74765263",
+     "prodotto": "SaluteProtetta",
+     "area": "Protezione salute e infortuni",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Laura Esposito",
+     "premio_annuo": 698.31,
+     "rateazione": "Mensile",
+     "decorrenza": "2018-01-01",
+     "scadenza": "2033-01-01",
+     "capitale_caso_vita": 10263.96,
+     "capitale_caso_morte": 32438.49,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "38219499",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio e protezione famiglia",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Laura Esposito",
+     "premio_annuo": 397.36,
+     "rateazione": "Annuale",
+     "decorrenza": "2019-06-01",
+     "scadenza": "2039-06-01",
+     "capitale_caso_vita": 6428.19,
+     "capitale_caso_morte": 20628.96,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "B",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Giallo"
+   },
+   "nbo": {
+    "prodotti_consigliati": [],
+    "aree_bisogno": {
+     "persona": "Alto",
+     "investimento": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Da lavorare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Non risponde"
+    },
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Interessato"
+    },
+    {
+     "nome": "Previdenza Fine Anno",
+     "offerta": "Versamento aggiuntivo PensioneSerenità prima del 31/12",
+     "canale": "Visita",
+     "periodo_da": "2026-11-15",
+     "periodo_a": "2026-12-31",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Non risponde"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-01-22",
+     "ora_inizio": "14:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-02-17",
+     "ora_inizio": "10:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-05-18",
+     "ora_inizio": "17:00",
+     "durata_minuti": 45,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-07-19",
+     "ora_inizio": "11:00",
+     "durata_minuti": 45,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-07-23",
+     "ora_inizio": "10:00",
+     "durata_minuti": 45,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-10-18",
+     "ora_inizio": "14:00",
+     "durata_minuti": 60,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Cliente assente"
+    },
+    {
+     "data": "2026-12-03",
+     "ora_inizio": "14:30",
+     "durata_minuti": 30,
+     "tipo": "Visita per Profilo",
+     "stato": "Pianificato",
+     "luogo": "Videochiamata",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5200014",
+   "cdagente": "100002",
+   "nome": "Marco",
+   "cognome": "Ricci",
+   "data_nascita": "15/05/1976",
+   "sesso": "M",
+   "luogo_nascita": "Torino",
+   "codice_fiscale": "XXXXXX76X15X691X",
+   "stato_civile": "Coniugato",
+   "professione": "Avvocato",
+   "indirizzo": {
+    "via": "Viale Parioli 50",
+    "comune": "Roma",
+    "provincia": "RM",
+    "cap": "00197"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "marco.ricci@example.com",
+    "cellulare": "+39 372 4950145"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA84102XX",
+    "scadenza": "2030-04-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000013",
+   "ultima_visita": "2026-05-27",
+   "prossima_visita": "2026-12-17",
+   "data_ultimo_profilo": "2026-05-16",
+   "profilo_idd": "Medio",
+   "target_market": {
+    "propensione_rischio": "Prudente",
+    "orizzonte_temporale": "Breve",
+    "preferenze_esg": "Interesse ESG",
+    "conoscenza_esperienza": "9 su 10",
+    "capacita_sostenere_perdite": "Perdite limitate",
+    "bisogni_espressi": []
+   },
+   "fascia_reddito": "< 25.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Basso",
+     "patrimonio": "Non espresso",
+     "investimento": "Basso",
+     "previdenza": "Basso",
+     "risparmio": "Non espresso"
+    },
+    "obiettivi": [
+     "Acquisto casa",
+     "Integrare la pensione"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 46000,
+     "liquidita": 38000,
+     "attivita_finanziarie": 254000,
+     "immobili": "Prima casa e seconda casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [
+    {
+     "numero": "96027814",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio e protezione famiglia",
+     "stato": "Uscita",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Marco Ricci",
+     "premio_annuo": 821.54,
+     "rateazione": "Mensile",
+     "decorrenza": "2022-03-01",
+     "scadenza": "2037-03-01",
+     "capitale_caso_vita": 13913.85,
+     "capitale_caso_morte": 17415.79,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Giallo"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "PensioneSerenita",
+     "FuturoSicuro"
+    ],
+    "aree_bisogno": {},
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Da lavorare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Richiamare a gennaio"
+    },
+    {
+     "nome": "Previdenza Fine Anno",
+     "offerta": "Versamento aggiuntivo PensioneSerenità prima del 31/12",
+     "canale": "Visita",
+     "periodo_da": "2026-11-15",
+     "periodo_a": "2026-12-31",
+     "stato": "Visitato positivo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Interessato"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-05-27",
+     "ora_inizio": "14:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-07-21",
+     "ora_inizio": "11:00",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-12-17",
+     "ora_inizio": "16:30",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2027-02-20",
+     "ora_inizio": "15:30",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Pianificato",
+     "luogo": "Agenzia",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-05-20",
+     "testo": "Interessato a soluzioni per la pensione."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5200015",
+   "cdagente": "100002",
+   "nome": "Giuseppe",
+   "cognome": "Russo",
+   "data_nascita": "01/01/1960",
+   "sesso": "M",
+   "luogo_nascita": "Torino",
+   "codice_fiscale": "XXXXXX60X01X664X",
+   "stato_civile": "Coniugato",
+   "professione": "Pensionato",
+   "indirizzo": {
+    "via": "Via Marmorata 120",
+    "comune": "Roma",
+    "provincia": "RM",
+    "cap": "00153"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "giuseppe.russo@example.com",
+    "cellulare": "+39 395 5619271"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA31620XX",
+    "scadenza": "2027-02-15"
+   },
+   "iban_pagamento": null,
+   "ultima_visita": "2026-11-20",
+   "prossima_visita": "2026-12-17",
+   "data_ultimo_profilo": null,
+   "profilo_idd": null,
+   "target_market": null,
+   "fascia_reddito": "< 25.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": null,
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 900,
+     "scadenza": "2030-12-31"
+    }
+   ],
+   "polizze": [],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": null
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "RisparmioCostante"
+    ],
+    "aree_bisogno": {},
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": false
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Visitato positivo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Richiamare a gennaio"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-12-17",
+     "ora_inizio": "14:30",
+     "durata_minuti": 60,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5200016",
+   "cdagente": "100002",
+   "nome": "Giuseppe",
+   "cognome": "Russo",
+   "data_nascita": "19/07/1992",
+   "sesso": "M",
+   "luogo_nascita": "Genova",
+   "codice_fiscale": "XXXXXX92X19X900X",
+   "stato_civile": "Celibe",
+   "professione": "Steward",
+   "indirizzo": {
+    "via": "Via della Scafa 210",
+    "comune": "Fiumicino",
+    "provincia": "RM",
+    "cap": "00054"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "giuseppe.russo@example.com",
+    "cellulare": "+39 319 5570910"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA72186XX",
+    "scadenza": "2029-02-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000015",
+   "ultima_visita": "2026-10-27",
+   "prossima_visita": null,
+   "data_ultimo_profilo": "2026-11-02",
+   "profilo_idd": "Medio Alto",
+   "target_market": {
+    "propensione_rischio": "Moderata",
+    "orizzonte_temporale": "Medio",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "6 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "persona"
+    ]
+   },
+   "fascia_reddito": "< 25.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Medio",
+     "patrimonio": "Basso",
+     "investimento": "Non espresso",
+     "previdenza": "Non espresso",
+     "risparmio": "Basso"
+    },
+    "obiettivi": [
+     "Integrare la pensione",
+     "Tutela salute"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 75000,
+     "liquidita": 17000,
+     "attivita_finanziarie": 130000,
+     "immobili": "Nessuno"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 1100,
+     "scadenza": "2048-12-31"
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "29763339",
+     "prodotto": "SaluteProtetta",
+     "area": "Protezione salute e infortuni",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Giuseppe Russo",
+     "premio_annuo": 227.47,
+     "rateazione": "Annuale",
+     "decorrenza": "2015-01-01",
+     "scadenza": "2025-01-01",
+     "capitale_caso_vita": 2742.59,
+     "capitale_caso_morte": 10993.12,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [
+     {
+      "polizza": "29763339",
+      "rate_arretrate": 1,
+      "importo": 56.87
+     }
+    ],
+    "priorita_scadenza": "A",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Rosso"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "PensioneSerenita"
+    ],
+    "aree_bisogno": {},
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Visitato positivo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Richiamare a gennaio"
+    },
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Da contattare",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Richiamare a gennaio"
+    },
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Visitato negativo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Non risponde"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-03-17",
+     "ora_inizio": "10:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-04-10",
+     "ora_inizio": "17:00",
+     "durata_minuti": 45,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-05-11",
+     "ora_inizio": "9:00",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Cliente assente"
+    },
+    {
+     "data": "2026-05-29",
+     "ora_inizio": "14:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Cliente assente"
+    },
+    {
+     "data": "2026-10-27",
+     "ora_inizio": "14:00",
+     "durata_minuti": 30,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-11-21",
+     "ora_inizio": "11:00",
+     "durata_minuti": 60,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5200017",
+   "cdagente": "100002",
+   "nome": "Martina",
+   "cognome": "Colombo",
+   "data_nascita": "28/02/1987",
+   "sesso": "F",
+   "luogo_nascita": "Palermo",
+   "codice_fiscale": "XXXXXX87X28X256X",
+   "stato_civile": "Coniugata",
+   "professione": "Farmacista",
+   "indirizzo": {
+    "via": "Via Merulana 88",
+    "comune": "Roma",
+    "provincia": "RM",
+    "cap": "00185"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "martina.colombo@example.com",
+    "cellulare": "+39 391 5286166"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA41410XX",
+    "scadenza": "2029-01-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000016",
+   "ultima_visita": "2026-06-19",
+   "prossima_visita": null,
+   "data_ultimo_profilo": "2025-11-17",
+   "profilo_idd": "Medio Basso",
+   "target_market": {
+    "propensione_rischio": "Dinamica",
+    "orizzonte_temporale": "Breve",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "3 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "persona",
+     "investimento",
+     "previdenza",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "25.000 - 50.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Alto",
+     "patrimonio": "Non espresso",
+     "investimento": "Alto",
+     "previdenza": "Alto",
+     "risparmio": "Alto"
+    },
+    "obiettivi": [
+     "Acquisto casa",
+     "Tutela salute"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 22000,
+     "liquidita": 105000,
+     "attivita_finanziarie": 237000,
+     "immobili": "Prima casa e seconda casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [
+    {
+     "numero": "64964270",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio per i figli",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Martina Colombo",
+     "premio_annuo": 1404.17,
+     "rateazione": "Annuale",
+     "decorrenza": "2018-04-01",
+     "scadenza": "2033-04-01",
+     "capitale_caso_vita": 11404.02,
+     "capitale_caso_morte": 45048.23,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "90813559",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Martina Colombo",
+     "premio_annuo": 28792.03,
+     "rateazione": "Mensile",
+     "decorrenza": "2022-03-01",
+     "scadenza": "2042-03-01",
+     "capitale_caso_vita": 237375.3,
+     "capitale_caso_morte": 753153.24,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "71309091",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Martina Colombo",
+     "premio_annuo": 2218.95,
+     "rateazione": "Annuale",
+     "decorrenza": "2022-11-01",
+     "scadenza": "2042-11-01",
+     "capitale_caso_vita": 27384.93,
+     "capitale_caso_morte": 81682.32,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "A",
+    "proroga": false,
+    "salto_rata": true,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "SaluteProtetta",
+     "RisparmioCostante"
+    ],
+    "aree_bisogno": {
+     "persona": "Alto",
+     "investimento": "Alto",
+     "previdenza": "Alto",
+     "risparmio": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Visitato negativo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Interessato"
+    },
+    {
+     "nome": "Previdenza Fine Anno",
+     "offerta": "Versamento aggiuntivo PensioneSerenità prima del 31/12",
+     "canale": "Visita",
+     "periodo_da": "2026-11-15",
+     "periodo_a": "2026-12-31",
+     "stato": "Visitato positivo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": null
+    },
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Da lavorare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-01-20",
+     "ora_inizio": "9:00",
+     "durata_minuti": 45,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Cliente assente"
+    },
+    {
+     "data": "2026-04-08",
+     "ora_inizio": "14:00",
+     "durata_minuti": 30,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-05-22",
+     "ora_inizio": "10:00",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-05-24",
+     "ora_inizio": "9:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-06-19",
+     "ora_inizio": "14:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-11-23",
+     "ora_inizio": "14:00",
+     "durata_minuti": 45,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Cliente assente"
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-07-20",
+     "testo": "Interessato a soluzioni per la pensione."
+    },
+    {
+     "data": "2026-03-15",
+     "testo": "Figlio in partenza per l'universita' a settembre."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5200018",
+   "cdagente": "100002",
+   "nome": "Alessandro",
+   "cognome": "Bruno",
+   "data_nascita": "12/12/1979",
+   "sesso": "M",
+   "luogo_nascita": "Bari",
+   "codice_fiscale": "XXXXXX79X12X585X",
+   "stato_civile": "Coniugato",
+   "professione": "Geometra",
+   "indirizzo": {
+    "via": "Via Tiburtina Valeria 40",
+    "comune": "Tivoli",
+    "provincia": "RM",
+    "cap": "00019"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "alessandro.bruno@example.com",
+    "cellulare": "+39 391 1905230"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA35990XX",
+    "scadenza": "2031-05-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000017",
+   "ultima_visita": "2026-10-28",
+   "prossima_visita": "2027-01-01",
+   "data_ultimo_profilo": "2025-01-01",
+   "profilo_idd": "Basso",
+   "target_market": {
+    "propensione_rischio": "Dinamica",
+    "orizzonte_temporale": "Lungo",
+    "preferenze_esg": "Interesse ESG",
+    "conoscenza_esperienza": "2 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "persona",
+     "patrimonio",
+     "previdenza"
+    ]
+   },
+   "fascia_reddito": "25.000 - 50.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Alto",
+     "patrimonio": "Alto",
+     "investimento": "Basso",
+     "previdenza": "Alto",
+     "risparmio": "Non espresso"
+    },
+    "obiettivi": [
+     "Acquisto casa",
+     "Far crescere i risparmi"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 122000,
+     "liquidita": 102000,
+     "attivita_finanziarie": 93000,
+     "immobili": "Nessuno"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [
+    {
+     "numero": "82502455",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio per i figli",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Alessandro Bruno",
+     "premio_annuo": 914.44,
+     "rateazione": "Annuale",
+     "decorrenza": "2017-05-01",
+     "scadenza": "2032-05-01",
+     "capitale_caso_vita": 11531.14,
+     "capitale_caso_morte": 45590.14,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "95969784",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Alessandro Bruno",
+     "premio_annuo": 8418.99,
+     "rateazione": "Semestrale",
+     "decorrenza": "2025-09-01",
+     "scadenza": "2040-09-01",
+     "capitale_caso_vita": 168222.9,
+     "capitale_caso_morte": 189323.82,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "30255532",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Alessandro Bruno",
+     "premio_annuo": 0,
+     "rateazione": "Mensile",
+     "decorrenza": "2024-04-01",
+     "scadenza": "2039-04-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "A",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Giallo"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "PensioneSerenita",
+     "FuturoSicuro"
+    ],
+    "aree_bisogno": {
+     "persona": "Alto",
+     "patrimonio": "Alto",
+     "previdenza": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Da lavorare",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Richiamare a gennaio"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-01-06",
+     "ora_inizio": "15:00",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-02-17",
+     "ora_inizio": "10:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-03-30",
+     "ora_inizio": "11:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-04-22",
+     "ora_inizio": "11:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-10-28",
+     "ora_inizio": "17:00",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2027-01-01",
+     "ora_inizio": "11:30",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Pianificato",
+     "luogo": "Agenzia",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-11-02",
+     "testo": "Ha chiesto un preventivo per la casa al mare."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5200019",
+   "cdagente": "100002",
+   "nome": "Federica",
+   "cognome": "Gallo",
+   "data_nascita": "06/06/1995",
+   "sesso": "F",
+   "luogo_nascita": "Genova",
+   "codice_fiscale": "XXXXXX95X06X681X",
+   "stato_civile": "Nubile",
+   "professione": "Grafica freelance",
+   "indirizzo": {
+    "via": "Via del Pigneto 9",
+    "comune": "Roma",
+    "provincia": "RM",
+    "cap": "00176"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "federica.gallo@example.com",
+    "cellulare": "+39 374 3436090"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA75016XX",
+    "scadenza": "2029-04-15"
+   },
+   "iban_pagamento": null,
+   "ultima_visita": "2026-09-04",
+   "prossima_visita": "2026-12-10",
+   "data_ultimo_profilo": "2026-11-02",
+   "profilo_idd": "Medio Basso",
+   "target_market": {
+    "propensione_rischio": "Dinamica",
+    "orizzonte_temporale": "Lungo",
+    "preferenze_esg": "Interesse ESG",
+    "conoscenza_esperienza": "4 su 10",
+    "capacita_sostenere_perdite": "Perdite limitate",
+    "bisogni_espressi": [
+     "previdenza"
+    ]
+   },
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Basso",
+     "patrimonio": "Basso",
+     "investimento": "Basso",
+     "previdenza": "Alto",
+     "risparmio": "Basso"
+    },
+    "obiettivi": [
+     "Integrare la pensione",
+     "Proteggere il reddito familiare"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 93000,
+     "liquidita": 68000,
+     "attivita_finanziarie": 273000,
+     "immobili": "Prima casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 1200,
+     "scadenza": "2045-12-31"
+    }
+   ],
+   "polizze": [],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": null
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "CasaSerena",
+     "FuturoSicuro"
+    ],
+    "aree_bisogno": {
+     "previdenza": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Previdenza Fine Anno",
+     "offerta": "Versamento aggiuntivo PensioneSerenità prima del 31/12",
+     "canale": "Visita",
+     "periodo_da": "2026-11-15",
+     "periodo_a": "2026-12-31",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Interessato"
+    },
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Visitato positivo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Interessato"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-03-22",
+     "ora_inizio": "10:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-08-21",
+     "ora_inizio": "11:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-09-04",
+     "ora_inizio": "10:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-12-10",
+     "ora_inizio": "17:30",
+     "durata_minuti": 60,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5200020",
+   "cdagente": "100002",
+   "nome": "Luca",
+   "cognome": "Costa",
+   "data_nascita": "03/03/1968",
+   "sesso": "M",
+   "luogo_nascita": "Torino",
+   "codice_fiscale": "XXXXXX68X03X741X",
+   "stato_civile": "Divorziato",
+   "professione": "Imprenditore edile",
+   "indirizzo": {
+    "via": "Via Matteotti 11",
+    "comune": "Frascati",
+    "provincia": "RM",
+    "cap": "00044"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "luca.costa@example.com",
+    "cellulare": "+39 373 2755599"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA81724XX",
+    "scadenza": "2034-01-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000019",
+   "ultima_visita": "2025-10-28",
+   "prossima_visita": "2026-12-17",
+   "data_ultimo_profilo": null,
+   "profilo_idd": null,
+   "target_market": null,
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": null,
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Affitto",
+     "rata_mensile": 1300,
+     "scadenza": null
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "36776077",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "Uscita",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Luca Costa",
+     "premio_annuo": 0,
+     "rateazione": "Semestrale",
+     "decorrenza": "2013-09-01",
+     "scadenza": "2028-09-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Giallo"
+   },
+   "nbo": {
+    "prodotti_consigliati": [],
+    "aree_bisogno": {
+     "persona": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": false
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Richiamare a gennaio"
+    },
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Da contattare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-05-01",
+     "ora_inizio": "9:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Cliente assente"
+    },
+    {
+     "data": "2026-06-23",
+     "ora_inizio": "9:00",
+     "durata_minuti": 60,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-10-02",
+     "ora_inizio": "15:00",
+     "durata_minuti": 45,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-12-17",
+     "ora_inizio": "15:30",
+     "durata_minuti": 60,
+     "tipo": "Visita commerciale",
+     "stato": "Pianificato",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-08-26",
+     "testo": "Non ama le telefonate, meglio messaggio."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5200021",
+   "cdagente": "100002",
+   "nome": "Sara",
+   "cognome": "Fontana",
+   "data_nascita": "25/09/1982",
+   "sesso": "F",
+   "luogo_nascita": "Torino",
+   "codice_fiscale": "XXXXXX82X25X811X",
+   "stato_civile": "Coniugata",
+   "professione": "Impiegata pubblica",
+   "indirizzo": {
+    "via": "Via Trionfale 300",
+    "comune": "Roma",
+    "provincia": "RM",
+    "cap": "00136"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "sara.fontana@example.com",
+    "cellulare": "+39 392 6634759"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA88608XX",
+    "scadenza": "2034-03-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000020",
+   "ultima_visita": "2026-10-12",
+   "prossima_visita": null,
+   "data_ultimo_profilo": "2026-08-04",
+   "profilo_idd": "Medio",
+   "target_market": {
+    "propensione_rischio": "Dinamica",
+    "orizzonte_temporale": "Medio",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "4 su 10",
+    "capacita_sostenere_perdite": "Perdite limitate",
+    "bisogni_espressi": [
+     "persona",
+     "patrimonio",
+     "investimento"
+    ]
+   },
+   "fascia_reddito": "< 25.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Medio",
+     "patrimonio": "Alto",
+     "investimento": "Alto",
+     "previdenza": "Basso",
+     "risparmio": "Basso"
+    },
+    "obiettivi": [
+     "Proteggere il reddito familiare",
+     "Far crescere i risparmi"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 72000,
+     "liquidita": 90000,
+     "attivita_finanziarie": 114000,
+     "immobili": "Nessuno"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 400,
+     "scadenza": "2046-12-31"
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "32733542",
+     "prodotto": "CasaSerena",
+     "area": "Protezione casa",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Sara Fontana",
+     "premio_annuo": 321.88,
+     "rateazione": "Annuale",
+     "decorrenza": "2025-06-01",
+     "scadenza": "2035-06-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    },
+    {
+     "numero": "70317548",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio e protezione famiglia",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Sara Fontana",
+     "premio_annuo": 870.02,
+     "rateazione": "Mensile",
+     "decorrenza": "2017-08-01",
+     "scadenza": "2037-08-01",
+     "capitale_caso_vita": 10392.3,
+     "capitale_caso_morte": 20627.28,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [
+     {
+      "polizza": "70317548",
+      "rate_arretrate": 1,
+      "importo": 217.5
+     }
+    ],
+    "priorita_scadenza": "M",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [],
+    "aree_bisogno": {
+     "patrimonio": "Alto",
+     "investimento": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Da contattare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-07-21",
+     "ora_inizio": "10:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-10-12",
+     "ora_inizio": "9:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5200022",
+   "cdagente": "100002",
+   "nome": "Davide",
+   "cognome": "Caruso",
+   "data_nascita": "10/10/1973",
+   "sesso": "M",
+   "luogo_nascita": "Milano",
+   "codice_fiscale": "XXXXXX73X10X954X",
+   "stato_civile": "Coniugato",
+   "professione": "Agricoltore",
+   "indirizzo": {
+    "via": "Piazza Garibaldi 2",
+    "comune": "Tivoli",
+    "provincia": "RM",
+    "cap": "00019"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "davide.caruso@example.com",
+    "cellulare": "+39 321 3666633"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA75013XX",
+    "scadenza": "2027-08-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000021",
+   "ultima_visita": "2026-11-10",
+   "prossima_visita": "2026-12-10",
+   "data_ultimo_profilo": "2025-11-17",
+   "profilo_idd": "Basso",
+   "target_market": {
+    "propensione_rischio": "Dinamica",
+    "orizzonte_temporale": "Lungo",
+    "preferenze_esg": "Forte interesse ESG",
+    "conoscenza_esperienza": "10 su 10",
+    "capacita_sostenere_perdite": "Nessuna perdita",
+    "bisogni_espressi": []
+   },
+   "fascia_reddito": "50.000 - 100.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Non espresso",
+     "patrimonio": "Basso",
+     "investimento": "Non espresso",
+     "previdenza": "Non espresso",
+     "risparmio": "Basso"
+    },
+    "obiettivi": [
+     "Far crescere i risparmi",
+     "Integrare la pensione"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 41000,
+     "liquidita": 173000,
+     "attivita_finanziarie": 87000,
+     "immobili": "Prima casa e seconda casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Affitto",
+     "rata_mensile": 1100,
+     "scadenza": null
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "73706075",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio per i figli",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Davide Caruso",
+     "premio_annuo": 2381.5,
+     "rateazione": "Mensile",
+     "decorrenza": "2019-04-01",
+     "scadenza": "2034-04-01",
+     "capitale_caso_vita": 41583.0,
+     "capitale_caso_morte": 48975.2,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "41172431",
+     "prodotto": "PensioneSerenita",
+     "area": "Previdenza complementare",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Davide Caruso",
+     "premio_annuo": 4216.25,
+     "rateazione": "Semestrale",
+     "decorrenza": "2013-03-01",
+     "scadenza": "2038-03-01",
+     "capitale_caso_vita": 64890.96,
+     "capitale_caso_morte": 90070.92,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "97082634",
+     "prodotto": "SaluteProtetta",
+     "area": "Protezione salute e infortuni",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Davide Caruso",
+     "premio_annuo": 546.96,
+     "rateazione": "Annuale",
+     "decorrenza": "2020-08-01",
+     "scadenza": "2030-08-01",
+     "capitale_caso_vita": 5195.31,
+     "capitale_caso_morte": 31241.13,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "B",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "CasaSerena"
+    ],
+    "aree_bisogno": {},
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [],
+   "appuntamenti": [
+    {
+     "data": "2026-02-05",
+     "ora_inizio": "16:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-11-10",
+     "ora_inizio": "14:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-12-10",
+     "ora_inizio": "11:30",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5200023",
+   "cdagente": "100002",
+   "nome": "Giulia",
+   "cognome": "Mancini",
+   "data_nascita": "14/04/2000",
+   "sesso": "F",
+   "luogo_nascita": "Bari",
+   "codice_fiscale": "XXXXXX00X14X418X",
+   "stato_civile": "Nubile",
+   "professione": "Dottoranda",
+   "indirizzo": {
+    "via": "Viale XXI Aprile 12",
+    "comune": "Roma",
+    "provincia": "RM",
+    "cap": "00162"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "giulia.mancini@example.com",
+    "cellulare": "+39 363 4189899"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA33662XX",
+    "scadenza": "2028-09-15"
+   },
+   "iban_pagamento": null,
+   "ultima_visita": "2026-10-23",
+   "prossima_visita": null,
+   "data_ultimo_profilo": "2026-08-04",
+   "profilo_idd": "Alto",
+   "target_market": {
+    "propensione_rischio": "Prudente",
+    "orizzonte_temporale": "Lungo",
+    "preferenze_esg": "Interesse ESG",
+    "conoscenza_esperienza": "7 su 10",
+    "capacita_sostenere_perdite": "Perdite limitate",
+    "bisogni_espressi": [
+     "patrimonio",
+     "previdenza",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "25.000 - 50.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Basso",
+     "patrimonio": "Medio",
+     "investimento": "Non espresso",
+     "previdenza": "Alto",
+     "risparmio": "Alto"
+    },
+    "obiettivi": [
+     "Studi dei figli",
+     "Far crescere i risparmi"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 36000,
+     "liquidita": 73000,
+     "attivita_finanziarie": 138000,
+     "immobili": "Prima casa e seconda casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 600,
+     "scadenza": "2043-12-31"
+    }
+   ],
+   "polizze": [],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": null
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "SaluteProtetta"
+    ],
+    "aree_bisogno": {
+     "previdenza": "Alto",
+     "risparmio": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Visitato negativo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Non risponde"
+    }
+   ],
+   "appuntamenti": [],
+   "note": [
+    {
+     "data": "2026-07-22",
+     "testo": "Preferisce essere contattato dopo le 18."
+    },
+    {
+     "data": "2026-03-13",
+     "testo": "Figlio in partenza per l'universita' a settembre."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5200024",
+   "cdagente": "100002",
+   "nome": "Matteo",
+   "cognome": "Rinaldi",
+   "data_nascita": "20/08/1964",
+   "sesso": "M",
+   "luogo_nascita": "Bologna",
+   "codice_fiscale": "XXXXXX64X20X789X",
+   "stato_civile": "Coniugato",
+   "professione": "Pilota",
+   "indirizzo": {
+    "via": "Via Torre Clementina 30",
+    "comune": "Fiumicino",
+    "provincia": "RM",
+    "cap": "00054"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "matteo.rinaldi@example.com",
+    "cellulare": "+39 376 4281755"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA86322XX",
+    "scadenza": "2028-02-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000023",
+   "ultima_visita": "2026-11-11",
+   "prossima_visita": null,
+   "data_ultimo_profilo": "2026-05-16",
+   "profilo_idd": "Basso",
+   "target_market": {
+    "propensione_rischio": "Moderata",
+    "orizzonte_temporale": "Breve",
+    "preferenze_esg": "Forte interesse ESG",
+    "conoscenza_esperienza": "6 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "investimento",
+     "previdenza",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "50.000 - 100.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Non espresso",
+     "patrimonio": "Non espresso",
+     "investimento": "Medio",
+     "previdenza": "Medio",
+     "risparmio": "Medio"
+    },
+    "obiettivi": [
+     "Studi dei figli",
+     "Integrare la pensione"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 65000,
+     "liquidita": 75000,
+     "attivita_finanziarie": 277000,
+     "immobili": "Prima casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 1100,
+     "scadenza": "2047-12-31"
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "81147208",
+     "prodotto": "SaluteProtetta",
+     "area": "Protezione salute",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Matteo Rinaldi",
+     "premio_annuo": 939.0,
+     "rateazione": "Semestrale",
+     "decorrenza": "2021-05-01",
+     "scadenza": "2046-05-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "M",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "RisparmioCostante"
+    ],
+    "aree_bisogno": {},
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Visitato negativo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    },
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Interessato"
+    },
+    {
+     "nome": "Previdenza Fine Anno",
+     "offerta": "Versamento aggiuntivo PensioneSerenità prima del 31/12",
+     "canale": "Visita",
+     "periodo_da": "2026-11-15",
+     "periodo_a": "2026-12-31",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Richiamare a gennaio"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-05-28",
+     "ora_inizio": "15:00",
+     "durata_minuti": 45,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-11-11",
+     "ora_inizio": "15:00",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-07-29",
+     "testo": "Preferisce essere contattato dopo le 18."
+    },
+    {
+     "data": "2026-06-12",
+     "testo": "Figlio in partenza per l'universita' a settembre."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5200025",
+   "cdagente": "100002",
+   "nome": "Anna",
+   "cognome": "Ferrara",
+   "data_nascita": "02/02/1971",
+   "sesso": "F",
+   "luogo_nascita": "Torino",
+   "codice_fiscale": "XXXXXX71X02X432X",
+   "stato_civile": "Coniugata",
+   "professione": "Commercialista",
+   "indirizzo": {
+    "via": "Via Cola di Rienzo 160",
+    "comune": "Roma",
+    "provincia": "RM",
+    "cap": "00195"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "anna.ferrara@example.com",
+    "cellulare": "+39 371 4320641"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA97868XX",
+    "scadenza": "2029-08-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000024",
+   "ultima_visita": null,
+   "prossima_visita": "2026-12-04",
+   "data_ultimo_profilo": null,
+   "profilo_idd": null,
+   "target_market": null,
+   "fascia_reddito": "50.000 - 100.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": null,
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [
+    {
+     "numero": "22319390",
+     "prodotto": "SaluteProtetta",
+     "area": "Protezione salute e infortuni",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Anna Ferrara",
+     "premio_annuo": 297.05,
+     "rateazione": "Mensile",
+     "decorrenza": "2015-03-01",
+     "scadenza": "2035-03-01",
+     "capitale_caso_vita": 4958.77,
+     "capitale_caso_morte": 15041.93,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "95252004",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Anna Ferrara",
+     "premio_annuo": 0,
+     "rateazione": "Semestrale",
+     "decorrenza": "2019-12-01",
+     "scadenza": "2044-12-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    },
+    {
+     "numero": "21424397",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Anna Ferrara",
+     "premio_annuo": 28825.78,
+     "rateazione": "Mensile",
+     "decorrenza": "2016-08-01",
+     "scadenza": "2031-08-01",
+     "capitale_caso_vita": 466240.97,
+     "capitale_caso_morte": 1683692.8,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "M",
+    "proroga": false,
+    "salto_rata": true,
+    "semaforo_rischio": "Giallo"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "CasaSerena"
+    ],
+    "aree_bisogno": {
+     "investimento": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": false
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Visitato positivo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-12-04",
+     "ora_inizio": "10:30",
+     "durata_minuti": 60,
+     "tipo": "Visita commerciale",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-02-23",
+     "testo": "Valuta il riscatto parziale a inizio anno."
+    }
+   ],
+   "_nota_ambiguita": "cliente di un ALTRO consulente: 'Ana Ferrara' per 100001 non deve trovarla"
+  },
+  {
+   "codice_cliente": "5300026",
+   "cdagente": "100003",
+   "nome": "Giovanni",
+   "cognome": "Barbieri",
+   "data_nascita": "11/11/1966",
+   "sesso": "M",
+   "luogo_nascita": "Genova",
+   "codice_fiscale": "XXXXXX66X11X546X",
+   "stato_civile": "Coniugato",
+   "professione": "Ingegnere",
+   "indirizzo": {
+    "via": "Corso Vittorio Emanuele II 80",
+    "comune": "Torino",
+    "provincia": "TO",
+    "cap": "10128"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "giovanni.barbieri@example.com",
+    "cellulare": "+39 373 9467985"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA95705XX",
+    "scadenza": "2034-08-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000025",
+   "ultima_visita": "2026-06-25",
+   "prossima_visita": "2027-01-01",
+   "data_ultimo_profilo": "2026-11-02",
+   "profilo_idd": "Basso",
+   "target_market": {
+    "propensione_rischio": "Moderata",
+    "orizzonte_temporale": "Medio",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "2 su 10",
+    "capacita_sostenere_perdite": "Perdite limitate",
+    "bisogni_espressi": [
+     "persona",
+     "patrimonio",
+     "investimento",
+     "previdenza"
+    ]
+   },
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Alto",
+     "patrimonio": "Medio",
+     "investimento": "Alto",
+     "previdenza": "Medio",
+     "risparmio": "Non espresso"
+    },
+    "obiettivi": [
+     "Acquisto casa",
+     "Integrare la pensione"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 79000,
+     "liquidita": 58000,
+     "attivita_finanziarie": 219000,
+     "immobili": "Prima casa e seconda casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [
+    {
+     "numero": "44317281",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio per i figli",
+     "stato": "Uscita",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Giovanni Barbieri",
+     "premio_annuo": 676.31,
+     "rateazione": "Annuale",
+     "decorrenza": "2022-08-01",
+     "scadenza": "2032-08-01",
+     "capitale_caso_vita": 10084.31,
+     "capitale_caso_morte": 33246.83,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [
+     {
+      "polizza": "44317281",
+      "rate_arretrate": 1,
+      "importo": 169.08
+     }
+    ],
+    "priorita_scadenza": "M",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "FuturoSicuro",
+     "RisparmioCostante"
+    ],
+    "aree_bisogno": {
+     "persona": "Alto",
+     "investimento": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Visitato positivo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Non risponde"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2027-01-01",
+     "ora_inizio": "14:30",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Pianificato",
+     "luogo": "Videochiamata",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2027-02-20",
+     "ora_inizio": "9:30",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Videochiamata",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-09-13",
+     "testo": "Interessato a soluzioni per la pensione."
+    },
+    {
+     "data": "2026-05-20",
+     "testo": "Valuta il riscatto parziale a inizio anno."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5300027",
+   "cdagente": "100003",
+   "nome": "Laura",
+   "cognome": "Testa",
+   "data_nascita": "07/07/1989",
+   "sesso": "F",
+   "luogo_nascita": "Milano",
+   "codice_fiscale": "XXXXXX89X07X530X",
+   "stato_civile": "Nubile",
+   "professione": "Ricercatrice",
+   "indirizzo": {
+    "via": "Via Po 25",
+    "comune": "Torino",
+    "provincia": "TO",
+    "cap": "10153"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "laura.testa@example.com",
+    "cellulare": "+39 368 2255441"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA15311XX",
+    "scadenza": "2032-02-15"
+   },
+   "iban_pagamento": null,
+   "ultima_visita": "2026-08-18",
+   "prossima_visita": "2026-12-04",
+   "data_ultimo_profilo": "2026-08-04",
+   "profilo_idd": "Medio Basso",
+   "target_market": {
+    "propensione_rischio": "Prudente",
+    "orizzonte_temporale": "Breve",
+    "preferenze_esg": "Forte interesse ESG",
+    "conoscenza_esperienza": "6 su 10",
+    "capacita_sostenere_perdite": "Perdite limitate",
+    "bisogni_espressi": [
+     "patrimonio",
+     "previdenza"
+    ]
+   },
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Basso",
+     "patrimonio": "Alto",
+     "investimento": "Basso",
+     "previdenza": "Alto",
+     "risparmio": "Non espresso"
+    },
+    "obiettivi": [
+     "Far crescere i risparmi",
+     "Acquisto casa"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 95000,
+     "liquidita": 101000,
+     "attivita_finanziarie": 364000,
+     "immobili": "Nessuno"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": null
+   },
+   "nbo": {
+    "prodotti_consigliati": [],
+    "aree_bisogno": {
+     "patrimonio": "Alto",
+     "previdenza": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Visitato negativo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-02-03",
+     "ora_inizio": "9:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-03-17",
+     "ora_inizio": "10:00",
+     "durata_minuti": 60,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-04-27",
+     "ora_inizio": "14:00",
+     "durata_minuti": 60,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-08-18",
+     "ora_inizio": "17:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-09-24",
+     "ora_inizio": "10:00",
+     "durata_minuti": 60,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-11-07",
+     "ora_inizio": "16:00",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-12-04",
+     "ora_inizio": "10:30",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Pianificato",
+     "luogo": "Agenzia",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2027-01-26",
+     "ora_inizio": "17:30",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Pianificato",
+     "luogo": "Agenzia",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-03-29",
+     "testo": "Preferisce essere contattato dopo le 18."
+    },
+    {
+     "data": "2026-11-10",
+     "testo": "Non ama le telefonate, meglio messaggio."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5300028",
+   "cdagente": "100003",
+   "nome": "Simone",
+   "cognome": "Villa",
+   "data_nascita": "29/05/1984",
+   "sesso": "M",
+   "luogo_nascita": "Bari",
+   "codice_fiscale": "XXXXXX84X29X625X",
+   "stato_civile": "Coniugato",
+   "professione": "Elettricista",
+   "indirizzo": {
+    "via": "Strada Genova 15",
+    "comune": "Moncalieri",
+    "provincia": "TO",
+    "cap": "10024"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "simone.villa@example.com",
+    "cellulare": "+39 325 1377346"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA47351XX",
+    "scadenza": "2030-08-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000027",
+   "ultima_visita": "2026-09-18",
+   "prossima_visita": "2026-12-04",
+   "data_ultimo_profilo": "2025-11-17",
+   "profilo_idd": "Alto",
+   "target_market": {
+    "propensione_rischio": "Dinamica",
+    "orizzonte_temporale": "Lungo",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "2 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "patrimonio"
+    ]
+   },
+   "fascia_reddito": "< 25.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Basso",
+     "patrimonio": "Alto",
+     "investimento": "Basso",
+     "previdenza": "Non espresso",
+     "risparmio": "Non espresso"
+    },
+    "obiettivi": [
+     "Proteggere il reddito familiare",
+     "Studi dei figli"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 107000,
+     "liquidita": 159000,
+     "attivita_finanziarie": 49000,
+     "immobili": "Nessuno"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Affitto",
+     "rata_mensile": 1200,
+     "scadenza": null
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "82419021",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio per i figli",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Simone Villa",
+     "premio_annuo": 717.66,
+     "rateazione": "Semestrale",
+     "decorrenza": "2015-02-01",
+     "scadenza": "2030-02-01",
+     "capitale_caso_vita": 7875.65,
+     "capitale_caso_morte": 21237.85,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "20567246",
+     "prodotto": "CasaSerena",
+     "area": "Protezione casa",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Simone Villa",
+     "premio_annuo": 321.9,
+     "rateazione": "Semestrale",
+     "decorrenza": "2023-11-01",
+     "scadenza": "2033-11-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": true,
+    "salto_rata": false,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "SaluteProtetta",
+     "PensioneSerenita"
+    ],
+    "aree_bisogno": {
+     "patrimonio": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Previdenza Fine Anno",
+     "offerta": "Versamento aggiuntivo PensioneSerenità prima del 31/12",
+     "canale": "Visita",
+     "periodo_da": "2026-11-15",
+     "periodo_a": "2026-12-31",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Richiamare a gennaio"
+    },
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Visitato positivo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Non risponde"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-02-09",
+     "ora_inizio": "15:00",
+     "durata_minuti": 45,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Cliente assente"
+    },
+    {
+     "data": "2026-02-26",
+     "ora_inizio": "9:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-03-03",
+     "ora_inizio": "9:00",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-05-31",
+     "ora_inizio": "15:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-06-02",
+     "ora_inizio": "9:00",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Cliente assente"
+    },
+    {
+     "data": "2026-09-18",
+     "ora_inizio": "9:00",
+     "durata_minuti": 45,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-12-04",
+     "ora_inizio": "11:30",
+     "durata_minuti": 45,
+     "tipo": "Visita per Profilo",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5300029",
+   "cdagente": "100003",
+   "nome": "Paola",
+   "cognome": "Ferri",
+   "data_nascita": "16/01/1958",
+   "sesso": "F",
+   "luogo_nascita": "Torino",
+   "codice_fiscale": "XXXXXX58X16X416X",
+   "stato_civile": "Vedova",
+   "professione": "Pensionata",
+   "indirizzo": {
+    "via": "Corso Francia 200",
+    "comune": "Torino",
+    "provincia": "TO",
+    "cap": "10138"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "paola.ferri@example.com",
+    "cellulare": "+39 385 4183551"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA80171XX",
+    "scadenza": "2033-01-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000028",
+   "ultima_visita": "2026-04-14",
+   "prossima_visita": "2026-12-17",
+   "data_ultimo_profilo": "2026-08-04",
+   "profilo_idd": "Medio Basso",
+   "target_market": {
+    "propensione_rischio": "Prudente",
+    "orizzonte_temporale": "Breve",
+    "preferenze_esg": "Interesse ESG",
+    "conoscenza_esperienza": "7 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "previdenza",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "< 50.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Non espresso",
+     "patrimonio": "Basso",
+     "investimento": "Non espresso",
+     "previdenza": "Medio",
+     "risparmio": "Medio"
+    },
+    "obiettivi": [
+     "Acquisto casa",
+     "Proteggere il reddito familiare"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 111000,
+     "liquidita": 129000,
+     "attivita_finanziarie": 266000,
+     "immobili": "Nessuno"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 1200,
+     "scadenza": "2044-12-31"
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "66045024",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio e protezione famiglia",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Paola Ferri",
+     "premio_annuo": 578.46,
+     "rateazione": "Annuale",
+     "decorrenza": "2014-11-01",
+     "scadenza": "2029-11-01",
+     "capitale_caso_vita": 8837.03,
+     "capitale_caso_morte": 16225.29,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "M",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Rosso"
+   },
+   "nbo": {
+    "prodotti_consigliati": [],
+    "aree_bisogno": {},
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Richiamare a gennaio"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-03-15",
+     "ora_inizio": "15:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-04-14",
+     "ora_inizio": "10:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-12-17",
+     "ora_inizio": "16:30",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Agenzia",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2027-01-01",
+     "ora_inizio": "9:30",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5300030",
+   "cdagente": "100003",
+   "nome": "Andrea",
+   "cognome": "Martini",
+   "data_nascita": "18/03/1991",
+   "sesso": "M",
+   "luogo_nascita": "Torino",
+   "codice_fiscale": "XXXXXX91X18X397X",
+   "stato_civile": "Celibe",
+   "professione": "Sviluppatore software",
+   "indirizzo": {
+    "via": "Via Roma 4",
+    "comune": "Collegno",
+    "provincia": "TO",
+    "cap": "10093"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "andrea.martini@example.com",
+    "cellulare": "+39 311 1810660"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA15172XX",
+    "scadenza": "2031-02-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000029",
+   "ultima_visita": "2026-08-19",
+   "prossima_visita": "2026-12-05",
+   "data_ultimo_profilo": null,
+   "profilo_idd": null,
+   "target_market": null,
+   "fascia_reddito": "< 25.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": null,
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Affitto",
+     "rata_mensile": 600,
+     "scadenza": null
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "78497349",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Andrea Martini",
+     "premio_annuo": 4308.78,
+     "rateazione": "Annuale",
+     "decorrenza": "2021-10-01",
+     "scadenza": "2031-10-01",
+     "capitale_caso_vita": 39833.78,
+     "capitale_caso_morte": 162820.74,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "A",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [],
+    "aree_bisogno": {
+     "persona": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": false
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Visitato positivo",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-02-14",
+     "ora_inizio": "15:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-05-25",
+     "ora_inizio": "17:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-06-29",
+     "ora_inizio": "15:00",
+     "durata_minuti": 60,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-07-10",
+     "ora_inizio": "15:00",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-08-19",
+     "ora_inizio": "14:00",
+     "durata_minuti": 30,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-12-05",
+     "ora_inizio": "11:30",
+     "durata_minuti": 60,
+     "tipo": "Visita commerciale",
+     "stato": "Pianificato",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2027-01-26",
+     "ora_inizio": "10:30",
+     "durata_minuti": 45,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5300031",
+   "cdagente": "100003",
+   "nome": "Elena",
+   "cognome": "Sala",
+   "data_nascita": "24/12/1977",
+   "sesso": "F",
+   "luogo_nascita": "Palermo",
+   "codice_fiscale": "XXXXXX77X24X124X",
+   "stato_civile": "Coniugata",
+   "professione": "Notaio",
+   "indirizzo": {
+    "via": "Via Garibaldi 33",
+    "comune": "Torino",
+    "provincia": "TO",
+    "cap": "10121"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "elena.sala@example.com",
+    "cellulare": "+39 341 5694267"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA66206XX",
+    "scadenza": "2028-05-15"
+   },
+   "iban_pagamento": null,
+   "ultima_visita": "2026-05-06",
+   "prossima_visita": "2027-01-26",
+   "data_ultimo_profilo": "2026-05-16",
+   "profilo_idd": "Alto",
+   "target_market": {
+    "propensione_rischio": "Prudente",
+    "orizzonte_temporale": "Lungo",
+    "preferenze_esg": "Interesse ESG",
+    "conoscenza_esperienza": "6 su 10",
+    "capacita_sostenere_perdite": "Nessuna perdita",
+    "bisogni_espressi": [
+     "persona",
+     "patrimonio",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "50.000 - 100.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Alto",
+     "patrimonio": "Medio",
+     "investimento": "Non espresso",
+     "previdenza": "Basso",
+     "risparmio": "Alto"
+    },
+    "obiettivi": [
+     "Studi dei figli",
+     "Far crescere i risparmi"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 28000,
+     "liquidita": 37000,
+     "attivita_finanziarie": 124000,
+     "immobili": "Prima casa e seconda casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 900,
+     "scadenza": "2033-12-31"
+    }
+   ],
+   "polizze": [],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": null
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "RisparmioCostante",
+     "SaluteProtetta"
+    ],
+    "aree_bisogno": {
+     "persona": "Alto",
+     "risparmio": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [],
+   "appuntamenti": [
+    {
+     "data": "2027-01-26",
+     "ora_inizio": "16:30",
+     "durata_minuti": 30,
+     "tipo": "Visita per Profilo",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-08-28",
+     "testo": "Non ama le telefonate, meglio messaggio."
+    },
+    {
+     "data": "2026-03-04",
+     "testo": "Ha chiesto un preventivo per la casa al mare."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5300032",
+   "cdagente": "100003",
+   "nome": "Fabio",
+   "cognome": "Longo",
+   "data_nascita": "02/10/1970",
+   "sesso": "M",
+   "luogo_nascita": "Torino",
+   "codice_fiscale": "XXXXXX70X02X297X",
+   "stato_civile": "Coniugato",
+   "professione": "Autotrasportatore",
+   "indirizzo": {
+    "via": "Corso Roma 55",
+    "comune": "Moncalieri",
+    "provincia": "TO",
+    "cap": "10024"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "fabio.longo@example.com",
+    "cellulare": "+39 313 7286949"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA22536XX",
+    "scadenza": "2033-05-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000031",
+   "ultima_visita": "2026-05-25",
+   "prossima_visita": "2026-12-17",
+   "data_ultimo_profilo": "2026-11-02",
+   "profilo_idd": "Medio",
+   "target_market": {
+    "propensione_rischio": "Dinamica",
+    "orizzonte_temporale": "Breve",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "9 su 10",
+    "capacita_sostenere_perdite": "Nessuna perdita",
+    "bisogni_espressi": [
+     "persona",
+     "investimento",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "50.000 - 100.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Alto",
+     "patrimonio": "Basso",
+     "investimento": "Medio",
+     "previdenza": "Basso",
+     "risparmio": "Alto"
+    },
+    "obiettivi": [
+     "Acquisto casa",
+     "Integrare la pensione"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 89000,
+     "liquidita": 184000,
+     "attivita_finanziarie": 60000,
+     "immobili": "Prima casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [
+    {
+     "numero": "15807361",
+     "prodotto": "CasaSerena",
+     "area": "Protezione casa",
+     "stato": "Uscita",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Fabio Longo",
+     "premio_annuo": 192.26,
+     "rateazione": "Annuale",
+     "decorrenza": "2024-07-01",
+     "scadenza": "2039-07-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    },
+    {
+     "numero": "28331259",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio e protezione famiglia",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Fabio Longo",
+     "premio_annuo": 697.3,
+     "rateazione": "Mensile",
+     "decorrenza": "2023-01-01",
+     "scadenza": "2048-01-01",
+     "capitale_caso_vita": 7293.16,
+     "capitale_caso_morte": 30488.23,
+     "beneficiari": "Eredi legittimi"
+    },
+    {
+     "numero": "37639146",
+     "prodotto": "SaluteProtetta",
+     "area": "Protezione salute",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Fabio Longo",
+     "premio_annuo": 873.23,
+     "rateazione": "Annuale",
+     "decorrenza": "2012-07-01",
+     "scadenza": "2027-07-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "M",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Giallo"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "PensioneSerenita",
+     "RisparmioCostante"
+    ],
+    "aree_bisogno": {
+     "persona": "Alto",
+     "risparmio": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Da lavorare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Non risponde"
+    },
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Da contattare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-03-03",
+     "ora_inizio": "17:00",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-05-25",
+     "ora_inizio": "10:00",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-09-22",
+     "ora_inizio": "10:00",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-12-17",
+     "ora_inizio": "11:30",
+     "durata_minuti": 60,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": []
+  },
+  {
+   "codice_cliente": "5300033",
+   "cdagente": "100003",
+   "nome": "Irene",
+   "cognome": "Gentile",
+   "data_nascita": "13/08/1993",
+   "sesso": "F",
+   "luogo_nascita": "Napoli",
+   "codice_fiscale": "XXXXXX93X13X778X",
+   "stato_civile": "Nubile",
+   "professione": "Fisioterapista",
+   "indirizzo": {
+    "via": "Corso Francia 10",
+    "comune": "Rivoli",
+    "provincia": "TO",
+    "cap": "10098"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "irene.gentile@example.com",
+    "cellulare": "+39 361 5854025"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA65935XX",
+    "scadenza": "2028-08-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000032",
+   "ultima_visita": "2026-11-10",
+   "prossima_visita": "2026-12-05",
+   "data_ultimo_profilo": "2026-08-04",
+   "profilo_idd": "Basso",
+   "target_market": {
+    "propensione_rischio": "Prudente",
+    "orizzonte_temporale": "Medio",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "3 su 10",
+    "capacita_sostenere_perdite": "Nessuna perdita",
+    "bisogni_espressi": [
+     "patrimonio",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "25.000 - 50.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Basso",
+     "patrimonio": "Medio",
+     "investimento": "Basso",
+     "previdenza": "Basso",
+     "risparmio": "Alto"
+    },
+    "obiettivi": [
+     "Studi dei figli",
+     "Integrare la pensione"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 88000,
+     "liquidita": 79000,
+     "attivita_finanziarie": 74000,
+     "immobili": "Prima casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [],
+   "polizze": [
+    {
+     "numero": "15174130",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio per i figli",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Irene Gentile",
+     "premio_annuo": 1493.25,
+     "rateazione": "Annuale",
+     "decorrenza": "2023-04-01",
+     "scadenza": "2048-04-01",
+     "capitale_caso_vita": 18593.24,
+     "capitale_caso_morte": 29909.56,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": true,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "SaluteProtetta",
+     "FuturoSicuro"
+    ],
+    "aree_bisogno": {
+     "risparmio": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Da lavorare",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Interessato"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-08-18",
+     "ora_inizio": "14:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-10-03",
+     "ora_inizio": "16:00",
+     "durata_minuti": 30,
+     "tipo": "Consegna documenti",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-11-10",
+     "ora_inizio": "15:00",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-12-05",
+     "ora_inizio": "15:30",
+     "durata_minuti": 60,
+     "tipo": "Visita per Output",
+     "stato": "Pianificato",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-05-27",
+     "testo": "Non ama le telefonate, meglio messaggio."
+    },
+    {
+     "data": "2026-03-21",
+     "testo": "Ha chiesto un preventivo per la casa al mare."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5300034",
+   "cdagente": "100003",
+   "nome": "Massimo",
+   "cognome": "Leone",
+   "data_nascita": "31/01/1962",
+   "sesso": "M",
+   "luogo_nascita": "Roma",
+   "codice_fiscale": "XXXXXX62X31X222X",
+   "stato_civile": "Coniugato",
+   "professione": "Artigiano",
+   "indirizzo": {
+    "via": "Via Cibrario 70",
+    "comune": "Torino",
+    "provincia": "TO",
+    "cap": "10143"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "massimo.leone@example.com",
+    "cellulare": "+39 350 1050983"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA17549XX",
+    "scadenza": "2033-05-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000033",
+   "ultima_visita": "2026-07-07",
+   "prossima_visita": "2026-12-17",
+   "data_ultimo_profilo": "2026-08-04",
+   "profilo_idd": "Medio",
+   "target_market": {
+    "propensione_rischio": "Prudente",
+    "orizzonte_temporale": "Breve",
+    "preferenze_esg": "Forte interesse ESG",
+    "conoscenza_esperienza": "8 su 10",
+    "capacita_sostenere_perdite": "Perdite limitate",
+    "bisogni_espressi": [
+     "persona",
+     "investimento",
+     "previdenza",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "> 100.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Alto",
+     "patrimonio": "Basso",
+     "investimento": "Alto",
+     "previdenza": "Alto",
+     "risparmio": "Medio"
+    },
+    "obiettivi": [
+     "Far crescere i risparmi",
+     "Tutela salute"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 76000,
+     "liquidita": 80000,
+     "attivita_finanziarie": 248000,
+     "immobili": "Nessuno"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 400,
+     "scadenza": "2045-12-31"
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "81494521",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio per i figli",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente",
+     "assicurato": "Massimo Leone",
+     "premio_annuo": 2184.48,
+     "rateazione": "Mensile",
+     "decorrenza": "2019-11-01",
+     "scadenza": "2039-11-01",
+     "capitale_caso_vita": 42803.52,
+     "capitale_caso_morte": 89849.08,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "B",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [],
+    "aree_bisogno": {
+     "persona": "Alto",
+     "investimento": "Alto",
+     "previdenza": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [],
+   "appuntamenti": [
+    {
+     "data": "2026-03-09",
+     "ora_inizio": "14:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-06-19",
+     "ora_inizio": "15:00",
+     "durata_minuti": 60,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Negativo - non interessato"
+    },
+    {
+     "data": "2026-07-07",
+     "ora_inizio": "10:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-12-17",
+     "ora_inizio": "11:30",
+     "durata_minuti": 30,
+     "tipo": "Visita per Output",
+     "stato": "Pianificato",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-12-17",
+     "ora_inizio": "15:30",
+     "durata_minuti": 45,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Agenzia",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-02-23",
+     "testo": "Interessato a soluzioni per la pensione."
+    },
+    {
+     "data": "2026-04-14",
+     "testo": "Preferisce essere contattato dopo le 18."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5300035",
+   "cdagente": "100003",
+   "nome": "Luigi",
+   "cognome": "Bianchi",
+   "data_nascita": "05/05/1975",
+   "sesso": "M",
+   "luogo_nascita": "Bari",
+   "codice_fiscale": "XXXXXX75X05X857X",
+   "stato_civile": "Coniugato",
+   "professione": "Impiegato",
+   "indirizzo": {
+    "via": "Via Piol 8",
+    "comune": "Rivoli",
+    "provincia": "TO",
+    "cap": "10098"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "luigi.bianchi@example.com",
+    "cellulare": "+39 380 2002122"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA60690XX",
+    "scadenza": "2029-05-15"
+   },
+   "iban_pagamento": null,
+   "ultima_visita": "2026-05-06",
+   "prossima_visita": "2026-12-17",
+   "data_ultimo_profilo": null,
+   "profilo_idd": null,
+   "target_market": null,
+   "fascia_reddito": "50.000 - 100.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": null,
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Mutuo prima casa",
+     "rata_mensile": 900,
+     "scadenza": "2036-12-31"
+    }
+   ],
+   "polizze": [],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": null
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "CasaSerena"
+    ],
+    "aree_bisogno": {
+     "persona": "Alto",
+     "investimento": "Alto",
+     "previdenza": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": false
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Da contattare",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": null
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-12-17",
+     "ora_inizio": "11:30",
+     "durata_minuti": 30,
+     "tipo": "Visita commerciale",
+     "stato": "Pianificato",
+     "luogo": "Agenzia",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-09-21",
+     "testo": "Interessato a soluzioni per la pensione."
+    },
+    {
+     "data": "2026-02-07",
+     "testo": "Non ama le telefonate, meglio messaggio."
+    }
+   ],
+   "_nota_ambiguita": "omonimo del Luigi Bianchi di 100001"
+  },
+  {
+   "codice_cliente": "5300036",
+   "cdagente": "100003",
+   "nome": "Cristina",
+   "cognome": "Pellegrini",
+   "data_nascita": "22/09/1986",
+   "sesso": "F",
+   "luogo_nascita": "Roma",
+   "codice_fiscale": "XXXXXX86X22X486X",
+   "stato_civile": "Coniugata",
+   "professione": "Commessa",
+   "indirizzo": {
+    "via": "Corso Francia 150",
+    "comune": "Collegno",
+    "provincia": "TO",
+    "cap": "10093"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "cristina.pellegrini@example.com",
+    "cellulare": "+39 361 4319912"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA67957XX",
+    "scadenza": "2033-01-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000035",
+   "ultima_visita": "2026-07-02",
+   "prossima_visita": "2027-02-20",
+   "data_ultimo_profilo": "2026-05-16",
+   "profilo_idd": "Medio",
+   "target_market": {
+    "propensione_rischio": "Dinamica",
+    "orizzonte_temporale": "Lungo",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "5 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": [
+     "persona",
+     "patrimonio",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "25.000 - 50.000 EUR",
+   "fascia_patrimonio": "< 50.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Alto",
+     "patrimonio": "Alto",
+     "investimento": "Basso",
+     "previdenza": "Non espresso",
+     "risparmio": "Alto"
+    },
+    "obiettivi": [
+     "Tutela salute",
+     "Integrare la pensione"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 30000,
+     "liquidita": 31000,
+     "attivita_finanziarie": 358000,
+     "immobili": "Nessuno"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Affitto",
+     "rata_mensile": 1300,
+     "scadenza": null
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "43842806",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Cristina Pellegrini",
+     "premio_annuo": 4287.25,
+     "rateazione": "Semestrale",
+     "decorrenza": "2025-03-01",
+     "scadenza": "2045-03-01",
+     "capitale_caso_vita": 75734.04,
+     "capitale_caso_morte": 243421.27,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [
+     {
+      "polizza": "43842806",
+      "rate_arretrate": 3,
+      "importo": 1071.81
+     }
+    ],
+    "priorita_scadenza": "A",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Rosso"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "FuturoSicuro",
+     "CasaSerena"
+    ],
+    "aree_bisogno": {
+     "persona": "Alto",
+     "patrimonio": "Alto",
+     "risparmio": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Da lavorare",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": null
+    },
+    {
+     "nome": "Previdenza Fine Anno",
+     "offerta": "Versamento aggiuntivo PensioneSerenità prima del 31/12",
+     "canale": "Visita",
+     "periodo_da": "2026-11-15",
+     "periodo_a": "2026-12-31",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Richiamare a gennaio"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-03-20",
+     "ora_inizio": "9:00",
+     "durata_minuti": 30,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-06-08",
+     "ora_inizio": "10:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Positivo - polizza emessa"
+    },
+    {
+     "data": "2026-07-02",
+     "ora_inizio": "10:00",
+     "durata_minuti": 60,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Aggiornamento profilo",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2027-02-20",
+     "ora_inizio": "11:30",
+     "durata_minuti": 45,
+     "tipo": "Consegna documenti",
+     "stato": "Pianificato",
+     "luogo": "Agenzia",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-07-01",
+     "testo": "Interessato a soluzioni per la pensione."
+    },
+    {
+     "data": "2026-02-21",
+     "testo": "Non ama le telefonate, meglio messaggio."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5400037",
+   "cdagente": "100004",
+   "nome": "Roberta",
+   "cognome": "Serra",
+   "data_nascita": "09/09/1980",
+   "sesso": "F",
+   "luogo_nascita": "Napoli",
+   "codice_fiscale": "XXXXXX80X09X482X",
+   "stato_civile": "Coniugata",
+   "professione": "Dipendente azienda convenzionata welfare",
+   "indirizzo": {
+    "via": "Via Indipendenza 40",
+    "comune": "Bologna",
+    "provincia": "BO",
+    "cap": "40121"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "roberta.serra@example.com",
+    "cellulare": "+39 365 1271979"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA91895XX",
+    "scadenza": "2033-06-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000036",
+   "ultima_visita": "2026-08-17",
+   "prossima_visita": null,
+   "data_ultimo_profilo": "2026-11-02",
+   "profilo_idd": "Medio Alto",
+   "target_market": {
+    "propensione_rischio": "Prudente",
+    "orizzonte_temporale": "Lungo",
+    "preferenze_esg": "Forte interesse ESG",
+    "conoscenza_esperienza": "6 su 10",
+    "capacita_sostenere_perdite": "Nessuna perdita",
+    "bisogni_espressi": [
+     "patrimonio",
+     "investimento",
+     "previdenza",
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "< 25.000 EUR",
+   "fascia_patrimonio": "> 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Basso",
+     "patrimonio": "Medio",
+     "investimento": "Medio",
+     "previdenza": "Medio",
+     "risparmio": "Alto"
+    },
+    "obiettivi": [
+     "Acquisto casa",
+     "Proteggere il reddito familiare"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 46000,
+     "liquidita": 178000,
+     "attivita_finanziarie": 370000,
+     "immobili": "Prima casa"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Affitto",
+     "rata_mensile": 800,
+     "scadenza": null
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "33683460",
+     "prodotto": "RisparmioCostante",
+     "area": "Risparmio per i figli",
+     "stato": "In vigore",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Roberta Serra",
+     "premio_annuo": 1504.53,
+     "rateazione": "Semestrale",
+     "decorrenza": "2013-01-01",
+     "scadenza": "2033-01-01",
+     "capitale_caso_vita": 22148.27,
+     "capitale_caso_morte": 62755.45,
+     "beneficiari": "Eredi legittimi"
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "A",
+    "proroga": true,
+    "salto_rata": false,
+    "semaforo_rischio": "Rosso"
+   },
+   "nbo": {
+    "prodotti_consigliati": [],
+    "aree_bisogno": {
+     "risparmio": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [],
+   "appuntamenti": [
+    {
+     "data": "2026-02-21",
+     "ora_inizio": "10:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-07-28",
+     "ora_inizio": "14:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-08-10",
+     "ora_inizio": "14:00",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Profilo aggiornato"
+    },
+    {
+     "data": "2026-08-17",
+     "ora_inizio": "15:00",
+     "durata_minuti": 45,
+     "tipo": "Visita commerciale",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-11-11",
+     "ora_inizio": "10:00",
+     "durata_minuti": 60,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Cliente assente"
+    }
+   ],
+   "note": [
+    {
+     "data": "2026-06-29",
+     "testo": "Ha chiesto un preventivo per la casa al mare."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5400038",
+   "cdagente": "100004",
+   "nome": "Enrico",
+   "cognome": "Vitale",
+   "data_nascita": "17/04/1975",
+   "sesso": "M",
+   "luogo_nascita": "Napoli",
+   "codice_fiscale": "XXXXXX75X17X617X",
+   "stato_civile": "Coniugato",
+   "professione": "Dipendente azienda convenzionata welfare",
+   "indirizzo": {
+    "via": "Via Massarenti 100",
+    "comune": "Bologna",
+    "provincia": "BO",
+    "cap": "40139"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "enrico.vitale@example.com",
+    "cellulare": "+39 363 2057332"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA11151XX",
+    "scadenza": "2027-09-15"
+   },
+   "iban_pagamento": "IT00X0300000000000000000037",
+   "ultima_visita": "2025-10-28",
+   "prossima_visita": null,
+   "data_ultimo_profilo": "2025-01-01",
+   "profilo_idd": "Medio",
+   "target_market": {
+    "propensione_rischio": "Prudente",
+    "orizzonte_temporale": "Lungo",
+    "preferenze_esg": "Forte interesse ESG",
+    "conoscenza_esperienza": "5 su 10",
+    "capacita_sostenere_perdite": "Nessuna perdita",
+    "bisogni_espressi": [
+     "risparmio"
+    ]
+   },
+   "fascia_reddito": "50.000 - 100.000 EUR",
+   "fascia_patrimonio": "50.000 - 250.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Basso",
+     "patrimonio": "Basso",
+     "investimento": "Non espresso",
+     "previdenza": "Basso",
+     "risparmio": "Alto"
+    },
+    "obiettivi": [
+     "Far crescere i risparmi",
+     "Proteggere il reddito familiare"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 123000,
+     "liquidita": 7000,
+     "attivita_finanziarie": 372000,
+     "immobili": "Nessuno"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Affitto",
+     "rata_mensile": 900,
+     "scadenza": null
+    }
+   ],
+   "polizze": [
+    {
+     "numero": "59557189",
+     "prodotto": "FuturoSicuro",
+     "area": "Investimento multiramo",
+     "stato": "Uscita",
+     "ruolo_cliente": "Contraente e assicurato",
+     "assicurato": "Enrico Vitale",
+     "premio_annuo": 0,
+     "rateazione": "Mensile",
+     "decorrenza": "2012-11-01",
+     "scadenza": "2037-11-01",
+     "capitale_caso_vita": null,
+     "capitale_caso_morte": null,
+     "beneficiari": null
+    }
+   ],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": "B",
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": "Verde"
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "SaluteProtetta"
+    ],
+    "aree_bisogno": {
+     "risparmio": "Alto"
+    },
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Cross Selling Protezione",
+     "offerta": "SaluteProtetta con sconto 10% primo anno",
+     "canale": "Visita",
+     "periodo_da": "2026-11-01",
+     "periodo_a": "2027-02-28",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Interessato"
+    },
+    {
+     "nome": "Winback 2026",
+     "offerta": "Riattivazione clienti con polizze uscite",
+     "canale": "Telefono",
+     "periodo_da": "2026-10-01",
+     "periodo_a": "2027-01-31",
+     "stato": "Da contattare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": null
+    }
+   ],
+   "appuntamenti": [],
+   "note": [
+    {
+     "data": "2026-08-15",
+     "testo": "Ha chiesto un preventivo per la casa al mare."
+    }
+   ]
+  },
+  {
+   "codice_cliente": "5400039",
+   "cdagente": "100004",
+   "nome": "Marta",
+   "cognome": "Fabbri",
+   "data_nascita": "01/12/1998",
+   "sesso": "F",
+   "luogo_nascita": "Torino",
+   "codice_fiscale": "XXXXXX98X01X543X",
+   "stato_civile": "Nubile",
+   "professione": "Neoassunta",
+   "indirizzo": {
+    "via": "Via Porrettana 300",
+    "comune": "Casalecchio di Reno",
+    "provincia": "BO",
+    "cap": "40033"
+   },
+   "domicilio": null,
+   "contatti": {
+    "email": "marta.fabbri@example.com",
+    "cellulare": "+39 343 3750265"
+   },
+   "documento": {
+    "tipo": "Carta d'identita'",
+    "numero": "CA58866XX",
+    "scadenza": "2028-04-15"
+   },
+   "iban_pagamento": null,
+   "ultima_visita": "2026-04-20",
+   "prossima_visita": "2026-12-03",
+   "data_ultimo_profilo": "2025-11-17",
+   "profilo_idd": "Alto",
+   "target_market": {
+    "propensione_rischio": "Dinamica",
+    "orizzonte_temporale": "Lungo",
+    "preferenze_esg": "Nessuna",
+    "conoscenza_esperienza": "6 su 10",
+    "capacita_sostenere_perdite": "Perdite apprezzabili",
+    "bisogni_espressi": []
+   },
+   "fascia_reddito": "< 25.000 EUR",
+   "fascia_patrimonio": "< 50.000 EUR",
+   "bisogni": {
+    "aree": {
+     "persona": "Non espresso",
+     "patrimonio": "Non espresso",
+     "investimento": "Non espresso",
+     "previdenza": "Basso",
+     "risparmio": "Basso"
+    },
+    "obiettivi": [
+     "Acquisto casa",
+     "Proteggere il reddito familiare"
+    ],
+    "risorse": {
+     "reddito_annuo_netto": 119000,
+     "liquidita": 95000,
+     "attivita_finanziarie": 34000,
+     "immobili": "Nessuno"
+    }
+   },
+   "famiglia": [],
+   "impegni_finanziari": [
+    {
+     "tipo": "Affitto",
+     "rata_mensile": 1100,
+     "scadenza": null
+    }
+   ],
+   "polizze": [],
+   "alert": {
+    "arretrati": [],
+    "priorita_scadenza": null,
+    "proroga": false,
+    "salto_rata": false,
+    "semaforo_rischio": null
+   },
+   "nbo": {
+    "prodotti_consigliati": [
+     "RisparmioCostante",
+     "PensioneSerenita"
+    ],
+    "aree_bisogno": {},
+    "vendita_abilitata": {
+     "protezione": true,
+     "investimento": true
+    }
+   },
+   "campagne": [
+    {
+     "nome": "Previdenza Fine Anno",
+     "offerta": "Versamento aggiuntivo PensioneSerenità prima del 31/12",
+     "canale": "Visita",
+     "periodo_da": "2026-11-15",
+     "periodo_a": "2026-12-31",
+     "stato": "Visitato negativo",
+     "azione_target": "Fissare appuntamento",
+     "ultimo_esito": "Richiamare a gennaio"
+    },
+    {
+     "nome": "Cross Selling Investimento",
+     "offerta": "FuturoSicuro per clienti RisparmioCostante",
+     "canale": "Telefono",
+     "periodo_da": "2026-09-15",
+     "periodo_a": "2026-12-20",
+     "stato": "Da contattare",
+     "azione_target": "Chiamata",
+     "ultimo_esito": "Richiamare a gennaio"
+    }
+   ],
+   "appuntamenti": [
+    {
+     "data": "2026-02-04",
+     "ora_inizio": "14:00",
+     "durata_minuti": 30,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Agenzia",
+     "motivazione": "Firma documenti",
+     "note": "",
+     "esito": "Positivo - da ricontattare"
+    },
+    {
+     "data": "2026-04-20",
+     "ora_inizio": "15:00",
+     "durata_minuti": 30,
+     "tipo": "Visita per Profilo",
+     "stato": "Svolto",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-07-16",
+     "ora_inizio": "16:00",
+     "durata_minuti": 45,
+     "tipo": "Chiamata di cortesia",
+     "stato": "Svolto",
+     "luogo": "Videochiamata",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": "Cliente assente"
+    },
+    {
+     "data": "2026-12-03",
+     "ora_inizio": "10:30",
+     "durata_minuti": 45,
+     "tipo": "Visita per Profilo",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Revisione portafoglio",
+     "note": "",
+     "esito": null
+    },
+    {
+     "data": "2026-12-05",
+     "ora_inizio": "14:30",
+     "durata_minuti": 30,
+     "tipo": "Visita per Profilo",
+     "stato": "Pianificato",
+     "luogo": "Domicilio cliente",
+     "motivazione": "Proposta prodotto",
+     "note": "",
+     "esito": null
+    }
+   ],
+   "note": []
+  }
+ ]
+}

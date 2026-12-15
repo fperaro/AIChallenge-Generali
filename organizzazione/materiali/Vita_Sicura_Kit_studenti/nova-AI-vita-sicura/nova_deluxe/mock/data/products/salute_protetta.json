@@ -1,0 +1,145 @@
+{
+ "_doc": "Chunk MOCK (SaluteProtetta, famiglia SALUTE): contenuti di fantasia, non corrispondono a nessun prodotto reale.",
+ "documents": [
+  {
+   "page_content": "SaluteProtetta è un'assicurazione malattia e infortuni a moduli. Il modulo Base rimborsa le spese per visite specialistiche e accertamenti diagnostici fino a 2.000 euro annui. Il modulo Plus aggiunge il rimborso dei ricoveri con o senza intervento chirurgico fino a 50.000 euro annui. Il modulo Premium aggiunge le cure dentarie e la fisioterapia fino a 1.500 euro annui.",
+   "metadata": {
+    "id": "SaluteProtetta-1",
+    "source": "SaluteProtetta",
+    "page_number": 4,
+    "header": "Condizioni di Assicurazione SaluteProtetta",
+    "footer": "Edizione 03/2026",
+    "title": "Oggetto dell'assicurazione",
+    "article": "Art. 1",
+    "keywords": "coperture, moduli, rimborso spese mediche",
+    "filename": "CGA_SaluteProtetta.pdf"
+   }
+  },
+  {
+   "page_content": "Nelle strutture sanitarie convenzionate le spese sono pagate direttamente dalla Compagnia, senza anticipo da parte dell'assicurato, salvo una franchigia di 30 euro per prestazione. Per far convenzionare una nuova struttura, la struttura deve inviare la richiesta di adesione al network convenzionato tramite il portale dedicato; il consulente può segnalare la struttura compilando il modulo 'Segnalazione nuova struttura' nell'area riservata.",
+   "metadata": {
+    "id": "SaluteProtetta-2",
+    "source": "SaluteProtetta",
+    "page_number": 6,
+    "header": "Condizioni di Assicurazione SaluteProtetta",
+    "footer": "Edizione 03/2026",
+    "title": "Strutture convenzionate",
+    "article": "Art. 4",
+    "keywords": "rete convenzionata, pagamento diretto, convenzionamento struttura",
+    "filename": "CGA_SaluteProtetta.pdf"
+   }
+  },
+  {
+   "page_content": "Nelle strutture non convenzionate le spese sono rimborsate con uno scoperto del 20% e un minimo non indennizzabile di 100 euro per prestazione. La richiesta di rimborso deve essere inviata entro 90 giorni dalla prestazione, allegando fattura e prescrizione medica.",
+   "metadata": {
+    "id": "SaluteProtetta-3",
+    "source": "SaluteProtetta",
+    "page_number": 7,
+    "header": "Condizioni di Assicurazione SaluteProtetta",
+    "footer": "Edizione 03/2026",
+    "title": "Strutture non convenzionate",
+    "article": "Art. 5",
+    "keywords": "rimborso, scoperto, struttura non convenzionata",
+    "filename": "CGA_SaluteProtetta.pdf"
+   }
+  },
+  {
+   "page_content": "Le garanzie decorrono: per gli infortuni dalle ore 24 del giorno di decorrenza della polizza; per le malattie dal 30° giorno; per il parto e le malattie da gravidanza dal 300° giorno; per le malattie preesistenti non dichiarate le garanzie non sono operanti.",
+   "metadata": {
+    "id": "SaluteProtetta-4",
+    "source": "SaluteProtetta",
+    "page_number": 9,
+    "header": "Condizioni di Assicurazione SaluteProtetta",
+    "footer": "Edizione 03/2026",
+    "title": "Carenze",
+    "article": "Art. 7",
+    "keywords": "carenza, decorrenza, malattia, infortunio",
+    "filename": "CGA_SaluteProtetta.pdf"
+   }
+  },
+  {
+   "page_content": "Sono escluse dall'assicurazione: le cure e gli interventi a scopo estetico, salvo quelli ricostruttivi resi necessari da infortunio; le malattie mentali e i disturbi psichici; le conseguenze di abuso di alcol o di uso di stupefacenti; le cure omeopatiche e le medicine non convenzionali; gli interventi di chirurgia refrattiva per miopia inferiore a 4 diottrie.",
+   "metadata": {
+    "id": "SaluteProtetta-5",
+    "source": "SaluteProtetta",
+    "page_number": 10,
+    "header": "Condizioni di Assicurazione SaluteProtetta",
+    "footer": "Edizione 03/2026",
+    "title": "Esclusioni",
+    "article": "Art. 8",
+    "keywords": "esclusioni, cure estetiche, malattie mentali",
+    "filename": "CGA_SaluteProtetta.pdf"
+   }
+  },
+  {
+   "page_content": "Con il modulo Plus sono coperti gli interventi chirurgici in regime di ricovero, day hospital e ambulatoriale, compreso l'intervento di cataratta, entro il massimale annuo. Per gli interventi in struttura convenzionata è necessaria l'autorizzazione preventiva della centrale operativa almeno 48 ore prima.",
+   "metadata": {
+    "id": "SaluteProtetta-6",
+    "source": "SaluteProtetta",
+    "page_number": 12,
+    "header": "Condizioni di Assicurazione SaluteProtetta",
+    "footer": "Edizione 03/2026",
+    "title": "Interventi chirurgici",
+    "article": "Art. 10",
+    "keywords": "cataratta, intervento, ricovero, day hospital",
+    "filename": "CGA_SaluteProtetta.pdf"
+   }
+  },
+  {
+   "page_content": "Possono essere assicurate le persone di età compresa tra 0 e 70 anni alla sottoscrizione. La polizza ha durata annuale con tacito rinnovo fino all'età di 80 anni. La disdetta va inviata almeno 30 giorni prima della scadenza annuale.",
+   "metadata": {
+    "id": "SaluteProtetta-7",
+    "source": "SaluteProtetta",
+    "page_number": 14,
+    "header": "Condizioni di Assicurazione SaluteProtetta",
+    "footer": "Edizione 03/2026",
+    "title": "Età assicurabile e durata",
+    "article": "Art. 12",
+    "keywords": "età, durata, rinnovo, disdetta",
+    "filename": "CGA_SaluteProtetta.pdf"
+   }
+  },
+  {
+   "page_content": "Il modulo Infortuni, attivabile su qualsiasi modulo base, indennizza l'invalidità permanente da infortunio in base alla percentuale accertata, con una franchigia del 3%. La copertura vale 24 ore su 24, sia per gli infortuni professionali (compresi quelli sul lavoro) sia per quelli extra-professionali.",
+   "metadata": {
+    "id": "SaluteProtetta-8",
+    "source": "SaluteProtetta",
+    "page_number": 16,
+    "header": "Condizioni di Assicurazione SaluteProtetta",
+    "footer": "Edizione 03/2026",
+    "title": "Modulo Infortuni",
+    "article": "Art. 14",
+    "keywords": "infortuni, invalidità permanente, infortunio sul lavoro, 24 ore su 24",
+    "filename": "CGA_SaluteProtetta.pdf"
+   }
+  },
+  {
+   "page_content": "Con il Pacchetto Lesioni la Compagnia riconosce un indennizzo forfettario per le lesioni da infortunio elencate nella Tabella Lesioni (ad esempio fratture, lussazioni, distorsioni con lesione legamentosa accertata strumentalmente). Le lesioni non presenti in tabella non sono indennizzate. Il Pacchetto Lesioni non può essere prestato se l'assicurato ha un'invalidità preesistente pari o superiore al 50%.",
+   "metadata": {
+    "id": "SaluteProtetta-9",
+    "source": "SaluteProtetta",
+    "page_number": 17,
+    "header": "Condizioni di Assicurazione SaluteProtetta",
+    "footer": "Edizione 03/2026",
+    "title": "Pacchetto Lesioni",
+    "article": "Art. 15",
+    "keywords": "pacchetto lesioni, tabella lesioni, fratture, distorsioni",
+    "filename": "CGA_SaluteProtetta.pdf"
+   }
+  },
+  {
+   "page_content": "Alla sottoscrizione l'assicurato compila il questionario sanitario; le malattie preesistenti dichiarate possono essere escluse con apposita clausola. Le malattie insorte durante la validità della polizza restano coperte ai rinnovi successivi e la Compagnia non può rifiutare il rinnovo per sinistri avvenuti o per aggravamento dello stato di salute.",
+   "metadata": {
+    "id": "SaluteProtetta-10",
+    "source": "SaluteProtetta",
+    "page_number": 18,
+    "header": "Condizioni di Assicurazione SaluteProtetta",
+    "footer": "Edizione 03/2026",
+    "title": "Questionario sanitario e rinnovo",
+    "article": "Art. 16",
+    "keywords": "questionario sanitario, malattie preesistenti, rinnovo, aggravamento",
+    "filename": "CGA_SaluteProtetta.pdf"
+   }
+  }
+ ]
+}

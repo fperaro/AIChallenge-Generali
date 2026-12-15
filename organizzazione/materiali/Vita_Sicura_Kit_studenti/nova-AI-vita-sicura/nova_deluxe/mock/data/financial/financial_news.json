@@ -1,0 +1,53 @@
+{
+ "_doc": "Mock delle financial news settimanali. Dati FITTIZI.",
+ "news": [
+  {
+   "date": "2026-11-30",
+   "version": "30 novembre 2026",
+   "week_summary": {
+    "title": "Mercati in recupero dopo le banche centrali",
+    "content": "Settimana positiva per i mercati globali: l'indice azionario mondiale chiude a +1,4%, sostenuto dai titoli tecnologici e da dati sull'inflazione USA inferiori alle attese. In Europa l'indice delle principali società guadagna lo 0,9%, mentre i rendimenti governativi scendono di circa 8 punti base. Il dollaro si indebolisce leggermente contro l'euro (1,12). Petrolio stabile intorno ai 74 dollari al barile."
+   },
+   "topics": {
+    "macro": {
+     "summary": "L'inflazione statunitense di ottobre si attesta al 2,6% annuo (attese 2,7%), rafforzando l'ipotesi di un ulteriore taglio dei tassi a dicembre. Nell'area euro la crescita del terzo trimestre è confermata allo 0,3% congiunturale; la BCE mantiene i tassi invariati al 2,25% e ribadisce un approccio dipendente dai dati. Sul fronte geopolitico, i negoziati commerciali tra USA e Asia proseguono senza nuovi dazi annunciati."
+    },
+    "obbli": {
+     "summary": "Settimana favorevole per il reddito fisso: il Bund decennale scende al 2,35%, il BTP decennale al 3,30% con spread a 95 punti base, minimo da inizio anno. Le obbligazioni societarie investment grade registrano +0,6%, l'high yield +0,4%. Duration lunga premiata dalla discesa dei rendimenti."
+    },
+    "stock": {
+     "summary": "Azionario globale in rialzo (+1,4%). Negli USA l'indice principale segna +1,6% guidato da semiconduttori e software; in Europa +0,9% con banche e industriali in evidenza, utility deboli. Mercati emergenti +0,7%, con l'Asia sostenuta dall'elettronica. Volatilità implicita in calo ai minimi del trimestre."
+    }
+   },
+   "comingups": [
+    "Lunedì 1 dicembre: indici PMI manifatturieri area euro e USA",
+    "Mercoledì 3 dicembre: dati sull'occupazione privata USA",
+    "Giovedì 4 dicembre: vendite al dettaglio area euro",
+    "Venerdì 5 dicembre: rapporto sul mercato del lavoro USA (non-farm payrolls)"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "version": "23 novembre 2026",
+   "week_summary": {
+    "title": "Settimana di consolidamento",
+    "content": "Mercati in leggero calo (-0,5% l'azionario globale) in attesa dei dati sull'inflazione. Prese di profitto sui titoli tecnologici, tenuta dei settori difensivi. Rendimenti governativi sostanzialmente stabili."
+   },
+   "topics": {
+    "macro": {
+     "summary": "Fiducia delle imprese tedesche in lieve miglioramento; negli USA i verbali della banca centrale mostrano un comitato diviso sul ritmo dei tagli."
+    },
+    "obbli": {
+     "summary": "Bund decennale al 2,43%, BTP al 3,38%. Spread stabile a 95-100 punti base."
+    },
+    "stock": {
+     "summary": "Azionario USA -0,8%, Europa -0,3%. Settore energia in rialzo per le tensioni sull'offerta."
+    }
+   },
+   "comingups": [
+    "Martedì 25 novembre: fiducia consumatori USA",
+    "Venerdì 28 novembre: inflazione preliminare area euro"
+   ]
+  }
+ ]
+}

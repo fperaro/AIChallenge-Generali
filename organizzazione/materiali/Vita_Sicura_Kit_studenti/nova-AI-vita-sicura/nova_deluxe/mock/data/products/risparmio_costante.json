@@ -1,0 +1,117 @@
+{
+ "_doc": "Chunk MOCK (RisparmioCostante, famiglia RAMO_I): contenuti di fantasia, non corrispondono a nessun prodotto reale.",
+ "documents": [
+  {
+   "page_content": "RisparmioCostante è un'assicurazione vita intera di Ramo I a premi ricorrenti: la Compagnia paga ai beneficiari il capitale assicurato in qualsiasi momento avvenga il decesso dell'assicurato. Il capitale si rivaluta annualmente in base al rendimento della gestione separata Vita Sicura Risparmio, con un tasso minimo garantito dello 0%.",
+   "metadata": {
+    "id": "RisparmioCostante-1",
+    "source": "RisparmioCostante",
+    "page_number": 3,
+    "header": "Condizioni di Assicurazione RisparmioCostante",
+    "footer": "Edizione 01/2026",
+    "title": "Oggetto dell'assicurazione",
+    "article": "Art. 1",
+    "keywords": "vita intera, premi ricorrenti, rivalutazione, gestione separata",
+    "filename": "CGA_RisparmioCostante.pdf"
+   }
+  },
+  {
+   "page_content": "Il premio ricorrente minimo è di 600 euro annui e può essere frazionato in rate mensili, trimestrali o semestrali senza costi aggiuntivi. Sono ammessi versamenti aggiuntivi di almeno 500 euro, a partire dal secondo anno. In caso di mancato pagamento la copertura è sospesa dopo 30 giorni dalla scadenza della rata.",
+   "metadata": {
+    "id": "RisparmioCostante-2",
+    "source": "RisparmioCostante",
+    "page_number": 4,
+    "header": "Condizioni di Assicurazione RisparmioCostante",
+    "footer": "Edizione 01/2026",
+    "title": "Premi",
+    "article": "Art. 2",
+    "keywords": "premio ricorrente, frazionamento, versamenti aggiuntivi, mancato pagamento",
+    "filename": "CGA_RisparmioCostante.pdf"
+   }
+  },
+  {
+   "page_content": "L'assicurato deve avere tra 18 e 65 anni alla sottoscrizione. Se viene attivata la garanzia complementare Non Autosufficienza, il consulente imposta la categoria professionale dell'assicurato: Categoria A (attività d'ufficio), Categoria B (attività manuali leggere), Categoria C (attività manuali pesanti o a rischio). La categoria determina il premio della garanzia complementare.",
+   "metadata": {
+    "id": "RisparmioCostante-3",
+    "source": "RisparmioCostante",
+    "page_number": 5,
+    "header": "Condizioni di Assicurazione RisparmioCostante",
+    "footer": "Edizione 01/2026",
+    "title": "Età, durata e categoria professionale",
+    "article": "Art. 3",
+    "keywords": "età assicurato, categoria professionale, premio garanzia complementare",
+    "filename": "CGA_RisparmioCostante.pdf"
+   }
+  },
+  {
+   "page_content": "Con la garanzia complementare Non Autosufficienza, se l'assicurato non è più in grado di svolgere in modo autonomo almeno 3 delle 6 attività elementari della vita quotidiana, la Compagnia gli paga una rendita mensile, scelta alla sottoscrizione tra 500 e 3.000 euro.",
+   "metadata": {
+    "id": "RisparmioCostante-4",
+    "source": "RisparmioCostante",
+    "page_number": 6,
+    "header": "Condizioni di Assicurazione RisparmioCostante",
+    "footer": "Edizione 01/2026",
+    "title": "Garanzia complementare Non Autosufficienza",
+    "article": "Art. 4",
+    "keywords": "non autosufficienza, rendita, attività elementari",
+    "filename": "CGA_RisparmioCostante.pdf"
+   }
+  },
+  {
+   "page_content": "Il riscatto totale o parziale è possibile dopo un anno dalla decorrenza. Il valore di riscatto è ridotto di una penale del 3% nel secondo anno, del 2% nel terzo, dell'1% nel quarto; nessuna penale dal quinto anno.",
+   "metadata": {
+    "id": "RisparmioCostante-5",
+    "source": "RisparmioCostante",
+    "page_number": 7,
+    "header": "Condizioni di Assicurazione RisparmioCostante",
+    "footer": "Edizione 01/2026",
+    "title": "Riscatto",
+    "article": "Art. 6",
+    "keywords": "riscatto totale, riscatto parziale, penale",
+    "filename": "CGA_RisparmioCostante.pdf"
+   }
+  },
+  {
+   "page_content": "Sui premi è applicato un caricamento del 4%. Sul rendimento della gestione separata la Compagnia trattiene una commissione annua dell'1,3%.",
+   "metadata": {
+    "id": "RisparmioCostante-6",
+    "source": "RisparmioCostante",
+    "page_number": 8,
+    "header": "Condizioni di Assicurazione RisparmioCostante",
+    "footer": "Edizione 01/2026",
+    "title": "Costi",
+    "article": "Art. 7",
+    "keywords": "caricamento, commissione gestione separata",
+    "filename": "CGA_RisparmioCostante.pdf"
+   }
+  },
+  {
+   "page_content": "È escluso il decesso per suicidio nei primi due anni dalla decorrenza. Per la garanzia complementare Non Autosufficienza sono escluse le conseguenze di malattie e infortuni preesistenti alla sottoscrizione e non dichiarati nel questionario sanitario.",
+   "metadata": {
+    "id": "RisparmioCostante-7",
+    "source": "RisparmioCostante",
+    "page_number": 9,
+    "header": "Condizioni di Assicurazione RisparmioCostante",
+    "footer": "Edizione 01/2026",
+    "title": "Esclusioni",
+    "article": "Art. 8",
+    "keywords": "esclusioni, suicidio, malattie preesistenti",
+    "filename": "CGA_RisparmioCostante.pdf"
+   }
+  },
+  {
+   "page_content": "Il contraente designa i beneficiari e può in qualsiasi momento revocarli o modificarli con comunicazione scritta alla Compagnia o per testamento.",
+   "metadata": {
+    "id": "RisparmioCostante-8",
+    "source": "RisparmioCostante",
+    "page_number": 10,
+    "header": "Condizioni di Assicurazione RisparmioCostante",
+    "footer": "Edizione 01/2026",
+    "title": "Beneficiari",
+    "article": "Art. 9",
+    "keywords": "beneficiari, designazione, revoca",
+    "filename": "CGA_RisparmioCostante.pdf"
+   }
+  }
+ ]
+}

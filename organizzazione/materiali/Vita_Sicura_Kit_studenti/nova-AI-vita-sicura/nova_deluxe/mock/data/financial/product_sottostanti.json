@@ -1,0 +1,18 @@
+{
+ "_doc": "Mappa prodotto -> sottostanti di primo livello.",
+ "FuturoSicuro": [
+  "Gestione Separata Euro Gestione Classica",
+  "Linea d'investimento 1",
+  "Linea d'investimento 2",
+  "Linea d'investimento 3",
+  "Linea d'investimento 4",
+  "Linea d'investimento 5",
+  "Linea d'investimento 6",
+  "Fondo Interno Moderate Global",
+  "Fondo Interno Beta Defensive Equity",
+  "Fondo Interno Dynamic 0-100"
+ ],
+ "RisparmioCostante": [
+  "Gestione Separata Euro Gestione Classica"
+ ]
+}
