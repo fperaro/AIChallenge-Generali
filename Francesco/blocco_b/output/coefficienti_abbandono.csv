@@ -1,0 +1,11 @@
+,coef,err_std,p_value
+const,-6.4647,0.336,0.0
+prod_FS,0.2709,0.2371,0.2531
+prod_PS,0.3055,0.2408,0.2044
+prod_RC,0.0454,0.2364,0.8477
+prod_SP,0.1739,0.2265,0.4425
+canale_banca,0.2604,0.1372,0.0576
+portafoglio_iniziale,0.5101,0.2569,0.0471
+mesi_vita,0.0105,0.0072,0.1474
+n_pol_cliente,0.0841,0.0804,0.2955
+log_valore_cliente,0.0202,0.0272,0.4575

@@ -17,7 +17,7 @@ Lo schema è «predict-then-optimize»: un modello prevede il valore di ogni NBA
 | Blocco | Responsabile | Cosa produce | Tappe |
 | --- | --- | --- | --- |
 | A · Ottimizzatore | Dario | Piano greedy di riferimento, risolutore sulle 4 settimane, `ripianifica()`, simulazione, scenari sulle regole | 1, 2, 5, 8 (ciclo), 9 |
-| B · Valore delle NBA | Francesco | `nba_valori.csv` (valore atteso e prudente), effetto consulente × prodotto, probabilità degli eventi | 3, 7, 8 (probabilità) |
+| B · Valore delle NBA | Francesco | `nba_valori.csv` (valore atteso e prudente, in contributo economico €; prima versione pronta il 15/12), effetto consulente × prodotto, probabilità degli eventi | 3, 7, 8 (probabilità) |
 | C · Interfaccia e racconto | Marta | Mappa e piano per giorno, conferma/rifiuta/sposta, LLM che spiega e traduce frasi in vincoli, slide e demo | 4, 5 (ricalcolo), 6, 10 |
 
 I blocchi si parlano con tre contratti, da non cambiare senza avvisare: `nba_valori.csv` (nba\_id, valore\_atteso, valore\_prudente), `piano.csv` (formato del kit: nba\_id, inizio, modalita, stato) e `ripianifica(piano_corrente, fissati, esclusi, vincoli_extra)`.
@@ -28,8 +28,8 @@ Il kit porta tutti i gruppi verso lo stesso ottimizzatore con gli stessi numeri,
 
 | Punto | Soluzione standard | Cosa facciamo noi |
 | --- | --- | --- |
-| 1. Valore delle attività informative | Usa solo la produzione attesa: il 48% delle NBA vale 0 € e finisce in fondo alla coda | Una riprofilazione vale le proposte che sblocca, pesate per la probabilità di adesione stimata sulle 1.800 offerte storiche |
-| 2. Stima prudente e trasparente | Prende le probabilità come certe | Limite inferiore dell'intervallo, bias di selezione dichiarato, test di sensibilità ±10 punti |
+| 1. Valore delle attività informative | Usa solo la produzione attesa: il 48% delle NBA vale 0 € e finisce in fondo alla coda | Riprofilare e approfondire valgono l'informazione che raccolgono: con il bisogno dichiarato l'adesione sale dal 31% fino al 46–56% (offerte storiche). In più ogni colloquio riduce il rischio di abbandono. Tutto in contributo economico € |
+| 2. Stima prudente e trasparente | Prende le probabilità come certe | Valore prudente dal bootstrap (quantile 10%), bias di selezione dichiarato, sensibilità a ogni ipotesi |
 | 3. Il consulente al centro | Piano statico o ricalcolato da zero | Chiede «perché?» e riceve una spiegazione; modifica anche a parole («giovedì salto»); il piano si ricalcola tenendo fermo il confermato |
 | 4. Prove di robustezza | Un solo piano, sui dati del kit | Simuliamo assenze, rifiuti, esiti delle riprofilazioni e traffico: il piano che si adatta recupera più valore |
 | 5. Vincoli rilassati: agende migliori | Accetta l'organizzazione attuale come data | Mostriamo quanto valore in più si ottiene allentando i vincoli commerciali, per esempio assegnando clienti e operazioni ai consulenti più adatti |
@@ -63,7 +63,7 @@ Il nostro punto di forza è un piano che regge davanti a chi lo valuta: valido p
 - **Onestà sui limiti.** Stima prudente, bias di selezione dichiarato, effetto consulente presentato come spunto di affiancamento. Copre il criterio «solidità del metodo».
 - **Business case concreto.** Costi del kit (500 € fissi, 5 € per contatto, 30 € per ora di rete) e proposta di pilota. Copre «valore creato e capacità liberata».
 - **Una demo che si vede.** La scena «giovedì salto» mostra l'AI che serve al consulente, non un LLM messo al posto del risolutore.
-- **Lavoro in parallelo da subito.** Contratti fissati tra i blocchi: Dario parte con la produzione attesa del kit come valore provvisorio, Marta con un piano finto, Francesco solo dai CSV.
+- **Lavoro in parallelo da subito.** Contratti fissati tra i blocchi: Dario può già usare la prima `nba_valori.csv` del Blocco B (`Francesco/blocco_b/output/`), Marta parte con un piano finto, Francesco solo dai CSV.
 - **Regola di riserva già decisa.** Se la catena completa non gira al 30/12, si rinuncia alla simulazione e si presenta un semplice ricalcolo, senza promesse che non possiamo provare.
 
 ## Calendario
@@ -100,4 +100,4 @@ Queste sono note interne al gruppo, da chiarire con le informazioni che arrivano
 - [ ] Quanti gruppi hanno scelto lo stream 2.
 - [ ] Quali vincoli rilassare negli scenari What-if e come verificare un piano con consulenti riassegnati: da decidere tra Dario e Francesco entro il 30/12 **\[IPOTESI\]**.
 
-Fonti: Piano di progetto (PDF, 15/12/2026), Contesto progetto per i colleghi, `organizzazione/calendario.md`, documento della challenge Generali × Bicocca.
+Fonti: Piano di progetto (PDF, 15/12/2026), Contesto progetto per i colleghi, `organizzazione/calendario.md`, documento della challenge Generali × Bicocca, decisioni del Blocco B (`Francesco/blocco_b/DECISIONI.md`).

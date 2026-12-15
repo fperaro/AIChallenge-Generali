@@ -1,7 +1,7 @@
 # Contesto del progetto: AI Challenge AIDA 2027 · Vita Sicura
 
 > **Come usare questo file.** Leggetelo per allinearvi, oppure incollatelo all'inizio di una conversazione con un assistente AI (Claude, ChatGPT…), insieme al file `Guida_al_kit.md` del kit, prima di chiedergli aiuto sul vostro blocco. Contiene decisioni già prese: chiedete all'assistente di rispettarle.
-> Versione del 15 dicembre 2026. Il piano completo è nel PDF `Piano di progetto AI Challenge Vita Sicura.pdf`.
+> Versione del 15 dicembre 2026 (aggiornata in serata con le decisioni del Blocco B). Il piano completo è nel PDF `Piano di progetto AI Challenge Vita Sicura.pdf`.
 
 ## Parte 1 · Cosa vogliamo fare
 
@@ -20,8 +20,8 @@ Un sistema che trasforma le 1.485 Next Best Action (NBA) del kit in un piano di 
 
 Il kit porta tutti i gruppi verso lo stesso ottimizzatore. Ci distinguiamo con cinque elementi:
 
-1. **Valore delle attività informative.** Il 48% delle NBA vale 0 € (riprofilare, approfondire). Noi diamo loro un valore: una riprofilazione vale le proposte che sblocca, pesate per la probabilità di adesione stimata sulle offerte storiche.
-2. **Stima prudente e trasparente.** Limite inferiore dell'intervallo, bias di selezione dichiarato, test di sensibilità ±10 punti.
+1. **Valore delle attività informative.** Il 48% delle NBA vale 0 € (riprofilare, approfondire). Noi diamo loro un valore: il colloquio fa emergere il bisogno, e una proposta mirata a un bisogno dichiarato aderisce molto di più (dal 31% fino al 46–56% nelle offerte storiche). In più ogni colloquio riduce il rischio di abbandono.
+2. **Stima prudente e trasparente.** Valore prudente dal bootstrap (quantile 10%), bias di selezione dichiarato, sensibilità a ogni ipotesi non stimabile.
 3. **Il consulente al centro.** Chiede "perché?" e riceve una spiegazione; conferma, rifiuta o sposta anche a parole ("giovedì salto"); il piano si ricalcola tenendo fermo il confermato.
 4. **Prove di robustezza e di business.** Simulazione di assenze, rifiuti, esiti delle riprofilazioni e traffico; costo delle regole commerciali.
 5. **Routing system per i viaggi.** Tra le modifiche proposte c'è un sistema di routing al posto del calcolo di viaggio chilometrico del kit (distanza in linea d'aria × 1,3 a 35 km/h).
@@ -30,7 +30,7 @@ Il kit porta tutti i gruppi verso lo stesso ottimizzatore. Ci distinguiamo con c
 
 | Passo | Che cosa succede | Blocco |
 |---|---|---|
-| 1. Valore di ogni NBA | Modello di adesione segmento × prodotto sulle 1.800 offerte, con effetto consulente × prodotto (modello gerarchico, partial pooling) | B |
+| 1. Valore di ogni NBA | Tre modelli statistici: adesione (regressione logistica sulle 1.800 offerte), premio per prodotto, abbandono (logistica mensile sul portafoglio). Valore in contributo economico €. Effetto consulente × prodotto nella tappa 7 | B |
 | 2. Piano ottimale | Risolutore (es. CP-SAT di OR-Tools) sulle 4 settimane, a orizzonte mobile; slack con penalità solo sui vincoli morbidi | A |
 | 3. Spiegazione | Un LLM risponde a "perché Rossi martedì?" con i numeri del piano | C |
 | 4. Revisione | L'LLM traduce frasi in vincoli; il risolutore ricalcola tenendo fermo il confermato | C + A |
@@ -47,8 +47,9 @@ Il risolutore garantisce che il piano funzioni; l'AI sta in ciò che lo circonda
 3. L'ottimizzatore accetta **appuntamenti fissati ed esclusi** fin dalla prima versione.
 4. Le **slack** si usano solo sui vincoli morbidi (carico tra i giorni, quota di attività informative, margine sui viaggi, orari da confermare). Mai sulle regole del kit.
 5. Non tocchiamo le regole di legge o di fatto: consenso, riprofilazione prima di una proposta di investimento, finestre dichiarate, impegni, turni. Gli **scenari sulle regole** riguardano solo regole commerciali e stanno in una sezione separata.
-6. **Effetto consulente:** nei dati c'è solo su Futuro Sicuro (A04 e A05 convertono circa il doppio). Il consulente non è nelle offerte: è ricavato dall'assegnazione attuale, va dichiarato. Si presenta come spunto di affiancamento, non come classifica.
+6. **Effetto consulente:** nei dati grezzi c'è solo su Futuro Sicuro (A04 e A05 aderiscono al 38–40% contro il 23–30% degli altri). Il consulente non è nelle offerte: è ricavato dall'assegnazione attuale, va dichiarato. Si presenta come spunto di affiancamento, non come classifica. Entra nel modello solo con la tappa 7.
 7. Nessuna sezione autonoma prodotto × segmento nella presentazione.
+8. **Valore delle NBA (Blocco B, 15/12):** l'unità è il **contributo economico** (premio × coefficiente del primo anno), non la produzione. Valore = probabilità di adesione × contributo + valore dell'informazione (RIPROFILARE/APPROFONDIRE) + quota del valore della relazione (rischio di abbandono × margine del portafoglio). Durata e viaggi non entrano nel valore: li gestisce l'ottimizzatore. Il valore delle proposte sbloccate non si somma alla riprofilazione, perché lo cattura il vincolo di prerequisito. Dettagli e ipotesi in `Francesco/blocco_b/DECISIONI.md`.
 
 ## Parte 2 · La strada per farlo
 
@@ -79,7 +80,7 @@ Il risolutore garantisce che il piano funzioni; l'AI sta in ciò che lo circonda
 |---|---|---|---|
 | Responsabile | Dario | Francesco | Marta |
 | Tappe | 1, 2, 5, 8 (ciclo), 9 | 3, 7, 8 (probabilità degli eventi) | 4, 5 (ricalcolo), 6, 10 |
-| Riceve | `nba_valori.csv` (all'inizio `produzione_attesa_90g_eur`) | Solo i CSV del kit | `piano.csv`, `ripianifica()` (all'inizio un piano finto) |
+| Riceve | `nba_valori.csv` (prima versione pronta dal 15/12 in `Francesco/blocco_b/output/`) | Solo i CSV del kit | `piano.csv`, `ripianifica()` (all'inizio un piano finto) |
 | Ore | ≈ 33 | ≈ 28 | ≈ 30 |
 
 **Contratti tra i blocchi** (non si cambiano senza avvisare):
@@ -112,6 +113,7 @@ Vincoli violati (deve essere 0) · produzione attesa a 90 giorni · valore delle
 - **Conseguenza importante:** riprofilazione e proposta allo stesso cliente cadono in **settimane diverse**.
 - **Da chiarire con gli organizzatori:** il verificatore non controlla che la modalità del piano coincida con quella della NBA. Non sfruttarlo senza conferma.
 - **offerte.csv:** 1.800 proposte con esito a 30 giorni (adesione 35%; 31–41% per prodotto). Non contiene il consulente. Le ha scelte la rete: c'è bias di selezione.
+- **Segnale debole nei dati (Blocco B):** il premio e la `produzione_attesa_90g_eur` dipendono solo dal prodotto; l'abbandono è circa 6% annuo quasi uguale per tutti; l'adesione si prevede con AUC circa 0,6 (logistica e random forest equivalenti). I clienti con consenso 0 non hanno PROPORRE.
 - **Guida del kit:** cliente attivo = almeno una polizza attiva a fine novembre 2026; vuoto = dato non disponibile, zero = risposta.
 
 ## Questioni aperte

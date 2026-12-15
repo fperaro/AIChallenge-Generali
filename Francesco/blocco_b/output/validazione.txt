@@ -1,0 +1,21 @@
+MODELLO 1 · ADESIONE (1.800 offerte, adesione media 0.347)
+  AUC validazione incrociata:
+    solo prodotto e canale            0.546
+    logistica scelta (tutte le var.)  0.612
+    random forest                     0.626
+    gradient boosting                 0.603
+  Validazione temporale (stima fino a feb 2026, prova su 619 offerte da mar 2026): AUC 0.584
+  Validazione temporale random forest: AUC 0.587
+  Calibrazione per quintili di probabilita' prevista (prevista / reale):
+    Q1  0.217 / 0.244
+    Q2  0.277 / 0.267
+    Q3  0.328 / 0.364
+    Q4  0.394 / 0.372
+    Q5  0.521 / 0.489
+
+MODELLO 2 · PREMIO (625 polizze nate da offerte accettate)
+  R2 aggiustato log-premio: solo prodotto 0.936; + eta', budget, rischio, canale 0.935
+
+MODELLO 3 · ABBANDONO (41099 polizza-mesi, 223 chiusure)
+  tasso annuo medio di chiusura 0.063
+  AUC validazione incrociata per cliente 0.558

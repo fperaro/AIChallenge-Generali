@@ -41,6 +41,7 @@ Note:
 - Il punto di controllo del 30/12 è il più importante: decide se si fa la simulazione. Conviene una breve call quel giorno.
 - Se al 30/12 la catena completa non gira: si salta la simulazione e il ricalcolo si presenta come semplice revisione, non come MPC (regola del piano). Il margine del 7–12/1 serve allora a chiudere il nucleo.
 - La tappa 11 (Nova) entra solo se la tappa 8 è finita.
+- **Avanzamento (15/12 sera):** la prima `nba_valori.csv` del Blocco B è già pronta (`Francesco/blocco_b/output/`), in anticipo sul controllo del 23/12. Decisioni in `Francesco/blocco_b/DECISIONI.md`.
 
 ## Questioni aperte (note per il gruppo)
 
