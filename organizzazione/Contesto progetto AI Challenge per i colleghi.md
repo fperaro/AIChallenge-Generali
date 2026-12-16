@@ -1,7 +1,7 @@
 # Contesto del progetto: AI Challenge AIDA 2027 · Vita Sicura
 
 > **Come usare questo file.** Leggetelo per allinearvi, oppure incollatelo all'inizio di una conversazione con un assistente AI (Claude, ChatGPT…), insieme al file `Guida_al_kit.md` del kit, prima di chiedergli aiuto sul vostro blocco. Contiene decisioni già prese: chiedete all'assistente di rispettarle.
-> Versione del 15 dicembre 2026 (aggiornata in serata con le decisioni del Blocco B). Il piano completo è nel PDF `Piano di progetto AI Challenge Vita Sicura.pdf`.
+> Versione del 15 dicembre 2026 (aggiornata con le decisioni del Blocco B del 15–16/12). Il piano completo è nel PDF `Piano di progetto AI Challenge Vita Sicura.pdf`.
 
 ## Parte 1 · Cosa vogliamo fare
 
@@ -49,7 +49,7 @@ Il risolutore garantisce che il piano funzioni; l'AI sta in ciò che lo circonda
 5. Non tocchiamo le regole di legge o di fatto: consenso, riprofilazione prima di una proposta di investimento, finestre dichiarate, impegni, turni. Gli **scenari sulle regole** riguardano solo regole commerciali e stanno in una sezione separata.
 6. **Effetto consulente:** nei dati grezzi c'è solo su Futuro Sicuro (A04 e A05 aderiscono al 38–40% contro il 23–30% degli altri). Il consulente non è nelle offerte: è ricavato dall'assegnazione attuale, va dichiarato. Si presenta come spunto di affiancamento, non come classifica. Entra nel modello solo con la tappa 7.
 7. Nessuna sezione autonoma prodotto × segmento nella presentazione.
-8. **Valore delle NBA (Blocco B, 15/12):** l'unità è il **contributo economico** (premio × coefficiente del primo anno), non la produzione. Valore = probabilità di adesione × contributo + valore dell'informazione (RIPROFILARE/APPROFONDIRE) + quota del valore della relazione (rischio di abbandono × margine del portafoglio). Durata e viaggi non entrano nel valore: li gestisce l'ottimizzatore. Il valore delle proposte sbloccate non si somma alla riprofilazione, perché lo cattura il vincolo di prerequisito. Dettagli e ipotesi in `Francesco/blocco_b/DECISIONI.md`.
+8. **Valore delle NBA (Blocco B, 15/12):** l'unità è il **contributo economico** (premio × coefficiente del primo anno), non la produzione. Valore = probabilità di adesione × contributo + valore dell'informazione (RIPROFILARE/APPROFONDIRE) + quota del valore della relazione (rischio di abbandono × margine del portafoglio). Durata e viaggi non entrano nel valore: li gestisce l'ottimizzatore. Il valore delle proposte sbloccate non si somma alla riprofilazione, perché lo cattura il vincolo di prerequisito. Il modello di adesione si giudica sul contributo che fa raccogliere: scegliendo il 50% di offerte storiche migliori cattura l'82% del contributo (80% ordinando solo per prodotto, 50% a caso); interazioni e prior più forti non migliorano (16/12). Dettagli e ipotesi in `Francesco/blocco_b/DECISIONI.md`.
 
 ## Parte 2 · La strada per farlo
 

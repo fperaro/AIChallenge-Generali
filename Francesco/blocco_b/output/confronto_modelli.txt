@@ -1,0 +1,30 @@
+CONFRONTO SUL VALORE · 1.800 offerte, contributo realizzato totale 94621 EUR
+Quota del contributo raccolto facendo solo il 25% / 50% di offerte migliori secondo il modello
+(validazione incrociata 5 fold x 5 ripetizioni)
+                                     AUC   top25%  top50%
+  caso                                -    0.250   0.500
+  solo prodotto                       -    0.626   0.796
+  logistica attuale (scelta)         0.613  0.625   0.819
+  con interazioni, prior C=0.03      0.609  0.629   0.816
+  con interazioni, prior C=0.1       0.613  0.627   0.816
+  con interazioni, prior C=0.3       0.613  0.625   0.815
+  con interazioni, prior C=1.0       0.611  0.625   0.815
+
+Validazione temporale (stima fino a feb 2026, prova su 619 offerte successive), top 50%:
+  solo prodotto                       0.813
+  logistica attuale (scelta)          0.844  (AUC 0.585)
+  con interazioni, prior C=0.3        0.831  (AUC 0.576)
+
+DENTRO OGNI PRODOTTO (logistica scelta): quota di contributo e adesione nella meta' migliore / peggiore
+  CS  quota 0.546   adesione 0.462 / 0.364
+  FS  quota 0.619   adesione 0.379 / 0.231
+  PS  quota 0.676   adesione 0.401 / 0.210
+  RC  quota 0.576   adesione 0.366 / 0.263
+  SP  quota 0.654   adesione 0.517 / 0.301
+
+ABBANDONO · prior gaussiana sui coefficienti (C piccolo = prior piu' forte)
+  C=10000   AUC 0.562   rischio annuo da 0.019 a 0.157
+  C=1       AUC 0.562   rischio annuo da 0.019 a 0.156
+  C=0.1     AUC 0.562   rischio annuo da 0.020 a 0.152
+  C=0.01    AUC 0.561   rischio annuo da 0.028 a 0.119
+  C=0.001   AUC 0.548   rischio annuo da 0.050 a 0.078

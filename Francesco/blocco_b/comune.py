@@ -8,7 +8,10 @@ import numpy as np
 import pandas as pd
 
 RADICE = Path(__file__).resolve().parents[2]
-DATI = RADICE / "organizzazione" / "materiali" / "Vita_Sicura_Kit_studenti" / "dati"
+# i dati stanno in organizzazione/materiali nel repository, in materiali/ nella copia sul Desktop
+_KIT = Path("materiali") / "Vita_Sicura_Kit_studenti" / "dati"
+DATI = next((p for p in (RADICE / "organizzazione" / _KIT, RADICE / _KIT) if p.exists()),
+            RADICE / "organizzazione" / _KIT)
 OUTPUT = Path(__file__).resolve().parent / "output"
 
 DATA_RIFERIMENTO = pd.Timestamp("2026-11-30")   # fine dello storico
