@@ -19,8 +19,73 @@ def dati_adesione(d):
     return X, o.adesione_30g.to_numpy(), o
 
 
-def stima_adesione(X, y):
-    return sm.Logit(y, sm.add_constant(X, has_constant="add")).fit(disp=0)
+def stima_adesione(X, y, pesi=None):
+    """Logistica; con `pesi` (correzione del bias di selezione) e' una logistica pesata."""
+    Xc = sm.add_constant(X, has_constant="add")
+    if pesi is None:
+        return sm.Logit(y, Xc).fit(disp=0)
+    return sm.GLM(y, Xc, family=sm.families.Binomial(), var_weights=pesi).fit()
+
+
+# ---------- 1b. Correzione del bias di selezione ----------
+def _variabili_selezione(df, data):
+    """Caratteristiche del cliente che potrebbero guidare la scelta della rete."""
+    X = pd.DataFrame(index=df.index)
+    eta = (data - df.data_nascita).dt.days / 3652.5          # in decenni
+    X["eta"], X["eta2"] = eta, eta ** 2
+    X["profilo_assente"] = df.profilo_aggiornato_il.isna().astype(float)
+    X["consenso"] = df.consenso_marketing.astype(float)
+    X["remoto"] = (df.canale_preferito == "REMOTO").astype(float)
+    X["anni_relazione"] = (data - df.cliente_dal).dt.days / 3652.5
+    for c in ["A02", "A03", "A04", "A05", "A06"]:
+        X[f"consulente_{c}"] = (df.consulente_id == c).astype(float)
+    for b in ["INVESTIMENTO", "RISPARMIO", "PREVIDENZA", "SALUTE", "CASA"]:
+        X[f"bisogno_{b}"] = (df.bisogno_prioritario == b).astype(float)
+    return sm.add_constant(X, has_constant="add")
+
+
+def pesi_selezione(d):
+    """Pesi di probabilita' inversa (stabilizzati e troncati all'1-99%) per ogni offerta storica.
+
+    La rete sceglie (a) a quali clienti fare un'offerta in un mese e (b) quale prodotto proporre.
+    (a) logistica sul pannello cliente-mese dei clienti attivi; (b) logit multinomiale del prodotto
+    tra le offerte fatte. Peso = P(marginale) / P(stimata dal modello), per ciascuna delle due scelte.
+    """
+    cl, pf, o = d["clienti"], d["portafoglio"], d["offerte"].copy()
+    o["m"] = o.data_proposta.dt.to_period("M").dt.to_timestamp()
+
+    # (a) chi riceve un'offerta nel mese: clienti con polizze attive a fine mese precedente
+    att = pf.loc[pf.attiva_fine_mese == 1, ["cliente_id", "m"]].drop_duplicates()
+    att["m"] = att.m + pd.offsets.MonthBegin(1)
+    att = att[(att.m >= o.m.min()) & (att.m <= o.m.max())]
+    n_off = o.groupby(["cliente_id", "m"]).size().rename("n_off")
+    pan = att.join(n_off, on=["cliente_id", "m"]).fillna({"n_off": 0}).merge(cl, on="cliente_id")
+    y_sel = (pan.n_off > 0).astype(int).to_numpy()
+    fit_a = sm.Logit(y_sel, _variabili_selezione(pan, pan.m)).fit(disp=0)
+    pan["p"] = np.asarray(fit_a.predict(_variabili_selezione(pan, pan.m)))
+    p_a = o[["cliente_id", "m"]].merge(pan[["cliente_id", "m", "p"]], on=["cliente_id", "m"], how="left").p
+    p_a = p_a.fillna(y_sel.mean()).to_numpy()          # offerte a clienti senza polizze attive
+    w_a = y_sel.mean() / p_a
+
+    # (b) quale prodotto viene proposto
+    oc = o.merge(cl, on="cliente_id", how="left")
+    codici = pd.Categorical(oc.prodotto_id).codes
+    Xb = _variabili_selezione(oc, oc.data_proposta)
+    fit_b = sm.MNLogit(codici, Xb).fit(disp=0, maxiter=300)
+    p_b = np.asarray(fit_b.predict(Xb))[np.arange(len(oc)), codici]
+    w_b = pd.Series(codici).map(pd.Series(codici).value_counts(normalize=True)).to_numpy() / p_b
+
+    w = w_a * w_b
+    w = np.clip(w, *np.quantile(w, [0.01, 0.99]))
+    diagnostica = {"auc_chi_riceve": _auc(y_sel, pan.p.to_numpy()),
+                   "p_value_prodotto": float(fit_b.llr_pvalue),
+                   "campione_efficace": float(w.sum() ** 2 / (w ** 2).sum())}
+    return w / w.mean(), diagnostica
+
+
+def _auc(y, p):
+    from sklearn.metrics import roc_auc_score
+    return float(roc_auc_score(y, p))
 
 
 def prevedi_adesione(fit, X):

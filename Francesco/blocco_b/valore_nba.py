@@ -108,7 +108,7 @@ def calcola(d, P, fit_ade, premio, fit_abb, ip=IPOTESI):
     return out
 
 
-def bootstrap(d, P, rng, B):
+def bootstrap(d, P, rng, B, pesi):
     """Ristima i tre modelli su dati ricampionati e restituisce B colonne di valore_atteso."""
     X, y, _ = M.dati_adesione(d)
     em = M.dati_premio(d)
@@ -118,7 +118,7 @@ def bootstrap(d, P, rng, B):
     valori = []
     for b in range(B):
         i = rng.integers(0, len(y), len(y))
-        fit_ade = M.stima_adesione(X.iloc[i].reset_index(drop=True), y[i])
+        fit_ade = M.stima_adesione(X.iloc[i].reset_index(drop=True), y[i], pesi[i])
         prem = M.stima_premio(pd.concat([g.iloc[rng.integers(0, len(g), len(g))]
                                          for _, g in em.groupby("prodotto_id")]))
         scelte = rng.choice(polizze, len(polizze), replace=True)
@@ -133,13 +133,15 @@ def main():
     d = carica()
     P = prepara(d)
     X, y, _ = M.dati_adesione(d)
-    fit_ade = M.stima_adesione(X, y)
+    pesi, diagnostica = M.pesi_selezione(d)                 # correzione del bias di selezione
+    fit_ade = M.stima_adesione(X, y, pesi)
+    fit_non_pesato = M.stima_adesione(X, y)
     premio = M.stima_premio(M.dati_premio(d))
     fit_abb = M.stima_abbandono(P["pf"])
 
     out = calcola(d, P, fit_ade, premio, fit_abb)
     rng = np.random.default_rng(2026)
-    boot = bootstrap(d, P, rng, IPOTESI["n_bootstrap"])
+    boot = bootstrap(d, P, rng, IPOTESI["n_bootstrap"], pesi)
     out["valore_prudente"] = np.minimum(np.quantile(boot, IPOTESI["quantile_prudente"], axis=1),
                                         out.valore_atteso)
 
@@ -147,8 +149,20 @@ def main():
     out.round(4).to_csv(OUTPUT / "nba_valori_dettaglio.csv", index=False)
 
     # parametri stimati, per la nota metodologica
-    pd.DataFrame({"coef": fit_ade.params, "err_std": fit_ade.bse, "p_value": fit_ade.pvalues}).round(4) \
+    pd.DataFrame({"coef": fit_ade.params, "err_std": fit_ade.bse, "p_value": fit_ade.pvalues,
+                  "coef_senza_correzione": fit_non_pesato.params}).round(4) \
         .to_csv(OUTPUT / "coefficienti_adesione.csv")
+    senza = calcola(d, P, fit_non_pesato, premio, fit_abb)
+    (OUTPUT / "bias_selezione.txt").write_text(
+        "CORREZIONE DEL BIAS DI SELEZIONE (pesi di probabilita' inversa)\n"
+        f"  AUC del modello 'chi riceve un'offerta nel mese': {diagnostica['auc_chi_riceve']:.3f} (0,5 = a caso)\n"
+        f"  p-value del modello 'quale prodotto viene proposto': {diagnostica['p_value_prodotto']:.4f}\n"
+        f"  campione efficace dopo i pesi: {diagnostica['campione_efficace']:.0f} offerte su {len(y)}\n"
+        f"  pesi da {pesi.min():.2f} a {pesi.max():.2f}\n"
+        f"  correlazione di rango dei valori NBA con / senza correzione: "
+        f"{out.valore_atteso.corr(senza.valore_atteso, method='spearman'):.3f}\n"
+        f"  valore totale con / senza correzione: {out.valore_atteso.sum():.0f} / {senza.valore_atteso.sum():.0f} EUR\n",
+        encoding="utf-8")
     pd.DataFrame({"coef": fit_abb.params, "err_std": fit_abb.bse, "p_value": fit_abb.pvalues}).round(4) \
         .to_csv(OUTPUT / "coefficienti_abbandono.csv")
     pd.DataFrame({"premio_medio": premio, "coeff": P["coeff"].reindex(premio.index),

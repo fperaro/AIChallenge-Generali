@@ -8,7 +8,7 @@ Confronta:
 - caso (scelta casuale);
 - solo prodotto: tasso medio di adesione del prodotto x contributo medio (simile a usare la
   produzione attesa del kit, che dipende solo dal prodotto);
-- logistica attuale (modelli.py);
+- logistica senza e con correzione del bias di selezione (pesi di modelli.pesi_selezione);
 - logistica con interazioni prodotto x caratteristiche, con diverse penalita' (prior gaussiana).
 Prova anche prior gaussiane di forza crescente sul modello di abbandono.
 
@@ -42,13 +42,13 @@ def con_interazioni(X, eta):
     return Z
 
 
-def previsioni_fuori_campione(crea, X, y):
+def previsioni_fuori_campione(crea, X, y, pesi=None):
     """Probabilita' previste in validazione incrociata, una serie per ripetizione."""
     serie = []
     for s in range(RIPETIZIONI):
         p = np.zeros(len(y))
         for tr, te in StratifiedKFold(5, shuffle=True, random_state=s).split(X, y):
-            m = crea().fit(X.iloc[tr], y[tr])
+            m = crea().fit(X.iloc[tr], y[tr], sample_weight=None if pesi is None else pesi[tr])
             p[te] = m.predict_proba(X.iloc[te])[:, 1]
         serie.append(p)
     return serie
@@ -80,13 +80,16 @@ def main():
     s = tasso_prodotto * contributo_medio
     r.append("  %-34s  -    %.3f   %.3f" % ("solo prodotto", quota_catturata(s, realizzato, .25),
                                             quota_catturata(s, realizzato, .5)))
-    candidati = [("logistica attuale (scelta)", lambda: LogisticRegression(max_iter=5000, C=1e4), X)]
-    candidati += [(f"con interazioni, prior C={c}", (lambda c=c: LogisticRegression(max_iter=5000, C=c)), Xi)
+    pesi, _ = M.pesi_selezione(d)
+    candidati = [("logistica senza correzione", lambda: LogisticRegression(max_iter=5000, C=1e4), X, None),
+                 ("logistica con correzione (scelta)", lambda: LogisticRegression(max_iter=5000, C=1e4), X, pesi)]
+    candidati += [(f"con interazioni, prior C={c}", (lambda c=c: LogisticRegression(max_iter=5000, C=c)), Xi, None)
                   for c in (0.03, 0.1, 0.3, 1.0)]
     oof_scelta = None
-    for nome, crea, XX in candidati:
-        P = previsioni_fuori_campione(crea, XX, y)
-        oof_scelta = oof_scelta or P
+    for nome, crea, XX, w in candidati:
+        P = previsioni_fuori_campione(crea, XX, y, w)
+        if w is not None:
+            oof_scelta = P
         auc = np.mean([roc_auc_score(y, p) for p in P])
         q25 = np.mean([quota_catturata(p * contributo_medio, realizzato, .25) for p in P])
         q50 = np.mean([quota_catturata(p * contributo_medio, realizzato, .5) for p in P])
@@ -97,9 +100,10 @@ def main():
     r.append("Validazione temporale (stima fino a feb 2026, prova su %d offerte successive), top 50%%:" % (~tr).sum())
     s = tasso_prodotto[~tr] * contributo_medio[~tr]
     r.append("  solo prodotto                       %.3f" % quota_catturata(s, realizzato[~tr], .5))
-    for nome, m, XX in [("logistica attuale (scelta)", LogisticRegression(max_iter=5000, C=1e4), X),
-                        ("con interazioni, prior C=0.3", LogisticRegression(max_iter=5000, C=0.3), Xi)]:
-        p = m.fit(XX[tr], y[tr]).predict_proba(XX[~tr])[:, 1]
+    for nome, m, XX, w in [("logistica senza correzione", LogisticRegression(max_iter=5000, C=1e4), X, None),
+                           ("logistica con correzione (scelta)", LogisticRegression(max_iter=5000, C=1e4), X, pesi),
+                           ("con interazioni, prior C=0.3", LogisticRegression(max_iter=5000, C=0.3), Xi, None)]:
+        p = m.fit(XX[tr], y[tr], sample_weight=None if w is None else w[tr]).predict_proba(XX[~tr])[:, 1]
         r.append("  %-34s  %.3f  (AUC %.3f)" % (nome, quota_catturata(p * contributo_medio[~tr], realizzato[~tr], .5),
                                                roc_auc_score(y[~tr], p)))
 

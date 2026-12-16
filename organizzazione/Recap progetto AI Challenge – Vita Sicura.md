@@ -29,7 +29,7 @@ Il kit porta tutti i gruppi verso lo stesso ottimizzatore con gli stessi numeri,
 | Punto | Soluzione standard | Cosa facciamo noi |
 | --- | --- | --- |
 | 1. Valore delle attività informative | Usa solo la produzione attesa: il 48% delle NBA vale 0 € e finisce in fondo alla coda | Riprofilare e approfondire valgono l'informazione che raccolgono: con il bisogno dichiarato l'adesione sale dal 31% fino al 46–56% (offerte storiche). In più ogni colloquio riduce il rischio di abbandono. Tutto in contributo economico € |
-| 2. Stima prudente e trasparente | Prende le probabilità come certe | Valore prudente dal bootstrap (quantile 10%), bias di selezione dichiarato, sensibilità a ogni ipotesi |
+| 2. Stima prudente e trasparente | Prende le probabilità come certe | Valore prudente dal bootstrap (quantile 10%), bias di selezione corretto con pesi di probabilità inversa, sensibilità a ogni ipotesi |
 | 3. Il consulente al centro | Piano statico o ricalcolato da zero | Chiede «perché?» e riceve una spiegazione; modifica anche a parole («giovedì salto»); il piano si ricalcola tenendo fermo il confermato |
 | 4. Prove di robustezza | Un solo piano, sui dati del kit | Simuliamo assenze, rifiuti, esiti delle riprofilazioni e traffico: il piano che si adatta recupera più valore |
 | 5. Vincoli rilassati: agende migliori | Accetta l'organizzazione attuale come data | Mostriamo quanto valore in più si ottiene allentando i vincoli commerciali, per esempio assegnando clienti e operazioni ai consulenti più adatti |
@@ -60,7 +60,7 @@ Il nostro punto di forza è un piano che regge davanti a chi lo valuta: valido p
 - **Risponde punto per punto al brief.** Agende fattibili, consulente che capisce e modifica, confronto con un riferimento a parità di condizioni, valore delle attività informative.
 - **Zero errori garantiti.** Ogni piano passa `agenda.py verifica` e usa la formula di viaggio ufficiale, quindi i nostri numeri sono confrontabili con quelli degli altri gruppi.
 - **Un confronto chiaro in euro.** Riferimento greedy contro piano ottimizzato, e negli scenari What-if quanto vale allentare ogni vincolo commerciale.
-- **Onestà sui limiti.** Stima prudente, bias di selezione dichiarato, effetto consulente presentato come spunto di affiancamento. Copre il criterio «solidità del metodo».
+- **Onestà sui limiti.** Stima prudente, bias di selezione corretto e misurato, effetto consulente presentato come spunto di affiancamento. Copre il criterio «solidità del metodo».
 - **Business case concreto.** Costi del kit (500 € fissi, 5 € per contatto, 30 € per ora di rete) e proposta di pilota. Copre «valore creato e capacità liberata».
 - **Una demo che si vede.** La scena «giovedì salto» mostra l'AI che serve al consulente, non un LLM messo al posto del risolutore.
 - **Lavoro in parallelo da subito.** Contratti fissati tra i blocchi: Dario può già usare la prima `nba_valori.csv` del Blocco B (`Francesco/blocco_b/output/`), Marta parte con un piano finto, Francesco solo dai CSV.

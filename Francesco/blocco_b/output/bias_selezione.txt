@@ -1,0 +1,7 @@
+CORREZIONE DEL BIAS DI SELEZIONE (pesi di probabilita' inversa)
+  AUC del modello 'chi riceve un'offerta nel mese': 0.522 (0,5 = a caso)
+  p-value del modello 'quale prodotto viene proposto': 0.0000
+  campione efficace dopo i pesi: 1612 offerte su 1800
+  pesi da 0.46 a 2.07
+  correlazione di rango dei valori NBA con / senza correzione: 0.997
+  valore totale con / senza correzione: 46721 / 50160 EUR

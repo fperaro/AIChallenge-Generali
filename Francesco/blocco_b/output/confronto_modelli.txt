@@ -4,7 +4,8 @@ Quota del contributo raccolto facendo solo il 25% / 50% di offerte migliori seco
                                      AUC   top25%  top50%
   caso                                -    0.250   0.500
   solo prodotto                       -    0.626   0.796
-  logistica attuale (scelta)         0.613  0.625   0.819
+  logistica senza correzione         0.613  0.625   0.819
+  logistica con correzione (scelta)  0.608  0.624   0.811
   con interazioni, prior C=0.03      0.609  0.629   0.816
   con interazioni, prior C=0.1       0.613  0.627   0.816
   con interazioni, prior C=0.3       0.613  0.625   0.815
@@ -12,15 +13,16 @@ Quota del contributo raccolto facendo solo il 25% / 50% di offerte migliori seco
 
 Validazione temporale (stima fino a feb 2026, prova su 619 offerte successive), top 50%:
   solo prodotto                       0.813
-  logistica attuale (scelta)          0.844  (AUC 0.585)
+  logistica senza correzione          0.844  (AUC 0.585)
+  logistica con correzione (scelta)   0.841  (AUC 0.585)
   con interazioni, prior C=0.3        0.831  (AUC 0.576)
 
 DENTRO OGNI PRODOTTO (logistica scelta): quota di contributo e adesione nella meta' migliore / peggiore
-  CS  quota 0.546   adesione 0.462 / 0.364
-  FS  quota 0.619   adesione 0.379 / 0.231
-  PS  quota 0.676   adesione 0.401 / 0.210
-  RC  quota 0.576   adesione 0.366 / 0.263
-  SP  quota 0.654   adesione 0.517 / 0.301
+  CS  quota 0.546   adesione 0.459 / 0.367
+  FS  quota 0.593   adesione 0.363 / 0.247
+  PS  quota 0.672   adesione 0.400 / 0.211
+  RC  quota 0.570   adesione 0.362 / 0.267
+  SP  quota 0.650   adesione 0.515 / 0.303
 
 ABBANDONO · prior gaussiana sui coefficienti (C piccolo = prior piu' forte)
   C=10000   AUC 0.562   rischio annuo da 0.019 a 0.157

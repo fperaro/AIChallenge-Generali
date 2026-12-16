@@ -1,9 +1,9 @@
 ipotesi,base,valore_provato,spearman_classifica,totale_eur,quota_attivita_informative
-riduzione_abbandono_colloquio,0.15,0.1,0.994,48179,0.242
-riduzione_abbandono_colloquio,0.15,0.2,0.996,52142,0.255
-anni_margine_persi,3.0,1.0,0.974,46198,0.235
-anni_margine_persi,3.0,5.0,0.987,54123,0.261
-anni_valore_informazione,1.0,0.5,0.95,45143,0.165
-anni_valore_informazione,1.0,2.0,0.896,60196,0.374
-p_recupero_consenso,0.3,0.1,0.992,49694,0.242
-p_recupero_consenso,0.3,0.5,0.995,50627,0.256
+riduzione_abbandono_colloquio,0.15,0.1,0.993,44739,0.233
+riduzione_abbandono_colloquio,0.15,0.2,0.996,48702,0.248
+anni_margine_persi,3.0,1.0,0.972,42758,0.225
+anni_margine_persi,3.0,5.0,0.987,50684,0.254
+anni_valore_informazione,1.0,0.5,0.957,42319,0.162
+anni_valore_informazione,1.0,2.0,0.902,55524,0.361
+p_recupero_consenso,0.3,0.1,0.993,46312,0.234
+p_recupero_consenso,0.3,0.5,0.995,47129,0.247
